@@ -1,0 +1,2435 @@
+Scope,Level 1,Level 2,Level 3,Level 4,Column Text
+Outside of Scopes,Outside of scopes,Biofuel,Avtur (renewable),,
+Outside of Scopes,Outside of scopes,Biofuel,Biodiesel HVO,,
+Outside of Scopes,Outside of scopes,Biofuel,Biodiesel ME,,
+Outside of Scopes,Outside of scopes,Biofuel,Biodiesel ME (from Tallow),,
+Outside of Scopes,Outside of scopes,Biofuel,Biodiesel ME (from used cooking oil),,
+Outside of Scopes,Outside of scopes,Biofuel,Bioethanol,,
+Outside of Scopes,Outside of scopes,Biofuel,Biomethane (compressed),,
+Outside of Scopes,Outside of scopes,Biofuel,Biomethane (liquified),,
+Outside of Scopes,Outside of scopes,Biofuel,Biopropane,,
+Outside of Scopes,Outside of scopes,Biofuel,Development diesel,,
+Outside of Scopes,Outside of scopes,Biofuel,Development petrol,,
+Outside of Scopes,Outside of scopes,Biofuel,Methanol (bio),,
+Outside of Scopes,Outside of scopes,Biofuel,Off road biodiesel,,
+Outside of Scopes,Outside of scopes,Biogas,Biogas,,
+Outside of Scopes,Outside of scopes,Biogas,Landfill gas,,
+Outside of Scopes,Outside of scopes,Biomass,Grass/straw,,
+Outside of Scopes,Outside of scopes,Biomass,Wood chips,,
+Outside of Scopes,Outside of scopes,Biomass,Wood logs,,
+Outside of Scopes,Outside of scopes,Biomass,Wood pellets,,
+Outside of Scopes,Outside of scopes,Electricity generated,Electricity: UK,,
+Outside of Scopes,Outside of scopes,Forecourt fuels containing biofuel,Diesel (average biofuel blend),,
+Outside of Scopes,Outside of scopes,Forecourt fuels containing biofuel,Petrol (average biofuel blend),,
+Scope 1,Bioenergy,Biofuel,Avtur (renewable),,
+Scope 1,Bioenergy,Biofuel,Biodiesel HVO,,
+Scope 1,Bioenergy,Biofuel,Biodiesel ME,,
+Scope 1,Bioenergy,Biofuel,Biodiesel ME (from tallow),,
+Scope 1,Bioenergy,Biofuel,Biodiesel ME (from used cooking oil),,
+Scope 1,Bioenergy,Biofuel,Bioethanol,,
+Scope 1,Bioenergy,Biofuel,Biomethane (compressed),,
+Scope 1,Bioenergy,Biofuel,Biomethane (liquified),,
+Scope 1,Bioenergy,Biofuel,Biopropane,,
+Scope 1,Bioenergy,Biofuel,Development diesel,,
+Scope 1,Bioenergy,Biofuel,Development petrol,,
+Scope 1,Bioenergy,Biofuel,Methanol (bio),,
+Scope 1,Bioenergy,Biofuel,Off road biodiesel,,
+Scope 1,Bioenergy,Biogas,Biogas,,
+Scope 1,Bioenergy,Biogas,Landfill gas,,
+Scope 1,Bioenergy,Biomass,Grass/straw,,
+Scope 1,Bioenergy,Biomass,Wood chips,,
+Scope 1,Bioenergy,Biomass,Wood logs,,
+Scope 1,Bioenergy,Biomass,Wood pellets,,
+Scope 1,Delivery vehicles,HGV (all diesel),All HGVs,,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All HGVs,,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All HGVs,,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All HGVs,,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),All artics,,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All artics,,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All artics,,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All artics,,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),All rigids,,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All rigids,,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All rigids,,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),All rigids,,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>33t),,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>33t),,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>33t),,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Articulated (>33t),,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 1,Delivery vehicles,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All HGVs,,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All HGVs,,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All HGVs,,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All HGVs,,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All artics,,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All artics,,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All artics,,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All artics,,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All rigids,,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All rigids,,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All rigids,,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),All rigids,,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>33t),,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>33t),,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>33t),,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Articulated (>33t),,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 1,Delivery vehicles,HGVs refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,CNG
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,Diesel
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,LPG
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,Petrol
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Average (up to 3.5 tonnes),,Unknown
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,CNG
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,Diesel
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,LPG
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,Petrol
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Class I (up to 1.305 tonnes),,Unknown
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,CNG
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,Diesel
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,LPG
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,Petrol
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Class II (1.305 to 1.74 tonnes),,Unknown
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,CNG
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,Diesel
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,LPG
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,Petrol
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,Delivery vehicles,Vans,Class III (1.74 to 3.5 tonnes),,Unknown
+Scope 1,Fuels,Gaseous fuels,Butane,,
+Scope 1,Fuels,Gaseous fuels,CNG,,
+Scope 1,Fuels,Gaseous fuels,LNG,,
+Scope 1,Fuels,Gaseous fuels,LPG,,
+Scope 1,Fuels,Gaseous fuels,Natural gas,,
+Scope 1,Fuels,Gaseous fuels,Natural gas (100% mineral blend),,
+Scope 1,Fuels,Gaseous fuels,Other petroleum gas,,
+Scope 1,Fuels,Gaseous fuels,Propane,,
+Scope 1,Fuels,Liquid fuels,Aviation spirit,,
+Scope 1,Fuels,Liquid fuels,Aviation turbine fuel,,
+Scope 1,Fuels,Liquid fuels,Burning oil,,
+Scope 1,Fuels,Liquid fuels,Diesel (100% mineral diesel),,
+Scope 1,Fuels,Liquid fuels,Diesel (average biofuel blend),,
+Scope 1,Fuels,Liquid fuels,Fuel oil,,
+Scope 1,Fuels,Liquid fuels,Gas oil,,
+Scope 1,Fuels,Liquid fuels,Lubricants,,
+Scope 1,Fuels,Liquid fuels,Marine fuel oil,,
+Scope 1,Fuels,Liquid fuels,Marine gas oil,,
+Scope 1,Fuels,Liquid fuels,Naphtha,,
+Scope 1,Fuels,Liquid fuels,Petrol (100% mineral petrol),,
+Scope 1,Fuels,Liquid fuels,Petrol (average biofuel blend),,
+Scope 1,Fuels,Liquid fuels,Processed fuel oils - distillate oil,,
+Scope 1,Fuels,Liquid fuels,Processed fuel oils - residual oil,,
+Scope 1,Fuels,Liquid fuels,Refinery miscellaneous,,
+Scope 1,Fuels,Liquid fuels,Waste oils,,
+Scope 1,Fuels,Solid fuels,Coal (domestic),,
+Scope 1,Fuels,Solid fuels,Coal (electricity generation - home produced coal only),,
+Scope 1,Fuels,Solid fuels,Coal (electricity generation),,
+Scope 1,Fuels,Solid fuels,Coal (industrial),,
+Scope 1,Fuels,Solid fuels,Coking coal,,
+Scope 1,Fuels,Solid fuels,Petroleum coke,,
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Dual purpose 4X4,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Executive,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Lower medium,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Luxury,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),MPV,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Mini,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Sports,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Supermini,,Unknown
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,CNG
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,Diesel
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,Hybrid
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,LPG
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,Petrol
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by market segment),Upper medium,,Unknown
+Scope 1,Passenger vehicles,Cars (by size),Average car,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Average car,,CNG
+Scope 1,Passenger vehicles,Cars (by size),Average car,,Diesel
+Scope 1,Passenger vehicles,Cars (by size),Average car,,Hybrid
+Scope 1,Passenger vehicles,Cars (by size),Average car,,LPG
+Scope 1,Passenger vehicles,Cars (by size),Average car,,Petrol
+Scope 1,Passenger vehicles,Cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Average car,,Unknown
+Scope 1,Passenger vehicles,Cars (by size),Large car,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Large car,,CNG
+Scope 1,Passenger vehicles,Cars (by size),Large car,,Diesel
+Scope 1,Passenger vehicles,Cars (by size),Large car,,Hybrid
+Scope 1,Passenger vehicles,Cars (by size),Large car,,LPG
+Scope 1,Passenger vehicles,Cars (by size),Large car,,Petrol
+Scope 1,Passenger vehicles,Cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Large car,,Unknown
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,CNG
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,Diesel
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,Hybrid
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,LPG
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,Petrol
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Medium car,,Unknown
+Scope 1,Passenger vehicles,Cars (by size),Small car,,Battery Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Small car,,CNG
+Scope 1,Passenger vehicles,Cars (by size),Small car,,Diesel
+Scope 1,Passenger vehicles,Cars (by size),Small car,,Hybrid
+Scope 1,Passenger vehicles,Cars (by size),Small car,,LPG
+Scope 1,Passenger vehicles,Cars (by size),Small car,,Petrol
+Scope 1,Passenger vehicles,Cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 1,Passenger vehicles,Cars (by size),Small car,,Unknown
+Scope 1,Passenger vehicles,Motorbike,Average,,
+Scope 1,Passenger vehicles,Motorbike,Large,,
+Scope 1,Passenger vehicles,Motorbike,Medium,,
+Scope 1,Passenger vehicles,Motorbike,Small,,
+Scope 1,Refrigerant & other,Blends,R401A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R401A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R401A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R401B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R401B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R401B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R401C,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R401C,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R401C,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R402A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R402A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R402A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R402B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R402B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R402B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R403A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R403A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R403A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R403B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R403B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R403B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R404A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R404A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R404A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R405A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R405A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R405A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R406A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R406A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R406A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R407A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R407B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407C,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R407C,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407C,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407D,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R407D,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407D,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407E,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R407E,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407E,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407F,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R407F,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R407F,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R408A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R408A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R408A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R409A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R409A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R409A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R409B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R409B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R409B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R410A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R410A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R410A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R410B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R410B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R410B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R411A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R411A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R411A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R411B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R411B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R411B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R412A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R412A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R412A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R413A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R413A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R413A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R414A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R414A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R414A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R414B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R414B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R414B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R415A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R415A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R415A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R415B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R415B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R415B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R416A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R416A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R416A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R417A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R417A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R417A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R417B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R417B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R417B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R417C,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R417C,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R417C,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R418A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R418A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R418A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R419A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R419A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R419A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R419B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R419B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R419B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R420A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R420A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R420A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R421A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R421A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R421A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R421B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R421B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R421B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R422A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R422B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422C,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R422C,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422C,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422D,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R422D,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422D,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422E,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R422E,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R422E,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R423A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R423A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R423A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R424A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R424A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R424A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R425A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R425A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R425A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R426A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R426A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R426A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R427A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R427A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R427A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R428A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R428A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R428A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R429A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R429A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R429A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R430A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R430A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R430A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R431A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R431A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R431A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R432A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R432A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R432A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R433A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R433A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R433A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R433B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R433B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R433B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R433C,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R433C,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R433C,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R434A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R434A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R434A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R435A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R435A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R435A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R436A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R436A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R436A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R436B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R436B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R436B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R437A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R437A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R437A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R438A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R438A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R438A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R439A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R439A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R439A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R440A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R440A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R440A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R441A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R441A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R441A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R442A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R442A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R442A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R443A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R443A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R443A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R444A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R444A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R444A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R445A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R445A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R445A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R500,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R500,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R500,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R501,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R501,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R501,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R502,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R502,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R502,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R503,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R503,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R503,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R504,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R504,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R504,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R505,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R505,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R505,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R506,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R506,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R506,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R507A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R507A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R507A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R508A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R508A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R508A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R508B,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R508B,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R508B,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R509A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R509A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R509A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R510A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R510A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R510A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R511A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R511A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R511A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R512A,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Blends,R512A,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Blends,R512A,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HCFE-235da2,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HCFE-235da2,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HCFE-235da2,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-125,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-125,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-125,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-134,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-134,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-134,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-143a,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-143a,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-143a,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-236ca12 (HG-10),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-236ca12 (HG-10),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-236ca12 (HG-10),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-245cb2,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-245cb2,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-245cb2,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-245fa2,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-245fa2,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-245fa2,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-254cb2,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-254cb2,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-254cb2,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-338pcc13 (HG-01),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-338pcc13 (HG-01),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-338pcc13 (HG-01),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-347mcc3,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-347mcc3,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-347mcc3,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-347pcf2,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-347pcf2,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-347pcf2,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-356pcc3,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-356pcc3,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-356pcc3,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-43-10pccc124 (H-Galden1040x),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-43-10pccc124 (H-Galden1040x),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-43-10pccc124 (H-Galden1040x),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-449sl (HFE-7100),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-449sl (HFE-7100),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-449sl (HFE-7100),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-569sf2 (HFE-7200),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-569sf2 (HFE-7200),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Fluorinated ethers,HFE-569sf2 (HFE-7200),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Carbon dioxide,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Carbon dioxide,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Carbon dioxide,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-125,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-125,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-125,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-134,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-134,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-134,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-134a,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-134a,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-134a,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-143,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-143,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-143,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-143a,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-143a,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-143a,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-152,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-152,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-152,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-152a,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-152a,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-152a,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-161,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-161,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-161,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-227ea,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-227ea,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-227ea,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-23,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-23,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-23,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236cb,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236cb,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236cb,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236ea,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236ea,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236ea,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236fa,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236fa,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-236fa,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-245ca,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-245ca,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-245ca,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-245fa,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-245fa,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-245fa,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-32,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-32,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-32,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-365mfc,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-365mfc,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-365mfc,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-41,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-41,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-41,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-43-I0mee,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-43-I0mee,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,HFC-43-I0mee,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Methane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Methane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Methane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Nitrogen trifluoride,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Nitrogen trifluoride,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Nitrogen trifluoride,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Nitrous oxide,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Nitrous oxide,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Nitrous oxide,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,PFC-9-1-18,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,PFC-9-1-18,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,PFC-9-1-18,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorobutane (PFC-3-1-10),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorobutane (PFC-3-1-10),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorobutane (PFC-3-1-10),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorocyclobutane (PFC-318),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorocyclobutane (PFC-318),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorocyclobutane (PFC-318),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorocyclopropane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorocyclopropane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorocyclopropane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoroethane (PFC-116),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoroethane (PFC-116),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoroethane (PFC-116),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorohexane (PFC-5-1-14),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorohexane (PFC-5-1-14),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluorohexane (PFC-5-1-14),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoromethane (PFC-14),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoromethane (PFC-14),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoromethane (PFC-14),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoropentane (PFC-4-1-12),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoropentane (PFC-4-1-12),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoropentane (PFC-4-1-12),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoropropane (PFC-218),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoropropane (PFC-218),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Perfluoropropane (PFC-218),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Sulphur hexafluoride (SF6),,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Sulphur hexafluoride (SF6),,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Kyoto protocol products,Sulphur hexafluoride (SF6),,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-11/R11 = trichlorofluoromethane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-11/R11 = trichlorofluoromethane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-11/R11 = trichlorofluoromethane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-113,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-113,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-113,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-114,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-114,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-114,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-115,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-115,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-115,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-12/R12 = dichlorodifluoromethane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-12/R12 = dichlorodifluoromethane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-12/R12 = dichlorodifluoromethane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-13,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-13,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,CFC-13,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Carbon tetrachloride,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Carbon tetrachloride,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Carbon tetrachloride,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-123,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-123,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-123,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-124,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-124,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-124,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-141b,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-141b,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-141b,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-142b,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-142b,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-142b,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-21,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-21,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-21,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-22/R22 = chlorodifluoromethane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-22/R22 = chlorodifluoromethane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-22/R22 = chlorodifluoromethane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-225ca,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-225ca,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-225ca,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-225cb,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-225cb,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,HCFC-225cb,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-1211,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-1211,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-1211,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-1301,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-1301,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-1301,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-2402,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-2402,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Halon-2402,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Methyl bromide,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Methyl bromide,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Methyl bromide,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Methyl chloroform,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Methyl chloroform,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Montreal protocol products,Methyl chloroform,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Dimethylether,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,Dimethylether,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Dimethylether,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Methyl chloride,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,Methyl chloride,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Methyl chloride,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Methylene chloride,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,Methylene chloride,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Methylene chloride,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,PFPMIE,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,PFPMIE,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,PFPMIE,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R1234yf*,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R1234yf*,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R1234yf*,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R1234ze*,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R1234ze*,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R1234ze*,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R1270 = propene,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R1270 = propene,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R1270 = propene,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R170 = ethane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R170 = ethane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R170 = ethane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R290 = propane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R290 = propane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R290 = propane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R600 = butane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R600 = butane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R600 = butane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R600A = isobutane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R600A = isobutane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R600A = isobutane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R601 = pentane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R601 = pentane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R601 = pentane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R601A = isopentane,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,R601A = isopentane,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,R601A = isopentane,,Total emissions including non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Trifluoromethyl sulphur pentafluoride,,Emissions including only Kyoto products
+Scope 1,Refrigerant & other,Other products,Trifluoromethyl sulphur pentafluoride,,Emissions including only non-Kyoto products
+Scope 1,Refrigerant & other,Other products,Trifluoromethyl sulphur pentafluoride,,Total emissions including non-Kyoto products
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Dual purpose 4X4,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Dual purpose 4X4,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Dual purpose 4X4,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Executive,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Executive,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Executive,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Lower medium,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Lower medium,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Lower medium,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Luxury,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Luxury,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Luxury,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),MPV,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),MPV,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),MPV,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Mini,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Mini,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Mini,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Sports,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Sports,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Sports,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Supermini,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Supermini,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Supermini,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Upper medium,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Upper medium,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by market segment),Upper medium,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,CNG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,Hybrid
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,LPG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Average car,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,CNG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,Hybrid
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,LPG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Large car,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,CNG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,Hybrid
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,LPG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Medium car,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,CNG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,Hybrid
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,LPG
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Cars (by size),Small car,,Unknown
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All HGVs,,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All HGVs,,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All HGVs,,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All HGVs,,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All artics,,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All artics,,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All artics,,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All artics,,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All rigids,,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All rigids,,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All rigids,,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),All rigids,,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>3.5 - 33t),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>33t),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>33t),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>33t),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Articulated (>33t),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>17 tonnes),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All HGVs,,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All HGVs,,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All HGVs,,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All HGVs,,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All artics,,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All artics,,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All artics,,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All artics,,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All rigids,,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All rigids,,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All rigids,,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),All rigids,,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>33t),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>33t),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>33t),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Articulated (>33t),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>17 tonnes),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 1,SECR kWh pass & delivery vehs,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average Laden
+Scope 1,SECR kWh pass & delivery vehs,Motorbike,Average,,
+Scope 1,SECR kWh pass & delivery vehs,Motorbike,Large,,
+Scope 1,SECR kWh pass & delivery vehs,Motorbike,Medium,,
+Scope 1,SECR kWh pass & delivery vehs,Motorbike,Small,,
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,CNG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,LPG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Average (up to 3.5 tonnes),,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,CNG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,LPG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class I (up to 1.305 tonnes),,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,CNG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,LPG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class II (1.305 to 1.74 tonnes),,Unknown
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,CNG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,Diesel
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,LPG
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,Petrol
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 1,SECR kWh pass & delivery vehs,Vans,Class III (1.74 to 3.5 tonnes),,Unknown
+Scope 2,Heat and steam,Heat and steam,District heat and steam,kWh,
+Scope 2,Heat and steam,Heat and steam,Onsite heat and steam,kWh,
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Average car,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Large car,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Medium car,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Small car,,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 2,SECR kWh UK electricity for EVs,Vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity,Electricity generated,Electricity: UK,kWh,
+Scope 2,UK electricity for EVs,Cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Average car,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Large car,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Medium car,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Small car,,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 2,UK electricity for EVs,Vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- air,Flights,"Domestic, to/from UK",Average passenger,With RF
+Scope 3,Business travel- air,Flights,"Domestic, to/from UK",Average passenger,Without RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Average passenger,With RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Average passenger,Without RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Business class,With RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Business class,Without RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Economy class,With RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Economy class,Without RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",First class,With RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",First class,Without RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Premium economy class,With RF
+Scope 3,Business travel- air,Flights,"International, to/from non-UK",Premium economy class,Without RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Average passenger,With RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Average passenger,Without RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Business class,With RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Business class,Without RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Economy class,With RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Economy class,Without RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",First class,With RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",First class,Without RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Premium economy class,With RF
+Scope 3,Business travel- air,Flights,"Long-haul, to/from UK",Premium economy class,Without RF
+Scope 3,Business travel- air,Flights,"Short-haul, to/from UK",Average passenger,With RF
+Scope 3,Business travel- air,Flights,"Short-haul, to/from UK",Average passenger,Without RF
+Scope 3,Business travel- air,Flights,"Short-haul, to/from UK",Business class,With RF
+Scope 3,Business travel- air,Flights,"Short-haul, to/from UK",Business class,Without RF
+Scope 3,Business travel- air,Flights,"Short-haul, to/from UK",Economy class,With RF
+Scope 3,Business travel- air,Flights,"Short-haul, to/from UK",Economy class,Without RF
+Scope 3,Business travel- land,Bus,Average local bus,,
+Scope 3,Business travel- land,Bus,Coach,,
+Scope 3,Business travel- land,Bus,Local London bus,,
+Scope 3,Business travel- land,Bus,Local bus (not London),,
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Dual purpose 4X4,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Executive,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Executive,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Executive,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Executive,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Executive,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Executive,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Lower medium,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Luxury,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),MPV,,CNG
+Scope 3,Business travel- land,Cars (by market segment),MPV,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),MPV,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),MPV,,LPG
+Scope 3,Business travel- land,Cars (by market segment),MPV,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),MPV,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Mini,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Mini,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Mini,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Mini,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Mini,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Mini,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Sports,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Sports,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Sports,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Sports,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Sports,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Sports,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Supermini,,Unknown
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,CNG
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,Diesel
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,Hybrid
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,LPG
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,Petrol
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by market segment),Upper medium,,Unknown
+Scope 3,Business travel- land,Cars (by size),Average car,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Average car,,CNG
+Scope 3,Business travel- land,Cars (by size),Average car,,Diesel
+Scope 3,Business travel- land,Cars (by size),Average car,,Hybrid
+Scope 3,Business travel- land,Cars (by size),Average car,,LPG
+Scope 3,Business travel- land,Cars (by size),Average car,,Petrol
+Scope 3,Business travel- land,Cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Average car,,Unknown
+Scope 3,Business travel- land,Cars (by size),Large car,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Large car,,CNG
+Scope 3,Business travel- land,Cars (by size),Large car,,Diesel
+Scope 3,Business travel- land,Cars (by size),Large car,,Hybrid
+Scope 3,Business travel- land,Cars (by size),Large car,,LPG
+Scope 3,Business travel- land,Cars (by size),Large car,,Petrol
+Scope 3,Business travel- land,Cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Large car,,Unknown
+Scope 3,Business travel- land,Cars (by size),Medium car,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Medium car,,CNG
+Scope 3,Business travel- land,Cars (by size),Medium car,,Diesel
+Scope 3,Business travel- land,Cars (by size),Medium car,,Hybrid
+Scope 3,Business travel- land,Cars (by size),Medium car,,LPG
+Scope 3,Business travel- land,Cars (by size),Medium car,,Petrol
+Scope 3,Business travel- land,Cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Medium car,,Unknown
+Scope 3,Business travel- land,Cars (by size),Small car,,Battery Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Small car,,CNG
+Scope 3,Business travel- land,Cars (by size),Small car,,Diesel
+Scope 3,Business travel- land,Cars (by size),Small car,,Hybrid
+Scope 3,Business travel- land,Cars (by size),Small car,,LPG
+Scope 3,Business travel- land,Cars (by size),Small car,,Petrol
+Scope 3,Business travel- land,Cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Business travel- land,Cars (by size),Small car,,Unknown
+Scope 3,Business travel- land,Motorbike,Average,,
+Scope 3,Business travel- land,Motorbike,Large,,
+Scope 3,Business travel- land,Motorbike,Medium,,
+Scope 3,Business travel- land,Motorbike,Small,,
+Scope 3,Business travel- land,Rail,International rail,,
+Scope 3,Business travel- land,Rail,Light rail and tram,,
+Scope 3,Business travel- land,Rail,London Underground,,
+Scope 3,Business travel- land,Rail,National rail,,
+Scope 3,Business travel- land,Taxis,Black cab,,
+Scope 3,Business travel- land,Taxis,Regular taxi,,
+Scope 3,Business travel- sea,Ferry,Average (all passenger),,
+Scope 3,Business travel- sea,Ferry,Car passenger,,
+Scope 3,Business travel- sea,Ferry,Foot passenger,,
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,0–9999 dwt,
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,"10,000–34,999 dwt",
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,"100,000–199,999 dwt",
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,"200,000+ dwt",
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,"35,000–59,999 dwt",
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,"60,000–99,999 dwt",
+Scope 3,Freighting goods,Cargo ship,Bulk carrier,Average,
+Scope 3,Freighting goods,Cargo ship,Container ship,0–999 TEU,
+Scope 3,Freighting goods,Cargo ship,Container ship,1000–1999 TEU,
+Scope 3,Freighting goods,Cargo ship,Container ship,2000–2999 TEU,
+Scope 3,Freighting goods,Cargo ship,Container ship,3000–4999 TEU,
+Scope 3,Freighting goods,Cargo ship,Container ship,5000–7999 TEU,
+Scope 3,Freighting goods,Cargo ship,Container ship,8000+ TEU,
+Scope 3,Freighting goods,Cargo ship,Container ship,Average,
+Scope 3,Freighting goods,Cargo ship,General cargo,0–4999 dwt,
+Scope 3,Freighting goods,Cargo ship,General cargo,0–4999 dwt 100+ TEU,
+Scope 3,Freighting goods,Cargo ship,General cargo,"10,000+ dwt",
+Scope 3,Freighting goods,Cargo ship,General cargo,"10,000+ dwt 100+ TEU",
+Scope 3,Freighting goods,Cargo ship,General cargo,5000–9999 dwt,
+Scope 3,Freighting goods,Cargo ship,General cargo,5000–9999 dwt 100+ TEU,
+Scope 3,Freighting goods,Cargo ship,General cargo,Average,
+Scope 3,Freighting goods,Cargo ship,Large RoPax ferry,Average,
+Scope 3,Freighting goods,Cargo ship,Refrigerated cargo,All dwt,
+Scope 3,Freighting goods,Cargo ship,RoRo-Ferry,0–1999 LM,
+Scope 3,Freighting goods,Cargo ship,RoRo-Ferry,2000+ LM,
+Scope 3,Freighting goods,Cargo ship,RoRo-Ferry,Average,
+Scope 3,Freighting goods,Cargo ship,Vehicle transport,0–3999 CEU,
+Scope 3,Freighting goods,Cargo ship,Vehicle transport,4000+ CEU,
+Scope 3,Freighting goods,Cargo ship,Vehicle transport,Average,
+Scope 3,Freighting goods,Freight flights,"Domestic, to/from UK",,With RF
+Scope 3,Freighting goods,Freight flights,"Domestic, to/from UK",,Without RF
+Scope 3,Freighting goods,Freight flights,"International, to/from non-UK",,With RF
+Scope 3,Freighting goods,Freight flights,"International, to/from non-UK",,Without RF
+Scope 3,Freighting goods,Freight flights,"Long-haul, to/from UK",,With RF
+Scope 3,Freighting goods,Freight flights,"Long-haul, to/from UK",,Without RF
+Scope 3,Freighting goods,Freight flights,"Short-haul, to/from UK",,With RF
+Scope 3,Freighting goods,Freight flights,"Short-haul, to/from UK",,Without RF
+Scope 3,Freighting goods,HGV (all diesel),All HGVs,,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),All HGVs,,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),All HGVs,,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),All HGVs,,Average laden
+Scope 3,Freighting goods,HGV (all diesel),All artics,,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),All artics,,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),All artics,,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),All artics,,Average laden
+Scope 3,Freighting goods,HGV (all diesel),All rigids,,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),All rigids,,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),All rigids,,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),All rigids,,Average laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>33t),,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>33t),,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>33t),,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),Articulated (>33t),,Average laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 3,Freighting goods,HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All HGVs,,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All HGVs,,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All HGVs,,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All HGVs,,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All artics,,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All artics,,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All artics,,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All artics,,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All rigids,,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All rigids,,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All rigids,,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),All rigids,,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>33t),,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>33t),,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>33t),,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Articulated (>33t),,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 3,Freighting goods,HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 3,Freighting goods,Rail,Freight train,,
+Scope 3,Freighting goods,Sea tanker,Chemical tanker ,0–4999 dwt,
+Scope 3,Freighting goods,Sea tanker,Chemical tanker ,"10,000–19,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Chemical tanker ,"20,000+ dwt",
+Scope 3,Freighting goods,Sea tanker,Chemical tanker ,5000–9999 dwt,
+Scope 3,Freighting goods,Sea tanker,Chemical tanker ,Average,
+Scope 3,Freighting goods,Sea tanker,Crude tanker,0–9999 dwt,
+Scope 3,Freighting goods,Sea tanker,Crude tanker,"10,000–59,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Crude tanker,"120,000–199,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Crude tanker,"200,000+ dwt",
+Scope 3,Freighting goods,Sea tanker,Crude tanker,"60,000–79,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Crude tanker,"80,000–119,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Crude tanker,Average,
+Scope 3,Freighting goods,Sea tanker,LNG tanker,"0–199,999 m3",
+Scope 3,Freighting goods,Sea tanker,LNG tanker,"200,000+ m3",
+Scope 3,Freighting goods,Sea tanker,LNG tanker,Average,
+Scope 3,Freighting goods,Sea tanker,LPG Tanker,"0–49,999 m3",
+Scope 3,Freighting goods,Sea tanker,LPG Tanker,"50,000+ m3",
+Scope 3,Freighting goods,Sea tanker,LPG Tanker,Average,
+Scope 3,Freighting goods,Sea tanker,Products tanker ,0–4999 dwt,
+Scope 3,Freighting goods,Sea tanker,Products tanker ,"10,000–19,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Products tanker ,"20,000–59,999 dwt",
+Scope 3,Freighting goods,Sea tanker,Products tanker ,5000–9999 dwt,
+Scope 3,Freighting goods,Sea tanker,Products tanker ,"60,000+ dwt",
+Scope 3,Freighting goods,Sea tanker,Products tanker ,Average,
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,CNG
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,Diesel
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,LPG
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,Petrol
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Freighting goods,Vans,Average (up to 3.5 tonnes),,Unknown
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,CNG
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,Diesel
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,LPG
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,Petrol
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Freighting goods,Vans,Class I (up to 1.305 tonnes),,Unknown
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,CNG
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,Diesel
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,LPG
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,Petrol
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Freighting goods,Vans,Class II (1.305 to 1.74 tonnes),,Unknown
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,CNG
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,Diesel
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,LPG
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,Petrol
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Freighting goods,Vans,Class III (1.74 to 3.5 tonnes),,Unknown
+Scope 3,Homeworking,Heating,,,
+Scope 3,Homeworking,Homeworking (office equipment + heating),,,
+Scope 3,Homeworking,Office Equipment,,,
+Scope 3,Hotel stay,Hotel stay,Argentina,,
+Scope 3,Hotel stay,Hotel stay,Australia,,
+Scope 3,Hotel stay,Hotel stay,Austria,,
+Scope 3,Hotel stay,Hotel stay,Belgium,,
+Scope 3,Hotel stay,Hotel stay,Brazil,,
+Scope 3,Hotel stay,Hotel stay,Canada,,
+Scope 3,Hotel stay,Hotel stay,Chile,,
+Scope 3,Hotel stay,Hotel stay,China,,
+Scope 3,Hotel stay,Hotel stay,Colombia,,
+Scope 3,Hotel stay,Hotel stay,Costa Rica,,
+Scope 3,Hotel stay,Hotel stay,Czech Republic,,
+Scope 3,Hotel stay,Hotel stay,Egypt,,
+Scope 3,Hotel stay,Hotel stay,Fiji,,
+Scope 3,Hotel stay,Hotel stay,Finland,,
+Scope 3,Hotel stay,Hotel stay,France,,
+Scope 3,Hotel stay,Hotel stay,Germany,,
+Scope 3,Hotel stay,Hotel stay,Greece,,
+Scope 3,Hotel stay,Hotel stay,"Hong Kong, China",,
+Scope 3,Hotel stay,Hotel stay,India,,
+Scope 3,Hotel stay,Hotel stay,Indonesia,,
+Scope 3,Hotel stay,Hotel stay,Ireland,,
+Scope 3,Hotel stay,Hotel stay,Israel,,
+Scope 3,Hotel stay,Hotel stay,Italy,,
+Scope 3,Hotel stay,Hotel stay,Japan,,
+Scope 3,Hotel stay,Hotel stay,Jordan,,
+Scope 3,Hotel stay,Hotel stay,Kazakhstan,,
+Scope 3,Hotel stay,Hotel stay,Korea,,
+Scope 3,Hotel stay,Hotel stay,"Macau, China",,
+Scope 3,Hotel stay,Hotel stay,Malaysia,,
+Scope 3,Hotel stay,Hotel stay,Maldives,,
+Scope 3,Hotel stay,Hotel stay,Mexico,,
+Scope 3,Hotel stay,Hotel stay,Netherlands,,
+Scope 3,Hotel stay,Hotel stay,New Zealand,,
+Scope 3,Hotel stay,Hotel stay,Oman,,
+Scope 3,Hotel stay,Hotel stay,Panama,,
+Scope 3,Hotel stay,Hotel stay,Peru,,
+Scope 3,Hotel stay,Hotel stay,Philippines,,
+Scope 3,Hotel stay,Hotel stay,Poland,,
+Scope 3,Hotel stay,Hotel stay,Portugal,,
+Scope 3,Hotel stay,Hotel stay,Qatar,,
+Scope 3,Hotel stay,Hotel stay,Romania,,
+Scope 3,Hotel stay,Hotel stay,Russian Federation,,
+Scope 3,Hotel stay,Hotel stay,Saudi Arabia,,
+Scope 3,Hotel stay,Hotel stay,Singapore,,
+Scope 3,Hotel stay,Hotel stay,South Africa,,
+Scope 3,Hotel stay,Hotel stay,Spain,,
+Scope 3,Hotel stay,Hotel stay,Switzerland,,
+Scope 3,Hotel stay,Hotel stay,"Taiwan, China",,
+Scope 3,Hotel stay,Hotel stay,Thailand,,
+Scope 3,Hotel stay,Hotel stay,Turkey,,
+Scope 3,Hotel stay,Hotel stay,UK,,
+Scope 3,Hotel stay,Hotel stay,UK (London),,
+Scope 3,Hotel stay,Hotel stay,United Arab Emirates,,
+Scope 3,Hotel stay,Hotel stay,United States,,
+Scope 3,Hotel stay,Hotel stay,Vietnam,,
+Scope 3,Managed assets- electricity,Electricity generated,Electricity: UK,kWh,
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All HGVs,,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All HGVs,,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All HGVs,,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All HGVs,,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All artics,,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All artics,,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All artics,,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All artics,,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All rigids,,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All rigids,,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All rigids,,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),All rigids,,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>33t),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>33t),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>33t),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Articulated (>33t),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All HGVs,,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All HGVs,,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All HGVs,,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All HGVs,,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All artics,,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All artics,,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All artics,,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All artics,,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All rigids,,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All rigids,,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All rigids,,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),All rigids,,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>33t),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>33t),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>33t),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Articulated (>33t),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 3,Managed assets- vehicles,Managed HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Dual purpose 4X4,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Executive,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Lower medium,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Luxury,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),MPV,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Mini,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Sports,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Supermini,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by market segment),Upper medium,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Average car,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Large car,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Medium car,,Unknown
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,CNG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,Diesel
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,Hybrid
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,LPG
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,Petrol
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed cars (by size),Small car,,Unknown
+Scope 3,Managed assets- vehicles,Managed motorbikes,Average,,
+Scope 3,Managed assets- vehicles,Managed motorbikes,Large,,
+Scope 3,Managed assets- vehicles,Managed motorbikes,Medium,,
+Scope 3,Managed assets- vehicles,Managed motorbikes,Small,,
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,CNG
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,Diesel
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,LPG
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,Petrol
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Average (up to 3.5 tonnes),,Unknown
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,CNG
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,Diesel
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,LPG
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,Petrol
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Class I (up to 1.305 tonnes),,Unknown
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,CNG
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,Diesel
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,LPG
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,Petrol
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Class II (1.305 to 1.74 tonnes),,Unknown
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,CNG
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,Diesel
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,LPG
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,Petrol
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,Managed assets- vehicles,Managed vans,Class III (1.74 to 3.5 tonnes),,Unknown
+Scope 3,Material use,Construction,Aggregates,,Closed-loop source
+Scope 3,Material use,Construction,Aggregates,,Open-loop source
+Scope 3,Material use,Construction,Aggregates,,Primary material production
+Scope 3,Material use,Construction,Aggregates,,Re-used
+Scope 3,Material use,Construction,Asbestos,,Closed-loop source
+Scope 3,Material use,Construction,Asbestos,,Open-loop source
+Scope 3,Material use,Construction,Asbestos,,Primary material production
+Scope 3,Material use,Construction,Asbestos,,Re-used
+Scope 3,Material use,Construction,Asphalt,,Closed-loop source
+Scope 3,Material use,Construction,Asphalt,,Open-loop source
+Scope 3,Material use,Construction,Asphalt,,Primary material production
+Scope 3,Material use,Construction,Asphalt,,Re-used
+Scope 3,Material use,Construction,Average construction,,Closed-loop source
+Scope 3,Material use,Construction,Average construction,,Open-loop source
+Scope 3,Material use,Construction,Average construction,,Primary material production
+Scope 3,Material use,Construction,Average construction,,Re-used
+Scope 3,Material use,Construction,Bricks,,Closed-loop source
+Scope 3,Material use,Construction,Bricks,,Open-loop source
+Scope 3,Material use,Construction,Bricks,,Primary material production
+Scope 3,Material use,Construction,Bricks,,Re-used
+Scope 3,Material use,Construction,Concrete,,Closed-loop source
+Scope 3,Material use,Construction,Concrete,,Open-loop source
+Scope 3,Material use,Construction,Concrete,,Primary material production
+Scope 3,Material use,Construction,Concrete,,Re-used
+Scope 3,Material use,Construction,Insulation,,Closed-loop source
+Scope 3,Material use,Construction,Insulation,,Open-loop source
+Scope 3,Material use,Construction,Insulation,,Primary material production
+Scope 3,Material use,Construction,Insulation,,Re-used
+Scope 3,Material use,Construction,Metals,,Closed-loop source
+Scope 3,Material use,Construction,Metals,,Open-loop source
+Scope 3,Material use,Construction,Metals,,Primary material production
+Scope 3,Material use,Construction,Metals,,Re-used
+Scope 3,Material use,Construction,Mineral oil,,Closed-loop source
+Scope 3,Material use,Construction,Mineral oil,,Open-loop source
+Scope 3,Material use,Construction,Mineral oil,,Primary material production
+Scope 3,Material use,Construction,Mineral oil,,Re-used
+Scope 3,Material use,Construction,Plasterboard,,Closed-loop source
+Scope 3,Material use,Construction,Plasterboard,,Open-loop source
+Scope 3,Material use,Construction,Plasterboard,,Primary material production
+Scope 3,Material use,Construction,Plasterboard,,Re-used
+Scope 3,Material use,Construction,Soils,,Closed-loop source
+Scope 3,Material use,Construction,Soils,,Open-loop source
+Scope 3,Material use,Construction,Soils,,Primary material production
+Scope 3,Material use,Construction,Soils,,Re-used
+Scope 3,Material use,Construction,Tyres,,Closed-loop source
+Scope 3,Material use,Construction,Tyres,,Open-loop source
+Scope 3,Material use,Construction,Tyres,,Primary material production
+Scope 3,Material use,Construction,Tyres,,Re-used
+Scope 3,Material use,Construction,Wood,,Closed-loop source
+Scope 3,Material use,Construction,Wood,,Open-loop source
+Scope 3,Material use,Construction,Wood,,Primary material production
+Scope 3,Material use,Construction,Wood,,Re-used
+Scope 3,Material use,Electrical items,Batteries - Alkaline,,Closed-loop source
+Scope 3,Material use,Electrical items,Batteries - Alkaline,,Open-loop source
+Scope 3,Material use,Electrical items,Batteries - Alkaline,,Primary material production
+Scope 3,Material use,Electrical items,Batteries - Alkaline,,Re-used
+Scope 3,Material use,Electrical items,Batteries - Li ion,,Closed-loop source
+Scope 3,Material use,Electrical items,Batteries - Li ion,,Open-loop source
+Scope 3,Material use,Electrical items,Batteries - Li ion,,Primary material production
+Scope 3,Material use,Electrical items,Batteries - Li ion,,Re-used
+Scope 3,Material use,Electrical items,Batteries - NiMh,,Closed-loop source
+Scope 3,Material use,Electrical items,Batteries - NiMh,,Open-loop source
+Scope 3,Material use,Electrical items,Batteries - NiMh,,Primary material production
+Scope 3,Material use,Electrical items,Batteries - NiMh,,Re-used
+Scope 3,Material use,Electrical items,Electrical items - IT,,Closed-loop source
+Scope 3,Material use,Electrical items,Electrical items - IT,,Open-loop source
+Scope 3,Material use,Electrical items,Electrical items - IT,,Primary material production
+Scope 3,Material use,Electrical items,Electrical items - IT,,Re-used
+Scope 3,Material use,Electrical items,Electrical items - fridges and freezers,,Closed-loop source
+Scope 3,Material use,Electrical items,Electrical items - fridges and freezers,,Open-loop source
+Scope 3,Material use,Electrical items,Electrical items - fridges and freezers,,Primary material production
+Scope 3,Material use,Electrical items,Electrical items - fridges and freezers,,Re-used
+Scope 3,Material use,Electrical items,Electrical items - large,,Closed-loop source
+Scope 3,Material use,Electrical items,Electrical items - large,,Open-loop source
+Scope 3,Material use,Electrical items,Electrical items - large,,Primary material production
+Scope 3,Material use,Electrical items,Electrical items - large,,Re-used
+Scope 3,Material use,Electrical items,Electrical items - small,,Closed-loop source
+Scope 3,Material use,Electrical items,Electrical items - small,,Open-loop source
+Scope 3,Material use,Electrical items,Electrical items - small,,Primary material production
+Scope 3,Material use,Electrical items,Electrical items - small,,Re-used
+Scope 3,Material use,Metal,Metal: aluminium cans and foil (excl. forming),,Closed-loop source
+Scope 3,Material use,Metal,Metal: aluminium cans and foil (excl. forming),,Open-loop source
+Scope 3,Material use,Metal,Metal: aluminium cans and foil (excl. forming),,Primary material production
+Scope 3,Material use,Metal,Metal: aluminium cans and foil (excl. forming),,Re-used
+Scope 3,Material use,Metal,Metal: mixed cans,,Closed-loop source
+Scope 3,Material use,Metal,Metal: mixed cans,,Open-loop source
+Scope 3,Material use,Metal,Metal: mixed cans,,Primary material production
+Scope 3,Material use,Metal,Metal: mixed cans,,Re-used
+Scope 3,Material use,Metal,Metal: scrap metal,,Closed-loop source
+Scope 3,Material use,Metal,Metal: scrap metal,,Open-loop source
+Scope 3,Material use,Metal,Metal: scrap metal,,Primary material production
+Scope 3,Material use,Metal,Metal: scrap metal,,Re-used
+Scope 3,Material use,Metal,Metal: steel cans,,Closed-loop source
+Scope 3,Material use,Metal,Metal: steel cans,,Open-loop source
+Scope 3,Material use,Metal,Metal: steel cans,,Primary material production
+Scope 3,Material use,Metal,Metal: steel cans,,Re-used
+Scope 3,Material use,Organic,Compost derived from food and garden waste,,Closed-loop source
+Scope 3,Material use,Organic,Compost derived from food and garden waste,,Open-loop source
+Scope 3,Material use,Organic,Compost derived from food and garden waste,,Primary material production
+Scope 3,Material use,Organic,Compost derived from food and garden waste,,Re-used
+Scope 3,Material use,Organic,Compost derived from garden waste,,Closed-loop source
+Scope 3,Material use,Organic,Compost derived from garden waste,,Open-loop source
+Scope 3,Material use,Organic,Compost derived from garden waste,,Primary material production
+Scope 3,Material use,Organic,Compost derived from garden waste,,Re-used
+Scope 3,Material use,Other,Books,,Closed-loop source
+Scope 3,Material use,Other,Books,,Open-loop source
+Scope 3,Material use,Other,Books,,Primary material production
+Scope 3,Material use,Other,Books,,Re-used
+Scope 3,Material use,Other,Clothing,,Closed-loop source
+Scope 3,Material use,Other,Clothing,,Open-loop source
+Scope 3,Material use,Other,Clothing,,Primary material production
+Scope 3,Material use,Other,Clothing,,Re-used
+Scope 3,Material use,Other,Food and drink,,Closed-loop source
+Scope 3,Material use,Other,Food and drink,,Open-loop source
+Scope 3,Material use,Other,Food and drink,,Primary material production
+Scope 3,Material use,Other,Food and drink,,Re-used
+Scope 3,Material use,Other,Glass,,Closed-loop source
+Scope 3,Material use,Other,Glass,,Open-loop source
+Scope 3,Material use,Other,Glass,,Primary material production
+Scope 3,Material use,Other,Glass,,Re-used
+Scope 3,Material use,Paper,Paper and board: board,,Closed-loop source
+Scope 3,Material use,Paper,Paper and board: board,,Open-loop source
+Scope 3,Material use,Paper,Paper and board: board,,Primary material production
+Scope 3,Material use,Paper,Paper and board: board,,Re-used
+Scope 3,Material use,Paper,Paper and board: mixed,,Closed-loop source
+Scope 3,Material use,Paper,Paper and board: mixed,,Open-loop source
+Scope 3,Material use,Paper,Paper and board: mixed,,Primary material production
+Scope 3,Material use,Paper,Paper and board: mixed,,Re-used
+Scope 3,Material use,Paper,Paper and board: paper,,Closed-loop source
+Scope 3,Material use,Paper,Paper and board: paper,,Open-loop source
+Scope 3,Material use,Paper,Paper and board: paper,,Primary material production
+Scope 3,Material use,Paper,Paper and board: paper,,Re-used
+Scope 3,Material use,Plastic,Plastics: HDPE (incl. forming),,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: HDPE (incl. forming),,Open-loop source
+Scope 3,Material use,Plastic,Plastics: HDPE (incl. forming),,Primary material production
+Scope 3,Material use,Plastic,Plastics: HDPE (incl. forming),,Re-used
+Scope 3,Material use,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Open-loop source
+Scope 3,Material use,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Primary material production
+Scope 3,Material use,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Re-used
+Scope 3,Material use,Plastic,Plastics: PET (incl. forming),,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: PET (incl. forming),,Open-loop source
+Scope 3,Material use,Plastic,Plastics: PET (incl. forming),,Primary material production
+Scope 3,Material use,Plastic,Plastics: PET (incl. forming),,Re-used
+Scope 3,Material use,Plastic,Plastics: PP (incl. forming),,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: PP (incl. forming),,Open-loop source
+Scope 3,Material use,Plastic,Plastics: PP (incl. forming),,Primary material production
+Scope 3,Material use,Plastic,Plastics: PP (incl. forming),,Re-used
+Scope 3,Material use,Plastic,Plastics: PS (incl. forming),,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: PS (incl. forming),,Open-loop source
+Scope 3,Material use,Plastic,Plastics: PS (incl. forming),,Primary material production
+Scope 3,Material use,Plastic,Plastics: PS (incl. forming),,Re-used
+Scope 3,Material use,Plastic,Plastics: PVC (incl. forming),,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: PVC (incl. forming),,Open-loop source
+Scope 3,Material use,Plastic,Plastics: PVC (incl. forming),,Primary material production
+Scope 3,Material use,Plastic,Plastics: PVC (incl. forming),,Re-used
+Scope 3,Material use,Plastic,Plastics: average plastic film,,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: average plastic film,,Open-loop source
+Scope 3,Material use,Plastic,Plastics: average plastic film,,Primary material production
+Scope 3,Material use,Plastic,Plastics: average plastic film,,Re-used
+Scope 3,Material use,Plastic,Plastics: average plastic rigid,,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: average plastic rigid,,Open-loop source
+Scope 3,Material use,Plastic,Plastics: average plastic rigid,,Primary material production
+Scope 3,Material use,Plastic,Plastics: average plastic rigid,,Re-used
+Scope 3,Material use,Plastic,Plastics: average plastics,,Closed-loop source
+Scope 3,Material use,Plastic,Plastics: average plastics,,Open-loop source
+Scope 3,Material use,Plastic,Plastics: average plastics,,Primary material production
+Scope 3,Material use,Plastic,Plastics: average plastics,,Re-used
+Scope 3,Transmission and distribution,Distribution - district heat & steam,5% loss,kWh,
+Scope 3,Transmission and distribution,T&D- UK electricity,Electricity: UK,kWh,
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Average car,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Large car,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Medium car,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Small car,,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,UK electricity T&D for EVs,Vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- UK electricity,WTT- UK electricity (T&D),Electricity: UK,kWh,
+Scope 3,WTT- UK electricity,WTT- UK electricity (generation),Electricity: UK,kWh,
+Scope 3,WTT- bioenergy,WTT- biofuel,Avtur (renewable),,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biodiesel HVO,,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biodiesel ME,,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biodiesel ME (from Tallow),,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biodiesel ME (from used cooking oil),,
+Scope 3,WTT- bioenergy,WTT- biofuel,Bioethanol,,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biomethane (compressed),,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biomethane (liquified),,
+Scope 3,WTT- bioenergy,WTT- biofuel,Biopropane,,
+Scope 3,WTT- bioenergy,WTT- biofuel,Development diesel,,
+Scope 3,WTT- bioenergy,WTT- biofuel,Development petrol,,
+Scope 3,WTT- bioenergy,WTT- biofuel,Methanol (bio),,
+Scope 3,WTT- bioenergy,WTT- biofuel,Off road biodiesel,,
+Scope 3,WTT- bioenergy,WTT- biogas,Biogas,,
+Scope 3,WTT- bioenergy,WTT- biogas,Landfill gas,,
+Scope 3,WTT- bioenergy,WTT- biomass,Grass/straw,,
+Scope 3,WTT- bioenergy,WTT- biomass,Wood chips,,
+Scope 3,WTT- bioenergy,WTT- biomass,Wood logs,,
+Scope 3,WTT- bioenergy,WTT- biomass,Wood pellets,,
+Scope 3,WTT- business travel- air,WTT- flights,"Domestic, to/from UK",Average passenger,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Domestic, to/from UK",Average passenger,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Average passenger,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Average passenger,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Business class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Business class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Economy class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Economy class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",First class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",First class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Premium economy class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"International, to/from non-UK",Premium economy class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Average passenger,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Average passenger,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Business class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Business class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Economy class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Economy class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",First class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",First class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Premium economy class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Long-haul, to/from UK",Premium economy class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Short-haul, to/from UK",Average passenger,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Short-haul, to/from UK",Average passenger,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Short-haul, to/from UK",Business class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Short-haul, to/from UK",Business class,Without RF
+Scope 3,WTT- business travel- air,WTT- flights,"Short-haul, to/from UK",Economy class,With RF
+Scope 3,WTT- business travel- air,WTT- flights,"Short-haul, to/from UK",Economy class,Without RF
+Scope 3,WTT- business travel- sea,WTT- ferry,Average (all passenger),,
+Scope 3,WTT- business travel- sea,WTT- ferry,Car passenger,,
+Scope 3,WTT- business travel- sea,WTT- ferry,Foot passenger,,
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All HGVs,,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All HGVs,,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All HGVs,,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All HGVs,,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All artics,,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All artics,,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All artics,,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All artics,,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All rigids,,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All rigids,,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All rigids,,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),All rigids,,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>33t),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>33t),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>33t),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Articulated (>33t),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All HGVs,,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All HGVs,,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All HGVs,,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All HGVs,,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All artics,,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All artics,,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All artics,,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All artics,,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All rigids,,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All rigids,,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All rigids,,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),All rigids,,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>3.5 - 33t),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>33t),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>33t),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>33t),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Articulated (>33t),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>17 tonnes),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>17 tonnes),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>17 tonnes),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>17 tonnes),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>3.5 - 7.5 tonnes),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,0% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,100% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,50% Laden
+Scope 3,WTT- delivery vehs & freight,WTT- HGV refrigerated (all diesel),Rigid (>7.5 tonnes-17 tonnes),,Average laden
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,0–9999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,"10,000–34,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,"100,000–199,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,"200,000+ dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,"35,000–59,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,"60,000–99,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Bulk carrier,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,0–999 TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,1000–1999 TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,2000–2999 TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,3000–4999 TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,5000–7999 TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,8000+ TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Container ship,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,0–4999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,0–4999 dwt 100+ TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,"10,000+ dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,"10,000+ dwt 100+ TEU",
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,5000–9999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,5000–9999 dwt 100+ TEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,General cargo,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Large RoPax ferry,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Refrigerated cargo,All dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,RoRo-Ferry,0–1999 LM,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,RoRo-Ferry,2000+ LM,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,RoRo-Ferry,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Vehicle transport,0–3999 CEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Vehicle transport,4000+ CEU,
+Scope 3,WTT- delivery vehs & freight,WTT- cargo ship,Vehicle transport,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"Domestic, to/from UK",,With RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"Domestic, to/from UK",,Without RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"International, to/from non-UK",,With RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"International, to/from non-UK",,Without RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"Long-haul, to/from UK",,With RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"Long-haul, to/from UK",,Without RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"Short-haul, to/from UK",,With RF
+Scope 3,WTT- delivery vehs & freight,WTT- freight flights,"Short-haul, to/from UK",,Without RF
+Scope 3,WTT- delivery vehs & freight,WTT- rail,Freight train,,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Chemical tanker ,0–4999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Chemical tanker ,"10,000–19,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Chemical tanker ,"20,000+ dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Chemical tanker ,5000–9999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Chemical tanker ,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,0–9999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,"10,000–59,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,"120,000–199,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,"200,000+ dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,"60,000–79,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,"80,000–119,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Crude tanker,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,LNG tanker,"0–199,999 m3",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,LNG tanker,"200,000+ m3",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,LNG tanker,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,LPG tanker,"0–49,999 m3",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,LPG tanker,"50,000+ m3",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,LPG tanker,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Products tanker ,0–4999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Products tanker ,"10,000–19,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Products tanker ,"20,000–59,999 dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Products tanker ,5000–9999 dwt,
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Products tanker ,"60,000+ dwt",
+Scope 3,WTT- delivery vehs & freight,WTT- sea tanker,Products tanker ,Average,
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,CNG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,Diesel
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,LPG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,Petrol
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Average (up to 3.5 tonnes),,Unknown
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,Battery Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,CNG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,Diesel
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,LPG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,Petrol
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class I (up to 1.305 tonnes),,Unknown
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,Battery Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,CNG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,Diesel
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,LPG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,Petrol
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class II (1.305 to 1.74 tonnes),,Unknown
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,Battery Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,CNG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,Diesel
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,LPG
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,Petrol
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- delivery vehs & freight,WTT- vans,Class III (1.74 to 3.5 tonnes),,Unknown
+Scope 3,WTT- fuels,Gaseous fuels,Butane,,
+Scope 3,WTT- fuels,Gaseous fuels,CNG,,
+Scope 3,WTT- fuels,Gaseous fuels,LNG,,
+Scope 3,WTT- fuels,Gaseous fuels,LPG,,
+Scope 3,WTT- fuels,Gaseous fuels,Natural gas,,
+Scope 3,WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),,
+Scope 3,WTT- fuels,Gaseous fuels,Other petroleum gas,,
+Scope 3,WTT- fuels,Gaseous fuels,Propane,,
+Scope 3,WTT- fuels,Liquid fuels,Aviation spirit,,
+Scope 3,WTT- fuels,Liquid fuels,Aviation turbine fuel,,
+Scope 3,WTT- fuels,Liquid fuels,Burning oil,,
+Scope 3,WTT- fuels,Liquid fuels,Diesel (100% mineral diesel),,
+Scope 3,WTT- fuels,Liquid fuels,Diesel (average biofuel blend),,
+Scope 3,WTT- fuels,Liquid fuels,Fuel oil,,
+Scope 3,WTT- fuels,Liquid fuels,Gas oil,,
+Scope 3,WTT- fuels,Liquid fuels,Lubricants,,
+Scope 3,WTT- fuels,Liquid fuels,Marine fuel oil,,
+Scope 3,WTT- fuels,Liquid fuels,Marine gas oil,,
+Scope 3,WTT- fuels,Liquid fuels,Naphtha,,
+Scope 3,WTT- fuels,Liquid fuels,Petrol (100% mineral petrol),,
+Scope 3,WTT- fuels,Liquid fuels,Petrol (average biofuel blend),,
+Scope 3,WTT- fuels,Liquid fuels,Processed fuel oils - distillate oil,,
+Scope 3,WTT- fuels,Liquid fuels,Processed fuel oils - residual oil,,
+Scope 3,WTT- fuels,Liquid fuels,Refinery miscellaneous,,
+Scope 3,WTT- fuels,Liquid fuels,Waste oils,,
+Scope 3,WTT- fuels,Solid fuels,Coal (domestic),,
+Scope 3,WTT- fuels,Solid fuels,Coal (electricity generation - home produced coal only),,
+Scope 3,WTT- fuels,Solid fuels,Coal (electricity generation),,
+Scope 3,WTT- fuels,Solid fuels,Coal (industrial),,
+Scope 3,WTT- fuels,Solid fuels,Coking coal,,
+Scope 3,WTT- fuels,Solid fuels,Petroleum coke,,
+Scope 3,WTT- heat and steam,WTT- district heat & steam distribution,5% loss,kWh,
+Scope 3,WTT- heat and steam,WTT- heat and steam,District heat and steam,kWh,
+Scope 3,WTT- heat and steam,WTT- heat and steam,Onsite heat and steam,kWh,
+Scope 3,WTT- pass vehs & travel- land,WTT- bus,Average local bus,,
+Scope 3,WTT- pass vehs & travel- land,WTT- bus,Coach,,
+Scope 3,WTT- pass vehs & travel- land,WTT- bus,Local London bus,,
+Scope 3,WTT- pass vehs & travel- land,WTT- bus,Local bus (not London),,
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Dual purpose 4X4,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Executive,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Lower medium,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Luxury,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),MPV,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Mini,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Sports,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Supermini,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by market segment),Upper medium,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Average car,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Large car,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Medium car,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,Battery Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,CNG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,Diesel
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,Hybrid
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,LPG
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,Petrol
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,Plug-in Hybrid Electric Vehicle
+Scope 3,WTT- pass vehs & travel- land,WTT- cars (by size),Small car,,Unknown
+Scope 3,WTT- pass vehs & travel- land,WTT- motorbike,Average,,
+Scope 3,WTT- pass vehs & travel- land,WTT- motorbike,Large,,
+Scope 3,WTT- pass vehs & travel- land,WTT- motorbike,Medium,,
+Scope 3,WTT- pass vehs & travel- land,WTT- motorbike,Small,,
+Scope 3,WTT- pass vehs & travel- land,WTT- rail,International rail,,
+Scope 3,WTT- pass vehs & travel- land,WTT- rail,Light rail and tram,,
+Scope 3,WTT- pass vehs & travel- land,WTT- rail,London Underground,,
+Scope 3,WTT- pass vehs & travel- land,WTT- rail,National rail,,
+Scope 3,WTT- pass vehs & travel- land,WTT- taxis,Black cab,,
+Scope 3,WTT- pass vehs & travel- land,WTT- taxis,Regular taxi,,
+Scope 3,Waste disposal,Construction,Aggregates,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Aggregates,,Closed-loop
+Scope 3,Waste disposal,Construction,Aggregates,,Composting
+Scope 3,Waste disposal,Construction,Aggregates,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Aggregates,,Landfill
+Scope 3,Waste disposal,Construction,Aggregates,,Open-loop
+Scope 3,Waste disposal,Construction,Aggregates,,Re-use
+Scope 3,Waste disposal,Construction,Asbestos,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Asbestos,,Closed-loop
+Scope 3,Waste disposal,Construction,Asbestos,,Composting
+Scope 3,Waste disposal,Construction,Asbestos,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Asbestos,,Landfill
+Scope 3,Waste disposal,Construction,Asbestos,,Open-loop
+Scope 3,Waste disposal,Construction,Asbestos,,Re-use
+Scope 3,Waste disposal,Construction,Asphalt,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Asphalt,,Closed-loop
+Scope 3,Waste disposal,Construction,Asphalt,,Composting
+Scope 3,Waste disposal,Construction,Asphalt,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Asphalt,,Landfill
+Scope 3,Waste disposal,Construction,Asphalt,,Open-loop
+Scope 3,Waste disposal,Construction,Asphalt,,Re-use
+Scope 3,Waste disposal,Construction,Average construction,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Average construction,,Closed-loop
+Scope 3,Waste disposal,Construction,Average construction,,Composting
+Scope 3,Waste disposal,Construction,Average construction,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Average construction,,Landfill
+Scope 3,Waste disposal,Construction,Average construction,,Open-loop
+Scope 3,Waste disposal,Construction,Average construction,,Re-use
+Scope 3,Waste disposal,Construction,Bricks,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Bricks,,Closed-loop
+Scope 3,Waste disposal,Construction,Bricks,,Composting
+Scope 3,Waste disposal,Construction,Bricks,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Bricks,,Landfill
+Scope 3,Waste disposal,Construction,Bricks,,Open-loop
+Scope 3,Waste disposal,Construction,Bricks,,Re-use
+Scope 3,Waste disposal,Construction,Concrete,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Concrete,,Closed-loop
+Scope 3,Waste disposal,Construction,Concrete,,Composting
+Scope 3,Waste disposal,Construction,Concrete,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Concrete,,Landfill
+Scope 3,Waste disposal,Construction,Concrete,,Open-loop
+Scope 3,Waste disposal,Construction,Concrete,,Re-use
+Scope 3,Waste disposal,Construction,Insulation,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Insulation,,Closed-loop
+Scope 3,Waste disposal,Construction,Insulation,,Composting
+Scope 3,Waste disposal,Construction,Insulation,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Insulation,,Landfill
+Scope 3,Waste disposal,Construction,Insulation,,Open-loop
+Scope 3,Waste disposal,Construction,Insulation,,Re-use
+Scope 3,Waste disposal,Construction,Metals,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Metals,,Closed-loop
+Scope 3,Waste disposal,Construction,Metals,,Composting
+Scope 3,Waste disposal,Construction,Metals,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Metals,,Landfill
+Scope 3,Waste disposal,Construction,Metals,,Open-loop
+Scope 3,Waste disposal,Construction,Metals,,Re-use
+Scope 3,Waste disposal,Construction,Mineral oil,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Mineral oil,,Closed-loop
+Scope 3,Waste disposal,Construction,Mineral oil,,Composting
+Scope 3,Waste disposal,Construction,Mineral oil,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Mineral oil,,Landfill
+Scope 3,Waste disposal,Construction,Mineral oil,,Open-loop
+Scope 3,Waste disposal,Construction,Mineral oil,,Re-use
+Scope 3,Waste disposal,Construction,Plasterboard,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Plasterboard,,Closed-loop
+Scope 3,Waste disposal,Construction,Plasterboard,,Composting
+Scope 3,Waste disposal,Construction,Plasterboard,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Plasterboard,,Landfill
+Scope 3,Waste disposal,Construction,Plasterboard,,Open-loop
+Scope 3,Waste disposal,Construction,Plasterboard,,Re-use
+Scope 3,Waste disposal,Construction,Soils,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Soils,,Closed-loop
+Scope 3,Waste disposal,Construction,Soils,,Composting
+Scope 3,Waste disposal,Construction,Soils,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Soils,,Landfill
+Scope 3,Waste disposal,Construction,Soils,,Open-loop
+Scope 3,Waste disposal,Construction,Soils,,Re-use
+Scope 3,Waste disposal,Construction,Tyres,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Tyres,,Closed-loop
+Scope 3,Waste disposal,Construction,Tyres,,Composting
+Scope 3,Waste disposal,Construction,Tyres,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Tyres,,Landfill
+Scope 3,Waste disposal,Construction,Tyres,,Open-loop
+Scope 3,Waste disposal,Construction,Tyres,,Re-use
+Scope 3,Waste disposal,Construction,Wood,,Anaerobic digestion
+Scope 3,Waste disposal,Construction,Wood,,Closed-loop
+Scope 3,Waste disposal,Construction,Wood,,Composting
+Scope 3,Waste disposal,Construction,Wood,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Construction,Wood,,Landfill
+Scope 3,Waste disposal,Construction,Wood,,Open-loop
+Scope 3,Waste disposal,Construction,Wood,,Re-use
+Scope 3,Waste disposal,Electrical items,Batteries,,Anaerobic digestion
+Scope 3,Waste disposal,Electrical items,Batteries,,Closed-loop
+Scope 3,Waste disposal,Electrical items,Batteries,,Composting
+Scope 3,Waste disposal,Electrical items,Batteries,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Electrical items,Batteries,,Landfill
+Scope 3,Waste disposal,Electrical items,Batteries,,Open-loop
+Scope 3,Waste disposal,Electrical items,Batteries,,Re-use
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Anaerobic digestion
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Closed-loop
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Composting
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Landfill
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Open-loop
+Scope 3,Waste disposal,Electrical items,WEEE - fridges and freezers,,Re-use
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Anaerobic digestion
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Closed-loop
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Composting
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Landfill
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Open-loop
+Scope 3,Waste disposal,Electrical items,WEEE - large,,Re-use
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Anaerobic digestion
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Closed-loop
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Composting
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Landfill
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Open-loop
+Scope 3,Waste disposal,Electrical items,WEEE - mixed,,Re-use
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Anaerobic digestion
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Closed-loop
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Composting
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Landfill
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Open-loop
+Scope 3,Waste disposal,Electrical items,WEEE - small,,Re-use
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Closed-loop
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Composting
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Landfill
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Open-loop
+Scope 3,Waste disposal,Metal,Metal: aluminium cans and foil (excl. forming),,Re-use
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Anaerobic digestion
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Closed-loop
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Composting
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Landfill
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Open-loop
+Scope 3,Waste disposal,Metal,Metal: mixed cans,,Re-use
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Anaerobic digestion
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Closed-loop
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Composting
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Landfill
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Open-loop
+Scope 3,Waste disposal,Metal,Metal: scrap metal,,Re-use
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Anaerobic digestion
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Closed-loop
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Composting
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Landfill
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Open-loop
+Scope 3,Waste disposal,Metal,Metal: steel cans,,Re-use
+Scope 3,Waste disposal,Other,Books,,Anaerobic digestion
+Scope 3,Waste disposal,Other,Books,,Closed-loop
+Scope 3,Waste disposal,Other,Books,,Composting
+Scope 3,Waste disposal,Other,Books,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Other,Books,,Landfill
+Scope 3,Waste disposal,Other,Books,,Open-loop
+Scope 3,Waste disposal,Other,Books,,Re-use
+Scope 3,Waste disposal,Other,Clothing,,Anaerobic digestion
+Scope 3,Waste disposal,Other,Clothing,,Closed-loop
+Scope 3,Waste disposal,Other,Clothing,,Composting
+Scope 3,Waste disposal,Other,Clothing,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Other,Clothing,,Landfill
+Scope 3,Waste disposal,Other,Clothing,,Open-loop
+Scope 3,Waste disposal,Other,Clothing,,Re-use
+Scope 3,Waste disposal,Other,Glass,,Anaerobic digestion
+Scope 3,Waste disposal,Other,Glass,,Closed-loop
+Scope 3,Waste disposal,Other,Glass,,Composting
+Scope 3,Waste disposal,Other,Glass,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Other,Glass,,Landfill
+Scope 3,Waste disposal,Other,Glass,,Open-loop
+Scope 3,Waste disposal,Other,Glass,,Re-use
+Scope 3,Waste disposal,Paper,Paper and board: board,,Anaerobic digestion
+Scope 3,Waste disposal,Paper,Paper and board: board,,Closed-loop
+Scope 3,Waste disposal,Paper,Paper and board: board,,Composting
+Scope 3,Waste disposal,Paper,Paper and board: board,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Paper,Paper and board: board,,Landfill
+Scope 3,Waste disposal,Paper,Paper and board: board,,Open-loop
+Scope 3,Waste disposal,Paper,Paper and board: board,,Re-use
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Anaerobic digestion
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Closed-loop
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Composting
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Landfill
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Open-loop
+Scope 3,Waste disposal,Paper,Paper and board: mixed,,Re-use
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Anaerobic digestion
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Closed-loop
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Composting
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Landfill
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Open-loop
+Scope 3,Waste disposal,Paper,Paper and board: paper,,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Composting
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: HDPE (incl. forming),,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Composting
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: LDPE and LLDPE (incl. forming),,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Composting
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: PET (incl. forming),,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Composting
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: PP (incl. forming),,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Composting
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: PS (incl. forming),,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Composting
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: PVC (incl. forming),,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Composting
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: average plastic film,,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Composting
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: average plastic rigid,,Re-use
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Anaerobic digestion
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Closed-loop
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Composting
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Landfill
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Open-loop
+Scope 3,Waste disposal,Plastic,Plastics: average plastics,,Re-use
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Anaerobic digestion
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Closed-loop
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Composting
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Landfill
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Open-loop
+Scope 3,Waste disposal,Refuse,Commercial and industrial waste,,Re-use
+Scope 3,Waste disposal,Refuse,Household residual waste,,Anaerobic digestion
+Scope 3,Waste disposal,Refuse,Household residual waste,,Closed-loop
+Scope 3,Waste disposal,Refuse,Household residual waste,,Composting
+Scope 3,Waste disposal,Refuse,Household residual waste,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Refuse,Household residual waste,,Landfill
+Scope 3,Waste disposal,Refuse,Household residual waste,,Open-loop
+Scope 3,Waste disposal,Refuse,Household residual waste,,Re-use
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Anaerobic digestion
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Closed-loop
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Composting
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Landfill
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Open-loop
+Scope 3,Waste disposal,Refuse,Organic: food and drink waste,,Re-use
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Anaerobic digestion
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Closed-loop
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Composting
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Landfill
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Open-loop
+Scope 3,Waste disposal,Refuse,Organic: garden waste,,Re-use
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Anaerobic digestion
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Closed-loop
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Composting
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Incineration with Energy Recovery
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Landfill
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Open-loop
+Scope 3,Waste disposal,Refuse,Organic: mixed food and garden waste,,Re-use
+Scope 3,Water supply,Water supply,Water supply,,
+Scope 3,Water treatment,Water treatment,Water treatment,,

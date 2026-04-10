@@ -1,0 +1,351 @@
+Level 1,Level 2,Level 3,UOM (Simple),GHG/Unit,GHG Conversion Factor 2025,EST,decision_point__fuel_combustion_lifecycle,decision_point_supplemental_heating_value_type,Emission Factor Name,Usage UOM,UOM_Code
+Fuels,Gaseous fuels,Butane,tonnes,kg CO2e,3033.38067,Stationary Combustion-Butane,TTW,,Fuels - Gaseous fuels - Butane,tonnes,t
+Fuels,Gaseous fuels,Butane,litres,kg CO2e,1.74533,Stationary Combustion-Butane,TTW,,Fuels - Gaseous fuels - Butane,litres,L
+Fuels,Gaseous fuels,Butane,kWh (Net CV),kg CO2e,0.24107,Stationary Combustion-Butane,TTW,LHV,Fuels - Gaseous fuels - Butane,kWh (Net CV),kWh
+Fuels,Gaseous fuels,Butane,kWh (Gross CV),kg CO2e,0.22241,Stationary Combustion-Butane,TTW,HHV,Fuels - Gaseous fuels - Butane,kWh (Gross CV),kWh
+Fuels,Gaseous fuels,CNG,tonnes,kg CO2e,2575.46441,Stationary Combustion-CompressedNaturalGas,TTW,,Fuels - Gaseous fuels - CNG,tonnes,t
+Fuels,Gaseous fuels,CNG,litres,kg CO2e,0.4507,Stationary Combustion-CompressedNaturalGas,TTW,,Fuels - Gaseous fuels - CNG,litres,L
+Fuels,Gaseous fuels,CNG,kWh (Net CV),kg CO2e,0.2027,Stationary Combustion-CompressedNaturalGas,TTW,LHV,Fuels - Gaseous fuels - CNG,kWh (Net CV),kWh
+Fuels,Gaseous fuels,CNG,kWh (Gross CV),kg CO2e,0.18296,Stationary Combustion-CompressedNaturalGas,TTW,HHV,Fuels - Gaseous fuels - CNG,kWh (Gross CV),kWh
+Fuels,Gaseous fuels,LNG,tonnes,kg CO2e,2603.30441,Stationary Combustion-LiquefiedNaturalGas,TTW,,Fuels - Gaseous fuels - LNG,tonnes,t
+Fuels,Gaseous fuels,LNG,litres,kg CO2e,1.17797,Stationary Combustion-LiquefiedNaturalGas,TTW,,Fuels - Gaseous fuels - LNG,litres,L
+Fuels,Gaseous fuels,LNG,kWh (Net CV),kg CO2e,0.20489,Stationary Combustion-LiquefiedNaturalGas,TTW,LHV,Fuels - Gaseous fuels - LNG,kWh (Net CV),kWh
+Fuels,Gaseous fuels,LNG,kWh (Gross CV),kg CO2e,0.18494,Stationary Combustion-LiquefiedNaturalGas,TTW,HHV,Fuels - Gaseous fuels - LNG,kWh (Gross CV),kWh
+Fuels,Gaseous fuels,LPG,tonnes,kg CO2e,2939.36095,Stationary Combustion-LiquefiedPetroleumGas,TTW,,Fuels - Gaseous fuels - LPG,tonnes,t
+Fuels,Gaseous fuels,LPG,litres,kg CO2e,1.55713,Stationary Combustion-LiquefiedPetroleumGas,TTW,,Fuels - Gaseous fuels - LPG,litres,L
+Fuels,Gaseous fuels,LPG,kWh (Net CV),kg CO2e,0.23032,Stationary Combustion-LiquefiedPetroleumGas,TTW,LHV,Fuels - Gaseous fuels - LPG,kWh (Net CV),kWh
+Fuels,Gaseous fuels,LPG,kWh (Gross CV),kg CO2e,0.2145,Stationary Combustion-LiquefiedPetroleumGas,TTW,HHV,Fuels - Gaseous fuels - LPG,kWh (Gross CV),kWh
+Fuels,Gaseous fuels,Natural gas,tonnes,kg CO2e,2575.46441,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas,tonnes,t
+Fuels,Gaseous fuels,Natural gas,cubic metres,kg CO2e,2.06672,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas,cubic metres,m^3
+Fuels,Gaseous fuels,Natural gas,kWh (Net CV),kg CO2e,0.2027,Stationary Combustion-NaturalGas,TTW,LHV,Fuels - Gaseous fuels - Natural gas,kWh (Net CV),kWh
+Fuels,Gaseous fuels,Natural gas,kWh (Gross CV),kg CO2e,0.18296,Stationary Combustion-NaturalGas,TTW,HHV,Fuels - Gaseous fuels - Natural gas,kWh (Gross CV),kWh
+Fuels,Gaseous fuels,Natural gas (100% mineral blend),tonnes,kg CO2e,2603.30441,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas (100% mineral blend),tonnes,t
+Fuels,Gaseous fuels,Natural gas (100% mineral blend),cubic metres,kg CO2e,2.08906,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas (100% mineral blend),cubic metres,m^3
+Fuels,Gaseous fuels,Natural gas (100% mineral blend),kWh (Net CV),kg CO2e,0.20489,Stationary Combustion-NaturalGas,TTW,LHV,Fuels - Gaseous fuels - Natural gas (100% mineral blend),kWh (Net CV),kWh
+Fuels,Gaseous fuels,Natural gas (100% mineral blend),kWh (Gross CV),kg CO2e,0.18494,Stationary Combustion-NaturalGas,TTW,HHV,Fuels - Gaseous fuels - Natural gas (100% mineral blend),kWh (Gross CV),kWh
+Fuels,Gaseous fuels,Other petroleum gas,tonnes,kg CO2e,2578.24647,Stationary Combustion-RefineryGas,TTW,,Fuels - Gaseous fuels - Other petroleum gas,tonnes,t
+Fuels,Gaseous fuels,Other petroleum gas,litres,kg CO2e,0.94442,Stationary Combustion-RefineryGas,TTW,,Fuels - Gaseous fuels - Other petroleum gas,litres,L
+Fuels,Gaseous fuels,Other petroleum gas,kWh (Net CV),kg CO2e,0.19917,Stationary Combustion-RefineryGas,TTW,LHV,Fuels - Gaseous fuels - Other petroleum gas,kWh (Net CV),kWh
+Fuels,Gaseous fuels,Other petroleum gas,kWh (Gross CV),kg CO2e,0.18323,Stationary Combustion-RefineryGas,TTW,HHV,Fuels - Gaseous fuels - Other petroleum gas,kWh (Gross CV),kWh
+Fuels,Gaseous fuels,Propane,tonnes,kg CO2e,2997.63233,Stationary Combustion-Propane,TTW,,Fuels - Gaseous fuels - Propane,tonnes,t
+Fuels,Gaseous fuels,Propane,litres,kg CO2e,1.54358,Stationary Combustion-Propane,TTW,,Fuels - Gaseous fuels - Propane,litres,L
+Fuels,Gaseous fuels,Propane,kWh (Net CV),kg CO2e,0.23258,Stationary Combustion-Propane,TTW,LHV,Fuels - Gaseous fuels - Propane,kWh (Net CV),kWh
+Fuels,Gaseous fuels,Propane,kWh (Gross CV),kg CO2e,0.2141,Stationary Combustion-Propane,TTW,HHV,Fuels - Gaseous fuels - Propane,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Aviation spirit,tonnes,kg CO2e,3193.6948,Stationary Combustion-AviationGasoline,TTW,,Fuels - Liquid fuels - Aviation spirit,tonnes,t
+Fuels,Liquid fuels,Aviation spirit,litres,kg CO2e,2.33116,Stationary Combustion-AviationGasoline,TTW,,Fuels - Liquid fuels - Aviation spirit,litres,L
+Fuels,Liquid fuels,Aviation spirit,kWh (Net CV),kg CO2e,0.25666,Stationary Combustion-AviationGasoline,TTW,LHV,Fuels - Liquid fuels - Aviation spirit,kWh (Net CV),kWh
+Fuels,Liquid fuels,Aviation spirit,kWh (Gross CV),kg CO2e,0.24382,Stationary Combustion-AviationGasoline,TTW,HHV,Fuels - Liquid fuels - Aviation spirit,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Aviation turbine fuel,tonnes,kg CO2e,3178.3652,Stationary Combustion-Kerosene,TTW,,Fuels - Liquid fuels - Aviation turbine fuel,tonnes,t
+Fuels,Liquid fuels,Aviation turbine fuel,litres,kg CO2e,2.54269,Stationary Combustion-Kerosene,TTW,,Fuels - Liquid fuels - Aviation turbine fuel,litres,L
+Fuels,Liquid fuels,Aviation turbine fuel,kWh (Net CV),kg CO2e,0.26061,Stationary Combustion-Kerosene,TTW,LHV,Fuels - Liquid fuels - Aviation turbine fuel,kWh (Net CV),kWh
+Fuels,Liquid fuels,Aviation turbine fuel,kWh (Gross CV),kg CO2e,0.24758,Stationary Combustion-Kerosene,TTW,HHV,Fuels - Liquid fuels - Aviation turbine fuel,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Burning oil,tonnes,kg CO2e,3165.04181,Stationary Combustion-Kerosene,TTW,,Fuels - Liquid fuels - Burning oil,tonnes,t
+Fuels,Liquid fuels,Burning oil,litres,kg CO2e,2.54016,Stationary Combustion-Kerosene,TTW,,Fuels - Liquid fuels - Burning oil,litres,L
+Fuels,Liquid fuels,Burning oil,kWh (Net CV),kg CO2e,0.25975,Stationary Combustion-Kerosene,TTW,LHV,Fuels - Liquid fuels - Burning oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Burning oil,kWh (Gross CV),kg CO2e,0.24677,Stationary Combustion-Kerosene,TTW,HHV,Fuels - Liquid fuels - Burning oil,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Diesel (average biofuel blend),tonnes,kg CO2e,3087.94462,Stationary Combustion-Diesel,TTW,,Fuels - Liquid fuels - Diesel (average biofuel blend),tonnes,t
+Fuels,Liquid fuels,Diesel (average biofuel blend),litres,kg CO2e,2.57082,Stationary Combustion-Diesel,TTW,,Fuels - Liquid fuels - Diesel (average biofuel blend),litres,L
+Fuels,Liquid fuels,Diesel (average biofuel blend),kWh (Net CV),kg CO2e,0.25953,Stationary Combustion-Diesel,TTW,LHV,Fuels - Liquid fuels - Diesel (average biofuel blend),kWh (Net CV),kWh
+Fuels,Liquid fuels,Diesel (average biofuel blend),kWh (Gross CV),kg CO2e,0.24411,Stationary Combustion-Diesel,TTW,HHV,Fuels - Liquid fuels - Diesel (average biofuel blend),kWh (Gross CV),kWh
+Fuels,Liquid fuels,Diesel (100% mineral diesel),tonnes,kg CO2e,3203.91143,Stationary Combustion-Diesel,TTW,,Fuels - Liquid fuels - Diesel (100% mineral diesel),tonnes,t
+Fuels,Liquid fuels,Diesel (100% mineral diesel),litres,kg CO2e,2.66155,Stationary Combustion-Diesel,TTW,,Fuels - Liquid fuels - Diesel (100% mineral diesel),litres,L
+Fuels,Liquid fuels,Diesel (100% mineral diesel),kWh (Net CV),kg CO2e,0.26808,Stationary Combustion-Diesel,TTW,LHV,Fuels - Liquid fuels - Diesel (100% mineral diesel),kWh (Net CV),kWh
+Fuels,Liquid fuels,Diesel (100% mineral diesel),kWh (Gross CV),kg CO2e,0.25199,Stationary Combustion-Diesel,TTW,HHV,Fuels - Liquid fuels - Diesel (100% mineral diesel),kWh (Gross CV),kWh
+Fuels,Liquid fuels,Fuel oil,tonnes,kg CO2e,3228.89019,Stationary Combustion-FuelOil,TTW,,Fuels - Liquid fuels - Fuel oil,tonnes,t
+Fuels,Liquid fuels,Fuel oil,litres,kg CO2e,3.17492,Stationary Combustion-FuelOil,TTW,,Fuels - Liquid fuels - Fuel oil,litres,L
+Fuels,Liquid fuels,Fuel oil,kWh (Net CV),kg CO2e,0.28523,Stationary Combustion-FuelOil,TTW,LHV,Fuels - Liquid fuels - Fuel oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Fuel oil,kWh (Gross CV),kg CO2e,0.26813,Stationary Combustion-FuelOil,TTW,HHV,Fuels - Liquid fuels - Fuel oil,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Gas oil,tonnes,kg CO2e,3226.57859,Stationary Combustion-GasOil,TTW,,Fuels - Liquid fuels - Gas oil,tonnes,t
+Fuels,Liquid fuels,Gas oil,litres,kg CO2e,2.75541,Stationary Combustion-GasOil,TTW,,Fuels - Liquid fuels - Gas oil,litres,L
+Fuels,Liquid fuels,Gas oil,kWh (Net CV),kg CO2e,0.27288,Stationary Combustion-GasOil,TTW,LHV,Fuels - Liquid fuels - Gas oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Gas oil,kWh (Gross CV),kg CO2e,0.2565,Stationary Combustion-GasOil,TTW,HHV,Fuels - Liquid fuels - Gas oil,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Lubricants,tonnes,kg CO2e,3180.99992,Stationary Combustion-LubricantOil,TTW,,Fuels - Liquid fuels - Lubricants,tonnes,t
+Fuels,Liquid fuels,Lubricants,litres,kg CO2e,2.74934,Stationary Combustion-LubricantOil,TTW,,Fuels - Liquid fuels - Lubricants,litres,L
+Fuels,Liquid fuels,Lubricants,kWh (Net CV),kg CO2e,0.281,Stationary Combustion-LubricantOil,TTW,LHV,Fuels - Liquid fuels - Lubricants,kWh (Net CV),kWh
+Fuels,Liquid fuels,Lubricants,kWh (Gross CV),kg CO2e,0.26414,Stationary Combustion-LubricantOil,TTW,HHV,Fuels - Liquid fuels - Lubricants,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Naphtha,tonnes,kg CO2e,3142.3789,Stationary Combustion-Naphtha,TTW,,Fuels - Liquid fuels - Naphtha,tonnes,t
+Fuels,Liquid fuels,Naphtha,litres,kg CO2e,2.11894,Stationary Combustion-Naphtha,TTW,,Fuels - Liquid fuels - Naphtha,litres,L
+Fuels,Liquid fuels,Naphtha,kWh (Net CV),kg CO2e,0.24891,Stationary Combustion-Naphtha,TTW,LHV,Fuels - Liquid fuels - Naphtha,kWh (Net CV),kWh
+Fuels,Liquid fuels,Naphtha,kWh (Gross CV),kg CO2e,0.23647,Stationary Combustion-Naphtha,TTW,HHV,Fuels - Liquid fuels - Naphtha,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Petrol (average biofuel blend),tonnes,kg CO2e,2772.97935,Stationary Combustion-Petrol,TTW,,Fuels - Liquid fuels - Petrol (average biofuel blend),tonnes,t
+Fuels,Liquid fuels,Petrol (average biofuel blend),litres,kg CO2e,2.06916,Stationary Combustion-Petrol,TTW,,Fuels - Liquid fuels - Petrol (average biofuel blend),litres,L
+Fuels,Liquid fuels,Petrol (average biofuel blend),kWh (Net CV),kg CO2e,0.23181,Stationary Combustion-Petrol,TTW,LHV,Fuels - Liquid fuels - Petrol (average biofuel blend),kWh (Net CV),kWh
+Fuels,Liquid fuels,Petrol (average biofuel blend),kWh (Gross CV),kg CO2e,0.21956,Stationary Combustion-Petrol,TTW,HHV,Fuels - Liquid fuels - Petrol (average biofuel blend),kWh (Gross CV),kWh
+Fuels,Liquid fuels,Petrol (100% mineral petrol),tonnes,kg CO2e,3154.08213,Stationary Combustion-Petrol,TTW,,Fuels - Liquid fuels - Petrol (100% mineral petrol),tonnes,t
+Fuels,Liquid fuels,Petrol (100% mineral petrol),litres,kg CO2e,2.33984,Stationary Combustion-Petrol,TTW,,Fuels - Liquid fuels - Petrol (100% mineral petrol),litres,L
+Fuels,Liquid fuels,Petrol (100% mineral petrol),kWh (Net CV),kg CO2e,0.25431,Stationary Combustion-Petrol,TTW,LHV,Fuels - Liquid fuels - Petrol (100% mineral petrol),kWh (Net CV),kWh
+Fuels,Liquid fuels,Petrol (100% mineral petrol),kWh (Gross CV),kg CO2e,0.24159,Stationary Combustion-Petrol,TTW,HHV,Fuels - Liquid fuels - Petrol (100% mineral petrol),kWh (Gross CV),kWh
+Fuels,Liquid fuels,Processed fuel oils - residual oil,tonnes,kg CO2e,3228.89019,Stationary Combustion-FuelOil,TTW,,Fuels - Liquid fuels - Processed fuel oils - residual oil,tonnes,t
+Fuels,Liquid fuels,Processed fuel oils - residual oil,litres,kg CO2e,3.17492,Stationary Combustion-FuelOil,TTW,,Fuels - Liquid fuels - Processed fuel oils - residual oil,litres,L
+Fuels,Liquid fuels,Processed fuel oils - residual oil,kWh (Net CV),kg CO2e,0.28523,Stationary Combustion-FuelOil,TTW,LHV,Fuels - Liquid fuels - Processed fuel oils - residual oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Processed fuel oils - residual oil,kWh (Gross CV),kg CO2e,0.26813,Stationary Combustion-FuelOil,TTW,HHV,Fuels - Liquid fuels - Processed fuel oils - residual oil,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Processed fuel oils - distillate oil,tonnes,kg CO2e,3226.57859,Stationary Combustion-GasOil,TTW,,Fuels - Liquid fuels - Processed fuel oils - distillate oil,tonnes,t
+Fuels,Liquid fuels,Processed fuel oils - distillate oil,litres,kg CO2e,2.75541,Stationary Combustion-GasOil,TTW,,Fuels - Liquid fuels - Processed fuel oils - distillate oil,litres,L
+Fuels,Liquid fuels,Processed fuel oils - distillate oil,kWh (Net CV),kg CO2e,0.27288,Stationary Combustion-GasOil,TTW,LHV,Fuels - Liquid fuels - Processed fuel oils - distillate oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Processed fuel oils - distillate oil,kWh (Gross CV),kg CO2e,0.2565,Stationary Combustion-GasOil,TTW,HHV,Fuels - Liquid fuels - Processed fuel oils - distillate oil,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Refinery miscellaneous,tonnes,kg CO2e,2944.32093,Stationary Combustion-RefineryGas,TTW,,Fuels - Liquid fuels - Refinery miscellaneous,tonnes,t
+Fuels,Liquid fuels,Refinery miscellaneous,litres,kg CO2e,,Stationary Combustion-RefineryGas,TTW,,Fuels - Liquid fuels - Refinery miscellaneous,litres,L
+Fuels,Liquid fuels,Refinery miscellaneous,kWh (Net CV),kg CO2e,0.25961,Stationary Combustion-RefineryGas,TTW,LHV,Fuels - Liquid fuels - Refinery miscellaneous,kWh (Net CV),kWh
+Fuels,Liquid fuels,Refinery miscellaneous,kWh (Gross CV),kg CO2e,0.24663,Stationary Combustion-RefineryGas,TTW,HHV,Fuels - Liquid fuels - Refinery miscellaneous,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Waste oils,tonnes,kg CO2e,3219.37916,Stationary Combustion-UsedOil,TTW,,Fuels - Liquid fuels - Waste oils,tonnes,t
+Fuels,Liquid fuels,Waste oils,litres,kg CO2e,2.74924,Stationary Combustion-UsedOil,TTW,,Fuels - Liquid fuels - Waste oils,litres,L
+Fuels,Liquid fuels,Waste oils,kWh (Net CV),kg CO2e,0.27459,Stationary Combustion-UsedOil,TTW,LHV,Fuels - Liquid fuels - Waste oils,kWh (Net CV),kWh
+Fuels,Liquid fuels,Waste oils,kWh (Gross CV),kg CO2e,0.25641,Stationary Combustion-UsedOil,TTW,HHV,Fuels - Liquid fuels - Waste oils,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Marine gas oil,tonnes,kg CO2e,3245.30441,Stationary Combustion-GasOil,TTW,,Fuels - Liquid fuels - Marine gas oil,tonnes,t
+Fuels,Liquid fuels,Marine gas oil,litres,kg CO2e,2.77139,Stationary Combustion-GasOil,TTW,,Fuels - Liquid fuels - Marine gas oil,litres,L
+Fuels,Liquid fuels,Marine gas oil,kWh (Net CV),kg CO2e,0.27445,Stationary Combustion-GasOil,TTW,LHV,Fuels - Liquid fuels - Marine gas oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Marine gas oil,kWh (Gross CV),kg CO2e,0.25798,Stationary Combustion-GasOil,TTW,HHV,Fuels - Liquid fuels - Marine gas oil,kWh (Gross CV),kWh
+Fuels,Liquid fuels,Marine fuel oil,tonnes,kg CO2e,3154.75334,Stationary Combustion-FuelOil,TTW,,Fuels - Liquid fuels - Marine fuel oil,tonnes,t
+Fuels,Liquid fuels,Marine fuel oil,litres,kg CO2e,3.10202,Stationary Combustion-FuelOil,TTW,,Fuels - Liquid fuels - Marine fuel oil,litres,L
+Fuels,Liquid fuels,Marine fuel oil,kWh (Net CV),kg CO2e,0.27869,Stationary Combustion-FuelOil,TTW,LHV,Fuels - Liquid fuels - Marine fuel oil,kWh (Net CV),kWh
+Fuels,Liquid fuels,Marine fuel oil,kWh (Gross CV),kg CO2e,0.26197,Stationary Combustion-FuelOil,TTW,HHV,Fuels - Liquid fuels - Marine fuel oil,kWh (Gross CV),kWh
+Fuels,Solid fuels,Coal (industrial),tonnes,kg CO2e,2395.28994,Stationary Combustion-Coal-Bituminous,TTW,,Fuels - Solid fuels - Coal (industrial),tonnes,t
+Fuels,Solid fuels,Coal (industrial),kWh (Net CV),kg CO2e,0.33944,Stationary Combustion-Coal-Bituminous,TTW,LHV,Fuels - Solid fuels - Coal (industrial),kWh (Net CV),kWh
+Fuels,Solid fuels,Coal (industrial),kWh (Gross CV),kg CO2e,0.32246,Stationary Combustion-Coal-Bituminous,TTW,HHV,Fuels - Solid fuels - Coal (industrial),kWh (Gross CV),kWh
+Fuels,Solid fuels,Coal (electricity generation),tonnes,kg CO2e,2225.22448,Stationary Combustion-Coal-Bituminous,TTW,,Fuels - Solid fuels - Coal (electricity generation),tonnes,t
+Fuels,Solid fuels,Coal (electricity generation),kWh (Net CV),kg CO2e,0.33621,Stationary Combustion-Coal-Bituminous,TTW,LHV,Fuels - Solid fuels - Coal (electricity generation),kWh (Net CV),kWh
+Fuels,Solid fuels,Coal (electricity generation),kWh (Gross CV),kg CO2e,0.31939,Stationary Combustion-Coal-Bituminous,TTW,HHV,Fuels - Solid fuels - Coal (electricity generation),kWh (Gross CV),kWh
+Fuels,Solid fuels,Coal (domestic),tonnes,kg CO2e,2904.95234,Stationary Combustion-Coal-Bituminous,TTW,,Fuels - Solid fuels - Coal (domestic),tonnes,t
+Fuels,Solid fuels,Coal (domestic),kWh (Net CV),kg CO2e,0.36549,Stationary Combustion-Coal-Bituminous,TTW,LHV,Fuels - Solid fuels - Coal (domestic),kWh (Net CV),kWh
+Fuels,Solid fuels,Coal (domestic),kWh (Gross CV),kg CO2e,0.34721,Stationary Combustion-Coal-Bituminous,TTW,HHV,Fuels - Solid fuels - Coal (domestic),kWh (Gross CV),kWh
+Fuels,Solid fuels,Coking coal,tonnes,kg CO2e,3164.65002,Stationary Combustion-CokeMixedIndustrial,TTW,,Fuels - Solid fuels - Coking coal,tonnes,t
+Fuels,Solid fuels,Coking coal,kWh (Net CV),kg CO2e,0.37675,Stationary Combustion-CokeMixedIndustrial,TTW,LHV,Fuels - Solid fuels - Coking coal,kWh (Net CV),kWh
+Fuels,Solid fuels,Coking coal,kWh (Gross CV),kg CO2e,0.3579,Stationary Combustion-CokeMixedIndustrial,TTW,HHV,Fuels - Solid fuels - Coking coal,kWh (Gross CV),kWh
+Fuels,Solid fuels,Petroleum coke,tonnes,kg CO2e,3386.57168,Stationary Combustion-PetCoke,TTW,,Fuels - Solid fuels - Petroleum coke,tonnes,t
+Fuels,Solid fuels,Petroleum coke,kWh (Net CV),kg CO2e,0.35887,Stationary Combustion-PetCoke,TTW,LHV,Fuels - Solid fuels - Petroleum coke,kWh (Net CV),kWh
+Fuels,Solid fuels,Petroleum coke,kWh (Gross CV),kg CO2e,0.34092,Stationary Combustion-PetCoke,TTW,HHV,Fuels - Solid fuels - Petroleum coke,kWh (Gross CV),kWh
+Fuels,Solid fuels,Coal (electricity generation - home produced coal only),tonnes,kg CO2e,2221.7467,Stationary Combustion-Coal-Bituminous,TTW,,Fuels - Solid fuels - Coal (electricity generation - home produced coal only),tonnes,t
+Fuels,Solid fuels,Coal (electricity generation - home produced coal only),kWh (Net CV),kg CO2e,0.33621,Stationary Combustion-Coal-Bituminous,TTW,LHV,Fuels - Solid fuels - Coal (electricity generation - home produced coal only),kWh (Net CV),kWh
+Fuels,Solid fuels,Coal (electricity generation - home produced coal only),kWh (Gross CV),kg CO2e,0.31939,Stationary Combustion-Coal-Bituminous,TTW,HHV,Fuels - Solid fuels - Coal (electricity generation - home produced coal only),kWh (Gross CV),kWh
+Bioenergy,Biofuel,Bioethanol,litres,kg CO2e,0.00901,Stationary Combustion-Biogasoline,TTW,,Bioenergy - Biofuel - Bioethanol,litres,L
+Bioenergy,Biofuel,Bioethanol,GJ,kg CO2e,0.42339,Stationary Combustion-Biogasoline,TTW,HHV,Bioenergy - Biofuel - Bioethanol,GJ,GJ
+Bioenergy,Biofuel,Bioethanol,kg,kg CO2e,0.01135,Stationary Combustion-Biogasoline,TTW,,Bioenergy - Biofuel - Bioethanol,kg,kg
+Bioenergy,Biofuel,Biodiesel ME,litres,kg CO2e,0.16751,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel ME,litres,L
+Bioenergy,Biofuel,Biodiesel ME,GJ,kg CO2e,5.05961,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Biodiesel ME,GJ,GJ
+Bioenergy,Biofuel,Biodiesel ME,kg,kg CO2e,0.18822,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel ME,kg,kg
+Bioenergy,Biofuel,Biomethane (compressed),litres,kg CO2e,,Stationary Combustion-Biogas,TTW,,Bioenergy - Biofuel - Biomethane (compressed),litres,L
+Bioenergy,Biofuel,Biomethane (compressed),GJ,kg CO2e,0.10625,Stationary Combustion-Biogas,TTW,HHV,Bioenergy - Biofuel - Biomethane (compressed),GJ,GJ
+Bioenergy,Biofuel,Biomethane (compressed),kg,kg CO2e,0.00521,Stationary Combustion-Biogas,TTW,,Bioenergy - Biofuel - Biomethane (compressed),kg,kg
+Bioenergy,Biofuel,Biodiesel ME (from used cooking oil),litres,kg CO2e,0.16751,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel ME (from used cooking oil),litres,L
+Bioenergy,Biofuel,Biodiesel ME (from used cooking oil),GJ,kg CO2e,5.05961,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Biodiesel ME (from used cooking oil),GJ,GJ
+Bioenergy,Biofuel,Biodiesel ME (from used cooking oil),kg,kg CO2e,0.18822,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel ME (from used cooking oil),kg,kg
+Bioenergy,Biofuel,Biodiesel ME (from tallow),litres,kg CO2e,0.16751,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel ME (from tallow),litres,L
+Bioenergy,Biofuel,Biodiesel ME (from tallow),GJ,kg CO2e,5.05961,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Biodiesel ME (from tallow),GJ,GJ
+Bioenergy,Biofuel,Biodiesel ME (from tallow),kg,kg CO2e,0.18822,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel ME (from tallow),kg,kg
+Bioenergy,Biofuel,Biodiesel HVO,litres,kg CO2e,0.03558,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel HVO,litres,L
+Bioenergy,Biofuel,Biodiesel HVO,GJ,kg CO2e,1.03677,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Biodiesel HVO,GJ,GJ
+Bioenergy,Biofuel,Biodiesel HVO,kg,kg CO2e,0.04562,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Biodiesel HVO,kg,kg
+Bioenergy,Biofuel,Biopropane,litres,kg CO2e,0.00213,Stationary Combustion-BioLiquefiedPetroleumGas,TTW,,Bioenergy - Biofuel - Biopropane,litres,L
+Bioenergy,Biofuel,Biopropane,GJ,kg CO2e,0.08952,Stationary Combustion-BioLiquefiedPetroleumGas,TTW,HHV,Bioenergy - Biofuel - Biopropane,GJ,GJ
+Bioenergy,Biofuel,Biopropane,kg,kg CO2e,0.00415,Stationary Combustion-BioLiquefiedPetroleumGas,TTW,,Bioenergy - Biofuel - Biopropane,kg,kg
+Bioenergy,Biofuel,Development diesel,litres,kg CO2e,0.03705,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Development diesel,litres,L
+Bioenergy,Biofuel,Development diesel,GJ,kg CO2e,1.03677,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Development diesel,GJ,GJ
+Bioenergy,Biofuel,Development diesel,kg,kg CO2e,0.04461,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Development diesel,kg,kg
+Bioenergy,Biofuel,Development petrol,litres,kg CO2e,0.01402,Stationary Combustion-Biogasoline,TTW,,Bioenergy - Biofuel - Development petrol,litres,L
+Bioenergy,Biofuel,Development petrol,GJ,kg CO2e,0.42339,Stationary Combustion-Biogasoline,TTW,HHV,Bioenergy - Biofuel - Development petrol,GJ,GJ
+Bioenergy,Biofuel,Development petrol,kg,kg CO2e,0.0189,Stationary Combustion-Biogasoline,TTW,,Bioenergy - Biofuel - Development petrol,kg,kg
+Bioenergy,Biofuel,Off road biodiesel,litres,kg CO2e,0.16751,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Off road biodiesel,litres,L
+Bioenergy,Biofuel,Off road biodiesel,GJ,kg CO2e,5.05961,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Off road biodiesel,GJ,GJ
+Bioenergy,Biofuel,Off road biodiesel,kg,kg CO2e,0.18822,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Off road biodiesel,kg,kg
+Bioenergy,Biofuel,Biomethane (liquified),litres,kg CO2e,,Stationary Combustion-Biogas,TTW,,Bioenergy - Biofuel - Biomethane (liquified),litres,L
+Bioenergy,Biofuel,Biomethane (liquified),GJ,kg CO2e,0.10625,Stationary Combustion-Biogas,TTW,HHV,Bioenergy - Biofuel - Biomethane (liquified),GJ,GJ
+Bioenergy,Biofuel,Biomethane (liquified),kg,kg CO2e,0.00521,Stationary Combustion-Biogas,TTW,,Bioenergy - Biofuel - Biomethane (liquified),kg,kg
+Bioenergy,Biofuel,Methanol (bio),litres,kg CO2e,0.00669,Stationary Combustion-Biogasoline,TTW,,Bioenergy - Biofuel - Methanol (bio),litres,L
+Bioenergy,Biofuel,Methanol (bio),GJ,kg CO2e,0.42339,Stationary Combustion-Biogasoline,TTW,HHV,Bioenergy - Biofuel - Methanol (bio),GJ,GJ
+Bioenergy,Biofuel,Methanol (bio),kg,kg CO2e,0.00844,Stationary Combustion-Biogasoline,TTW,,Bioenergy - Biofuel - Methanol (bio),kg,kg
+Bioenergy,Biofuel,Avtur (renewable),litres,kg CO2e,0.02531,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Avtur (renewable),litres,L
+Bioenergy,Biofuel,Avtur (renewable),GJ,kg CO2e,0.7234,Stationary Combustion-Biodiesel,TTW,HHV,Bioenergy - Biofuel - Avtur (renewable),GJ,GJ
+Bioenergy,Biofuel,Avtur (renewable),kg,kg CO2e,0.03179,Stationary Combustion-Biodiesel,TTW,,Bioenergy - Biofuel - Avtur (renewable),kg,kg
+Bioenergy,Biomass,Wood logs,tonnes,kg CO2e,46.98508,Stationary Combustion-Biomass-Wood,TTW,,Bioenergy - Biomass - Wood logs,tonnes,t
+Bioenergy,Biomass,Wood logs,kWh,kg CO2e,0.0115,Stationary Combustion-Biomass-Wood,TTW,HHV,Bioenergy - Biomass - Wood logs,kWh,kWh
+Bioenergy,Biomass,Wood chips,tonnes,kg CO2e,43.43964,Stationary Combustion-Biomass-Wood,TTW,,Bioenergy - Biomass - Wood chips,tonnes,t
+Bioenergy,Biomass,Wood chips,kWh,kg CO2e,0.0115,Stationary Combustion-Biomass-Wood,TTW,HHV,Bioenergy - Biomass - Wood chips,kWh,kWh
+Bioenergy,Biomass,Wood pellets,tonnes,kg CO2e,55.19389,Stationary Combustion-Biomass-Wood,TTW,,Bioenergy - Biomass - Wood pellets,tonnes,t
+Bioenergy,Biomass,Wood pellets,kWh,kg CO2e,0.0115,Stationary Combustion-Biomass-Wood,TTW,HHV,Bioenergy - Biomass - Wood pellets,kWh,kWh
+Bioenergy,Biomass,Grass/straw,tonnes,kg CO2e,47.35709,Stationary Combustion-Biomass-AgriculturalByproducts,TTW,,Bioenergy - Biomass - Grass/straw,tonnes,t
+Bioenergy,Biomass,Grass/straw,kWh,kg CO2e,0.01273,Stationary Combustion-Biomass-AgriculturalByproducts,TTW,HHV,Bioenergy - Biomass - Grass/straw,kWh,kWh
+Bioenergy,Biogas,Biogas,tonnes,kg CO2e,1.24314,Stationary Combustion-Biogas,TTW,,Bioenergy - Biogas - Biogas,tonnes,t
+Bioenergy,Biogas,Biogas,kWh,kg CO2e,0.00022,Stationary Combustion-Biogas,TTW,HHV,Bioenergy - Biogas - Biogas,kWh,kWh
+Bioenergy,Biogas,Landfill gas,tonnes,kg CO2e,0.69696,Stationary Combustion-LandfillGas,TTW,,Bioenergy - Biogas - Landfill gas,tonnes,t
+Bioenergy,Biogas,Landfill gas,kWh,kg CO2e,0.0002,Stationary Combustion-LandfillGas,TTW,HHV,Bioenergy - Biogas - Landfill gas,kWh,kWh
+WTT- fuels,Gaseous fuels,Butane,tonnes,kg CO2e,344.30947,Stationary Combustion-Butane,WTT,,WTT- fuels - Gaseous fuels - Butane,tonnes,t
+WTT- fuels,Gaseous fuels,Butane,litres,kg CO2e,0.19765,Stationary Combustion-Butane,WTT,,WTT- fuels - Gaseous fuels - Butane,litres,L
+WTT- fuels,Gaseous fuels,Butane,kWh (Net CV),kg CO2e,0.02736,Stationary Combustion-Butane,WTT,LHV,WTT- fuels - Gaseous fuels - Butane,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,Butane,kWh (Gross CV),kg CO2e,0.02524,Stationary Combustion-Butane,WTT,HHV,WTT- fuels - Gaseous fuels - Butane,kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,CNG,tonnes,kg CO2e,530.77887,Stationary Combustion-CompressedNaturalGas,WTT,,WTT- fuels - Gaseous fuels - CNG,tonnes,t
+WTT- fuels,Gaseous fuels,CNG,litres,kg CO2e,0.09289,Stationary Combustion-CompressedNaturalGas,WTT,,WTT- fuels - Gaseous fuels - CNG,litres,L
+WTT- fuels,Gaseous fuels,CNG,kWh (Net CV),kg CO2e,0.04198,Stationary Combustion-CompressedNaturalGas,WTT,LHV,WTT- fuels - Gaseous fuels - CNG,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,CNG,kWh (Gross CV),kg CO2e,0.03789,Stationary Combustion-CompressedNaturalGas,WTT,HHV,WTT- fuels - Gaseous fuels - CNG,kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,LNG,tonnes,kg CO2e,912.22817,Stationary Combustion-LiquefiedNaturalGas,WTT,,WTT- fuels - Gaseous fuels - LNG,tonnes,t
+WTT- fuels,Gaseous fuels,LNG,litres,kg CO2e,0.41277,Stationary Combustion-LiquefiedNaturalGas,WTT,,WTT- fuels - Gaseous fuels - LNG,litres,L
+WTT- fuels,Gaseous fuels,LNG,kWh (Net CV),kg CO2e,0.07214,Stationary Combustion-LiquefiedNaturalGas,WTT,LHV,WTT- fuels - Gaseous fuels - LNG,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,LNG,kWh (Gross CV),kg CO2e,0.06512,Stationary Combustion-LiquefiedNaturalGas,WTT,HHV,WTT- fuels - Gaseous fuels - LNG,kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,LPG,tonnes,kg CO2e,349.29282,Stationary Combustion-LiquefiedPetroleumGas,WTT,,WTT- fuels - Gaseous fuels - LPG,tonnes,t
+WTT- fuels,Gaseous fuels,LPG,litres,kg CO2e,0.18551,Stationary Combustion-LiquefiedPetroleumGas,WTT,,WTT- fuels - Gaseous fuels - LPG,litres,L
+WTT- fuels,Gaseous fuels,LPG,kWh (Net CV),kg CO2e,0.02736,Stationary Combustion-LiquefiedPetroleumGas,WTT,LHV,WTT- fuels - Gaseous fuels - LPG,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,LPG,kWh (Gross CV),kg CO2e,0.02548,Stationary Combustion-LiquefiedPetroleumGas,WTT,HHV,WTT- fuels - Gaseous fuels - LPG,kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,Natural gas,tonnes,kg CO2e,423.16368,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas,tonnes,t
+WTT- fuels,Gaseous fuels,Natural gas,cubic metres,kg CO2e,0.3366,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas,cubic metres,m^3
+WTT- fuels,Gaseous fuels,Natural gas,kWh (Net CV),kg CO2e,0.03347,Stationary Combustion-NaturalGas,WTT,LHV,WTT- fuels - Gaseous fuels - Natural gas,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,Natural gas,kWh (Gross CV),kg CO2e,0.03021,Stationary Combustion-NaturalGas,WTT,HHV,WTT- fuels - Gaseous fuels - Natural gas,kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),tonnes,kg CO2e,423.16368,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas (100% mineral blend),tonnes,t
+WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),cubic metres,kg CO2e,0.3366,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas (100% mineral blend),cubic metres,m^3
+WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),kWh (Net CV),kg CO2e,0.03347,Stationary Combustion-NaturalGas,WTT,LHV,WTT- fuels - Gaseous fuels - Natural gas (100% mineral blend),kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),kWh (Gross CV),kg CO2e,0.03021,Stationary Combustion-NaturalGas,WTT,HHV,WTT- fuels - Gaseous fuels - Natural gas (100% mineral blend),kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,Other petroleum gas,tonnes,kg CO2e,302.95197,Stationary Combustion-RefineryGas,WTT,,WTT- fuels - Gaseous fuels - Other petroleum gas,tonnes,t
+WTT- fuels,Gaseous fuels,Other petroleum gas,litres,kg CO2e,0.11097,Stationary Combustion-RefineryGas,WTT,,WTT- fuels - Gaseous fuels - Other petroleum gas,litres,L
+WTT- fuels,Gaseous fuels,Other petroleum gas,kWh (Net CV),kg CO2e,0.0234,Stationary Combustion-RefineryGas,WTT,LHV,WTT- fuels - Gaseous fuels - Other petroleum gas,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,Other petroleum gas,kWh (Gross CV),kg CO2e,0.02153,Stationary Combustion-RefineryGas,WTT,HHV,WTT- fuels - Gaseous fuels - Other petroleum gas,kWh (Gross CV),kWh
+WTT- fuels,Gaseous fuels,Propane,tonnes,kg CO2e,352.67018,Stationary Combustion-Propane,WTT,,WTT- fuels - Gaseous fuels - Propane,tonnes,t
+WTT- fuels,Gaseous fuels,Propane,litres,kg CO2e,0.1817,Stationary Combustion-Propane,WTT,,WTT- fuels - Gaseous fuels - Propane,litres,L
+WTT- fuels,Gaseous fuels,Propane,kWh (Net CV),kg CO2e,0.02736,Stationary Combustion-Propane,WTT,LHV,WTT- fuels - Gaseous fuels - Propane,kWh (Net CV),kWh
+WTT- fuels,Gaseous fuels,Propane,kWh (Gross CV),kg CO2e,0.02519,Stationary Combustion-Propane,WTT,HHV,WTT- fuels - Gaseous fuels - Propane,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Aviation spirit,tonnes,kg CO2e,813.26357,Stationary Combustion-AviationGasoline,WTT,,WTT- fuels - Liquid fuels - Aviation spirit,tonnes,t
+WTT- fuels,Liquid fuels,Aviation spirit,litres,kg CO2e,0.61425,Stationary Combustion-AviationGasoline,WTT,,WTT- fuels - Liquid fuels - Aviation spirit,litres,L
+WTT- fuels,Liquid fuels,Aviation spirit,kWh (Net CV),kg CO2e,0.06582,Stationary Combustion-AviationGasoline,WTT,LHV,WTT- fuels - Liquid fuels - Aviation spirit,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Aviation spirit,kWh (Gross CV),kg CO2e,0.06253,Stationary Combustion-AviationGasoline,WTT,HHV,WTT- fuels - Liquid fuels - Aviation spirit,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Aviation turbine fuel,tonnes,kg CO2e,661.79468,Stationary Combustion-Kerosene,WTT,,WTT- fuels - Liquid fuels - Aviation turbine fuel,tonnes,t
+WTT- fuels,Liquid fuels,Aviation turbine fuel,litres,kg CO2e,0.52817,Stationary Combustion-Kerosene,WTT,,WTT- fuels - Liquid fuels - Aviation turbine fuel,litres,L
+WTT- fuels,Liquid fuels,Aviation turbine fuel,kWh (Net CV),kg CO2e,0.05424,Stationary Combustion-Kerosene,WTT,LHV,WTT- fuels - Liquid fuels - Aviation turbine fuel,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Aviation turbine fuel,kWh (Gross CV),kg CO2e,0.05153,Stationary Combustion-Kerosene,WTT,HHV,WTT- fuels - Liquid fuels - Aviation turbine fuel,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Burning oil,tonnes,kg CO2e,660.82605,Stationary Combustion-Kerosene,WTT,,WTT- fuels - Liquid fuels - Burning oil,tonnes,t
+WTT- fuels,Liquid fuels,Burning oil,litres,kg CO2e,0.53078,Stationary Combustion-Kerosene,WTT,,WTT- fuels - Liquid fuels - Burning oil,litres,L
+WTT- fuels,Liquid fuels,Burning oil,kWh (Net CV),kg CO2e,0.05424,Stationary Combustion-Kerosene,WTT,LHV,WTT- fuels - Liquid fuels - Burning oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Burning oil,kWh (Gross CV),kg CO2e,0.05153,Stationary Combustion-Kerosene,WTT,HHV,WTT- fuels - Liquid fuels - Burning oil,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Diesel (average biofuel blend),tonnes,kg CO2e,733.64436,Stationary Combustion-Diesel,WTT,,WTT- fuels - Liquid fuels - Diesel (average biofuel blend),tonnes,t
+WTT- fuels,Liquid fuels,Diesel (average biofuel blend),litres,kg CO2e,0.61101,Stationary Combustion-Diesel,WTT,,WTT- fuels - Liquid fuels - Diesel (average biofuel blend),litres,L
+WTT- fuels,Liquid fuels,Diesel (average biofuel blend),kWh (Net CV),kg CO2e,0.06181,Stationary Combustion-Diesel,WTT,LHV,WTT- fuels - Liquid fuels - Diesel (average biofuel blend),kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Diesel (average biofuel blend),kWh (Gross CV),kg CO2e,0.05816,Stationary Combustion-Diesel,WTT,HHV,WTT- fuels - Liquid fuels - Diesel (average biofuel blend),kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Diesel (100% mineral diesel),tonnes,kg CO2e,752.0276,Stationary Combustion-Diesel,WTT,,WTT- fuels - Liquid fuels - Diesel (100% mineral diesel),tonnes,t
+WTT- fuels,Liquid fuels,Diesel (100% mineral diesel),litres,kg CO2e,0.62409,Stationary Combustion-Diesel,WTT,,WTT- fuels - Liquid fuels - Diesel (100% mineral diesel),litres,L
+WTT- fuels,Liquid fuels,Diesel (100% mineral diesel),kWh (Net CV),kg CO2e,0.06291,Stationary Combustion-Diesel,WTT,LHV,WTT- fuels - Liquid fuels - Diesel (100% mineral diesel),kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Diesel (100% mineral diesel),kWh (Gross CV),kg CO2e,0.05913,Stationary Combustion-Diesel,WTT,HHV,WTT- fuels - Liquid fuels - Diesel (100% mineral diesel),kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Fuel oil,tonnes,kg CO2e,714.86545,Stationary Combustion-FuelOil,WTT,,WTT- fuels - Liquid fuels - Fuel oil,tonnes,t
+WTT- fuels,Liquid fuels,Fuel oil,litres,kg CO2e,0.69539,Stationary Combustion-FuelOil,WTT,,WTT- fuels - Liquid fuels - Fuel oil,litres,L
+WTT- fuels,Liquid fuels,Fuel oil,kWh (Net CV),kg CO2e,0.06291,Stationary Combustion-FuelOil,WTT,LHV,WTT- fuels - Liquid fuels - Fuel oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Fuel oil,kWh (Gross CV),kg CO2e,0.05913,Stationary Combustion-FuelOil,WTT,HHV,WTT- fuels - Liquid fuels - Fuel oil,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Gas oil,tonnes,kg CO2e,743.83524,Stationary Combustion-GasOil,WTT,,WTT- fuels - Liquid fuels - Gas oil,tonnes,t
+WTT- fuels,Liquid fuels,Gas oil,litres,kg CO2e,0.62665,Stationary Combustion-GasOil,WTT,,WTT- fuels - Liquid fuels - Gas oil,litres,L
+WTT- fuels,Liquid fuels,Gas oil,kWh (Net CV),kg CO2e,0.06291,Stationary Combustion-GasOil,WTT,LHV,WTT- fuels - Liquid fuels - Gas oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Gas oil,kWh (Gross CV),kg CO2e,0.05913,Stationary Combustion-GasOil,WTT,HHV,WTT- fuels - Liquid fuels - Gas oil,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Lubricants,tonnes,kg CO2e,1116.83712,Stationary Combustion-LubricantOil,WTT,,WTT- fuels - Liquid fuels - Lubricants,tonnes,t
+WTT- fuels,Liquid fuels,Lubricants,litres,kg CO2e,,Stationary Combustion-LubricantOil,WTT,,WTT- fuels - Liquid fuels - Lubricants,litres,L
+WTT- fuels,Liquid fuels,Lubricants,kWh (Net CV),kg CO2e,0.09828,Stationary Combustion-LubricantOil,WTT,LHV,WTT- fuels - Liquid fuels - Lubricants,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Lubricants,kWh (Gross CV),kg CO2e,0.09238,Stationary Combustion-LubricantOil,WTT,HHV,WTT- fuels - Liquid fuels - Lubricants,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Naphtha,tonnes,kg CO2e,640.41464,Stationary Combustion-Naphtha,WTT,,WTT- fuels - Liquid fuels - Naphtha,tonnes,t
+WTT- fuels,Liquid fuels,Naphtha,litres,kg CO2e,,Stationary Combustion-Naphtha,WTT,,WTT- fuels - Liquid fuels - Naphtha,litres,L
+WTT- fuels,Liquid fuels,Naphtha,kWh (Net CV),kg CO2e,0.05076,Stationary Combustion-Naphtha,WTT,LHV,WTT- fuels - Liquid fuels - Naphtha,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Naphtha,kWh (Gross CV),kg CO2e,0.04822,Stationary Combustion-Naphtha,WTT,HHV,WTT- fuels - Liquid fuels - Naphtha,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Petrol (average biofuel blend),tonnes,kg CO2e,777.33392,Stationary Combustion-Petrol,WTT,,WTT- fuels - Liquid fuels - Petrol (average biofuel blend),tonnes,t
+WTT- fuels,Liquid fuels,Petrol (average biofuel blend),litres,kg CO2e,0.58094,Stationary Combustion-Petrol,WTT,,WTT- fuels - Liquid fuels - Petrol (average biofuel blend),litres,L
+WTT- fuels,Liquid fuels,Petrol (average biofuel blend),kWh (Net CV),kg CO2e,0.0648,Stationary Combustion-Petrol,WTT,LHV,WTT- fuels - Liquid fuels - Petrol (average biofuel blend),kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Petrol (average biofuel blend),kWh (Gross CV),kg CO2e,0.0614,Stationary Combustion-Petrol,WTT,HHV,WTT- fuels - Liquid fuels - Petrol (average biofuel blend),kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Petrol (100% mineral petrol),tonnes,kg CO2e,815.93523,Stationary Combustion-Petrol,WTT,,WTT- fuels - Liquid fuels - Petrol (100% mineral petrol),tonnes,t
+WTT- fuels,Liquid fuels,Petrol (100% mineral petrol),litres,kg CO2e,0.60664,Stationary Combustion-Petrol,WTT,,WTT- fuels - Liquid fuels - Petrol (100% mineral petrol),litres,L
+WTT- fuels,Liquid fuels,Petrol (100% mineral petrol),kWh (Net CV),kg CO2e,0.06582,Stationary Combustion-Petrol,WTT,LHV,WTT- fuels - Liquid fuels - Petrol (100% mineral petrol),kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Petrol (100% mineral petrol),kWh (Gross CV),kg CO2e,0.06253,Stationary Combustion-Petrol,WTT,HHV,WTT- fuels - Liquid fuels - Petrol (100% mineral petrol),kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Processed fuel oils - residual oil,tonnes,kg CO2e,1132.08149,Stationary Combustion-FuelOil,WTT,,WTT- fuels - Liquid fuels - Processed fuel oils - residual oil,tonnes,t
+WTT- fuels,Liquid fuels,Processed fuel oils - residual oil,litres,kg CO2e,1.10125,Stationary Combustion-FuelOil,WTT,,WTT- fuels - Liquid fuels - Processed fuel oils - residual oil,litres,L
+WTT- fuels,Liquid fuels,Processed fuel oils - residual oil,kWh (Net CV),kg CO2e,0.09962,Stationary Combustion-FuelOil,WTT,LHV,WTT- fuels - Liquid fuels - Processed fuel oils - residual oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Processed fuel oils - residual oil,kWh (Gross CV),kg CO2e,0.09364,Stationary Combustion-FuelOil,WTT,HHV,WTT- fuels - Liquid fuels - Processed fuel oils - residual oil,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Processed fuel oils - distillate oil,tonnes,kg CO2e,1123.49881,Stationary Combustion-GasOil,WTT,,WTT- fuels - Liquid fuels - Processed fuel oils - distillate oil,tonnes,t
+WTT- fuels,Liquid fuels,Processed fuel oils - distillate oil,litres,kg CO2e,0.9465,Stationary Combustion-GasOil,WTT,,WTT- fuels - Liquid fuels - Processed fuel oils - distillate oil,litres,L
+WTT- fuels,Liquid fuels,Processed fuel oils - distillate oil,kWh (Net CV),kg CO2e,0.09501,Stationary Combustion-GasOil,WTT,LHV,WTT- fuels - Liquid fuels - Processed fuel oils - distillate oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Processed fuel oils - distillate oil,kWh (Gross CV),kg CO2e,0.08931,Stationary Combustion-GasOil,WTT,HHV,WTT- fuels - Liquid fuels - Processed fuel oils - distillate oil,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Refinery miscellaneous,tonnes,kg CO2e,348.98258,Stationary Combustion-RefineryGas,WTT,,WTT- fuels - Liquid fuels - Refinery miscellaneous,tonnes,t
+WTT- fuels,Liquid fuels,Refinery miscellaneous,litres,kg CO2e,,Stationary Combustion-RefineryGas,WTT,,WTT- fuels - Liquid fuels - Refinery miscellaneous,litres,L
+WTT- fuels,Liquid fuels,Refinery miscellaneous,kWh (Net CV),kg CO2e,0.03077,Stationary Combustion-RefineryGas,WTT,LHV,WTT- fuels - Liquid fuels - Refinery miscellaneous,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Refinery miscellaneous,kWh (Gross CV),kg CO2e,0.02923,Stationary Combustion-RefineryGas,WTT,HHV,WTT- fuels - Liquid fuels - Refinery miscellaneous,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Waste oils,tonnes,kg CO2e,1116.83712,Stationary Combustion-UsedOil,WTT,,WTT- fuels - Liquid fuels - Waste oils,tonnes,t
+WTT- fuels,Liquid fuels,Waste oils,litres,kg CO2e,,Stationary Combustion-UsedOil,WTT,,WTT- fuels - Liquid fuels - Waste oils,litres,L
+WTT- fuels,Liquid fuels,Waste oils,kWh (Net CV),kg CO2e,0.09526,Stationary Combustion-UsedOil,WTT,LHV,WTT- fuels - Liquid fuels - Waste oils,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Waste oils,kWh (Gross CV),kg CO2e,0.08895,Stationary Combustion-UsedOil,WTT,HHV,WTT- fuels - Liquid fuels - Waste oils,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Marine gas oil,tonnes,kg CO2e,743.83524,Stationary Combustion-GasOil,WTT,,WTT- fuels - Liquid fuels - Marine gas oil,tonnes,t
+WTT- fuels,Liquid fuels,Marine gas oil,litres,kg CO2e,0.62665,Stationary Combustion-GasOil,WTT,,WTT- fuels - Liquid fuels - Marine gas oil,litres,L
+WTT- fuels,Liquid fuels,Marine gas oil,kWh (Net CV),kg CO2e,0.06291,Stationary Combustion-GasOil,WTT,LHV,WTT- fuels - Liquid fuels - Marine gas oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Marine gas oil,kWh (Gross CV),kg CO2e,0.05913,Stationary Combustion-GasOil,WTT,HHV,WTT- fuels - Liquid fuels - Marine gas oil,kWh (Gross CV),kWh
+WTT- fuels,Liquid fuels,Marine fuel oil,tonnes,kg CO2e,714.86545,Stationary Combustion-FuelOil,WTT,,WTT- fuels - Liquid fuels - Marine fuel oil,tonnes,t
+WTT- fuels,Liquid fuels,Marine fuel oil,litres,kg CO2e,0.69539,Stationary Combustion-FuelOil,WTT,,WTT- fuels - Liquid fuels - Marine fuel oil,litres,L
+WTT- fuels,Liquid fuels,Marine fuel oil,kWh (Net CV),kg CO2e,0.06291,Stationary Combustion-FuelOil,WTT,LHV,WTT- fuels - Liquid fuels - Marine fuel oil,kWh (Net CV),kWh
+WTT- fuels,Liquid fuels,Marine fuel oil,kWh (Gross CV),kg CO2e,0.05913,Stationary Combustion-FuelOil,WTT,HHV,WTT- fuels - Liquid fuels - Marine fuel oil,kWh (Gross CV),kWh
+WTT- fuels,Solid fuels,Coal (industrial),tonnes,kg CO2e,418.14964,Stationary Combustion-Coal-Bituminous,WTT,,WTT- fuels - Solid fuels - Coal (industrial),tonnes,t
+WTT- fuels,Solid fuels,Coal (industrial),kWh (Net CV),kg CO2e,0.05925,Stationary Combustion-Coal-Bituminous,WTT,LHV,WTT- fuels - Solid fuels - Coal (industrial),kWh (Net CV),kWh
+WTT- fuels,Solid fuels,Coal (industrial),kWh (Gross CV),kg CO2e,0.05629,Stationary Combustion-Coal-Bituminous,WTT,HHV,WTT- fuels - Solid fuels - Coal (industrial),kWh (Gross CV),kWh
+WTT- fuels,Solid fuels,Coal (electricity generation),tonnes,kg CO2e,390.06647,Stationary Combustion-Coal-Bituminous,WTT,,WTT- fuels - Solid fuels - Coal (electricity generation),tonnes,t
+WTT- fuels,Solid fuels,Coal (electricity generation),kWh (Net CV),kg CO2e,0.05925,Stationary Combustion-Coal-Bituminous,WTT,LHV,WTT- fuels - Solid fuels - Coal (electricity generation),kWh (Net CV),kWh
+WTT- fuels,Solid fuels,Coal (electricity generation),kWh (Gross CV),kg CO2e,0.05629,Stationary Combustion-Coal-Bituminous,WTT,HHV,WTT- fuels - Solid fuels - Coal (electricity generation),kWh (Gross CV),kWh
+WTT- fuels,Solid fuels,Coal (domestic),tonnes,kg CO2e,470.95724,Stationary Combustion-Coal-Bituminous,WTT,,WTT- fuels - Solid fuels - Coal (domestic),tonnes,t
+WTT- fuels,Solid fuels,Coal (domestic),kWh (Net CV),kg CO2e,0.05925,Stationary Combustion-Coal-Bituminous,WTT,LHV,WTT- fuels - Solid fuels - Coal (domestic),kWh (Net CV),kWh
+WTT- fuels,Solid fuels,Coal (domestic),kWh (Gross CV),kg CO2e,0.05629,Stationary Combustion-Coal-Bituminous,WTT,HHV,WTT- fuels - Solid fuels - Coal (domestic),kWh (Gross CV),kWh
+WTT- fuels,Solid fuels,Coking coal,tonnes,kg CO2e,497.73658,Stationary Combustion-CokeMixedIndustrial,WTT,,WTT- fuels - Solid fuels - Coking coal,tonnes,t
+WTT- fuels,Solid fuels,Coking coal,kWh (Net CV),kg CO2e,0.05925,Stationary Combustion-CokeMixedIndustrial,WTT,LHV,WTT- fuels - Solid fuels - Coking coal,kWh (Net CV),kWh
+WTT- fuels,Solid fuels,Coking coal,kWh (Gross CV),kg CO2e,0.05629,Stationary Combustion-CokeMixedIndustrial,WTT,HHV,WTT- fuels - Solid fuels - Coking coal,kWh (Gross CV),kWh
+WTT- fuels,Solid fuels,Petroleum coke,tonnes,kg CO2e,402.62468,Stationary Combustion-PetCoke,WTT,,WTT- fuels - Solid fuels - Petroleum coke,tonnes,t
+WTT- fuels,Solid fuels,Petroleum coke,kWh (Net CV),kg CO2e,0.04267,Stationary Combustion-PetCoke,WTT,LHV,WTT- fuels - Solid fuels - Petroleum coke,kWh (Net CV),kWh
+WTT- fuels,Solid fuels,Petroleum coke,kWh (Gross CV),kg CO2e,0.04053,Stationary Combustion-PetCoke,WTT,HHV,WTT- fuels - Solid fuels - Petroleum coke,kWh (Gross CV),kWh
+WTT- fuels,Solid fuels,Coal (electricity generation - home produced coal only),tonnes,kg CO2e,389.45704,Stationary Combustion-Coal-Bituminous,WTT,,WTT- fuels - Solid fuels - Coal (electricity generation - home produced coal only),tonnes,t
+WTT- fuels,Solid fuels,Coal (electricity generation - home produced coal only),kWh (Net CV),kg CO2e,0.05925,Stationary Combustion-Coal-Bituminous,WTT,LHV,WTT- fuels - Solid fuels - Coal (electricity generation - home produced coal only),kWh (Net CV),kWh
+WTT- fuels,Solid fuels,Coal (electricity generation - home produced coal only),kWh (Gross CV),kg CO2e,0.05629,Stationary Combustion-Coal-Bituminous,WTT,HHV,WTT- fuels - Solid fuels - Coal (electricity generation - home produced coal only),kWh (Gross CV),kWh
+WTT- bioenergy,WTT- biofuel,Bioethanol,litres,kg CO2e,0.61516,Stationary Combustion-Biogasoline,WTT,,WTT- bioenergy - WTT- biofuel - Bioethanol,litres,L
+WTT- bioenergy,WTT- biofuel,Bioethanol,GJ,kg CO2e,28.909,Stationary Combustion-Biogasoline,WTT,HHV,WTT- bioenergy - WTT- biofuel - Bioethanol,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Bioethanol,kg,kg CO2e,0.77476,Stationary Combustion-Biogasoline,WTT,,WTT- bioenergy - WTT- biofuel - Bioethanol,kg,kg
+WTT- bioenergy,WTT- biofuel,Biodiesel ME,litres,kg CO2e,0.39508,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel ME,litres,L
+WTT- bioenergy,WTT- biofuel,Biodiesel ME,GJ,kg CO2e,11.933,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biodiesel ME,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biodiesel ME,kg,kg CO2e,0.44391,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel ME,kg,kg
+WTT- bioenergy,WTT- biofuel,Biomethane (compressed),litres,kg CO2e,,Stationary Combustion-Biogas,WTT,,WTT- bioenergy - WTT- biofuel - Biomethane (compressed),litres,L
+WTT- bioenergy,WTT- biofuel,Biomethane (compressed),GJ,kg CO2e,15.797,Stationary Combustion-Biogas,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biomethane (compressed),GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biomethane (compressed),kg,kg CO2e,0.77405,Stationary Combustion-Biogas,WTT,,WTT- bioenergy - WTT- biofuel - Biomethane (compressed),kg,kg
+WTT- bioenergy,WTT- biofuel,Biodiesel ME (from used cooking oil),litres,kg CO2e,0.3534,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel ME (from used cooking oil),litres,L
+WTT- bioenergy,WTT- biofuel,Biodiesel ME (from used cooking oil),GJ,kg CO2e,10.6742,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biodiesel ME (from used cooking oil),GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biodiesel ME (from used cooking oil),kg,kg CO2e,0.39708,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel ME (from used cooking oil),kg,kg
+WTT- bioenergy,WTT- biofuel,Biodiesel ME (from Tallow),litres,kg CO2e,0.53232,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel ME (from Tallow),litres,L
+WTT- bioenergy,WTT- biofuel,Biodiesel ME (from Tallow),GJ,kg CO2e,16.07836,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biodiesel ME (from Tallow),GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biodiesel ME (from Tallow),kg,kg CO2e,0.59812,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel ME (from Tallow),kg,kg
+WTT- bioenergy,WTT- biofuel,Biodiesel HVO,litres,kg CO2e,0.56439,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel HVO,litres,L
+WTT- bioenergy,WTT- biofuel,Biodiesel HVO,GJ,kg CO2e,16.445,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biodiesel HVO,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biodiesel HVO,kg,kg CO2e,0.72358,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Biodiesel HVO,kg,kg
+WTT- bioenergy,WTT- biofuel,Biopropane,litres,kg CO2e,0.15752,Stationary Combustion-BioLiquefiedPetroleumGas,WTT,,WTT- bioenergy - WTT- biofuel - Biopropane,litres,L
+WTT- bioenergy,WTT- biofuel,Biopropane,GJ,kg CO2e,6.613,Stationary Combustion-BioLiquefiedPetroleumGas,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biopropane,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biopropane,kg,kg CO2e,0.30684,Stationary Combustion-BioLiquefiedPetroleumGas,WTT,,WTT- bioenergy - WTT- biofuel - Biopropane,kg,kg
+WTT- bioenergy,WTT- biofuel,Development diesel,litres,kg CO2e,0.83338,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Development diesel,litres,L
+WTT- bioenergy,WTT- biofuel,Development diesel,GJ,kg CO2e,23.32,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Development diesel,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Development diesel,kg,kg CO2e,1.0034,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Development diesel,kg,kg
+WTT- bioenergy,WTT- biofuel,Development petrol,litres,kg CO2e,0.76505,Stationary Combustion-Biogasoline,WTT,,WTT- bioenergy - WTT- biofuel - Development petrol,litres,L
+WTT- bioenergy,WTT- biofuel,Development petrol,GJ,kg CO2e,23.097,Stationary Combustion-Biogasoline,WTT,HHV,WTT- bioenergy - WTT- biofuel - Development petrol,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Development petrol,kg,kg CO2e,1.03129,Stationary Combustion-Biogasoline,WTT,,WTT- bioenergy - WTT- biofuel - Development petrol,kg,kg
+WTT- bioenergy,WTT- biofuel,Off road biodiesel,litres,kg CO2e,0.39508,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Off road biodiesel,litres,L
+WTT- bioenergy,WTT- biofuel,Off road biodiesel,GJ,kg CO2e,11.933,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Off road biodiesel,GJ,GJ
+WTT- bioenergy,WTT- biofuel,Off road biodiesel,kg,kg CO2e,0.44391,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Off road biodiesel,kg,kg
+WTT- bioenergy,WTT- biofuel,Biomethane (liquified),litres,kg CO2e,,Stationary Combustion-Biogas,WTT,,WTT- bioenergy - WTT- biofuel - Biomethane (liquified),litres,L
+WTT- bioenergy,WTT- biofuel,Biomethane (liquified),GJ,kg CO2e,23.903,Stationary Combustion-Biogas,WTT,HHV,WTT- bioenergy - WTT- biofuel - Biomethane (liquified),GJ,GJ
+WTT- bioenergy,WTT- biofuel,Biomethane (liquified),kg,kg CO2e,1.17125,Stationary Combustion-Biogas,WTT,,WTT- bioenergy - WTT- biofuel - Biomethane (liquified),kg,kg
+WTT- bioenergy,WTT- biofuel,Methanol (bio),litres,kg CO2e,0.59414,Stationary Combustion-Biogasoline,WTT,,WTT- bioenergy - WTT- biofuel - Methanol (bio),litres,L
+WTT- bioenergy,WTT- biofuel,Methanol (bio),GJ,kg CO2e,37.597,Stationary Combustion-Biogasoline,WTT,HHV,WTT- bioenergy - WTT- biofuel - Methanol (bio),GJ,GJ
+WTT- bioenergy,WTT- biofuel,Methanol (bio),kg,kg CO2e,0.74923,Stationary Combustion-Biogasoline,WTT,,WTT- bioenergy - WTT- biofuel - Methanol (bio),kg,kg
+WTT- bioenergy,WTT- biofuel,Avtur (renewable),litres,kg CO2e,0.53386,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Avtur (renewable),litres,L
+WTT- bioenergy,WTT- biofuel,Avtur (renewable),GJ,kg CO2e,15.256,Stationary Combustion-Biodiesel,WTT,HHV,WTT- bioenergy - WTT- biofuel - Avtur (renewable),GJ,GJ
+WTT- bioenergy,WTT- biofuel,Avtur (renewable),kg,kg CO2e,0.67052,Stationary Combustion-Biodiesel,WTT,,WTT- bioenergy - WTT- biofuel - Avtur (renewable),kg,kg
+WTT- bioenergy,WTT- biomass,Wood logs,tonnes,kg CO2e,52.14,Stationary Combustion-Biomass-Wood,WTT,,WTT- bioenergy - WTT- biomass - Wood logs,tonnes,t
+WTT- bioenergy,WTT- biomass,Wood logs,kWh,kg CO2e,0.01277,Stationary Combustion-Biomass-Wood,WTT,HHV,WTT- bioenergy - WTT- biomass - Wood logs,kWh,kWh
+WTT- bioenergy,WTT- biomass,Wood chips,tonnes,kg CO2e,30.4,Stationary Combustion-Biomass-Wood,WTT,,WTT- bioenergy - WTT- biomass - Wood chips,tonnes,t
+WTT- bioenergy,WTT- biomass,Wood chips,kWh,kg CO2e,0.00792,Stationary Combustion-Biomass-Wood,WTT,HHV,WTT- bioenergy - WTT- biomass - Wood chips,kWh,kWh
+WTT- bioenergy,WTT- biomass,Wood pellets,tonnes,kg CO2e,177.0,Stationary Combustion-Biomass-Wood,WTT,,WTT- bioenergy - WTT- biomass - Wood pellets,tonnes,t
+WTT- bioenergy,WTT- biomass,Wood pellets,kWh,kg CO2e,0.03744,Stationary Combustion-Biomass-Wood,WTT,HHV,WTT- bioenergy - WTT- biomass - Wood pellets,kWh,kWh
+WTT- bioenergy,WTT- biomass,Grass/straw,tonnes,kg CO2e,68.65,Stationary Combustion-Biomass-AgriculturalByproducts,WTT,,WTT- bioenergy - WTT- biomass - Grass/straw,tonnes,t
+WTT- bioenergy,WTT- biomass,Grass/straw,kWh,kg CO2e,0.01604,Stationary Combustion-Biomass-AgriculturalByproducts,WTT,HHV,WTT- bioenergy - WTT- biomass - Grass/straw,kWh,kWh
+WTT- bioenergy,WTT- biogas,Biogas,tonnes,kg CO2e,102.85714,Stationary Combustion-Biogas,WTT,,WTT- bioenergy - WTT- biogas - Biogas,tonnes,t
+WTT- bioenergy,WTT- biogas,Biogas,kWh,kg CO2e,0.01851,Stationary Combustion-Biogas,WTT,HHV,WTT- bioenergy - WTT- biogas - Biogas,kWh,kWh
+WTT- bioenergy,WTT- biogas,Landfill gas,tonnes,kg CO2e,0.0,Stationary Combustion-LandfillGas,WTT,,WTT- bioenergy - WTT- biogas - Landfill gas,tonnes,t
+WTT- bioenergy,WTT- biogas,Landfill gas,kWh,kg CO2e,0.0,Stationary Combustion-LandfillGas,WTT,HHV,WTT- bioenergy - WTT- biogas - Landfill gas,kWh,kWh
+Transmission and distribution,Distribution - district heat & steam,5% loss,kWh,kg CO2e,0.00945,Stationary Combustion-NaturalGas,TTW,HHV,Transmission and distribution - Distribution - district heat & steam - 5% loss - kWh,kWh,kWh
+WTT- heat and steam,WTT- heat and steam,Onsite heat and steam,kWh,kg CO2e,0.03341,Stationary Combustion-NaturalGas,WTT,HHV,WTT- heat and steam - WTT- heat and steam - Onsite heat and steam - kWh,kWh,kWh
+WTT- heat and steam,WTT- heat and steam,District heat and steam,kWh,kg CO2e,0.03341,Stationary Combustion-NaturalGas,WTT,HHV,WTT- heat and steam - WTT- heat and steam - District heat and steam - kWh,kWh,kWh
+WTT- heat and steam,WTT- district heat & steam distribution,5% loss,kWh,kg CO2e,0.00176,Stationary Combustion-NaturalGas,WTT,HHV,WTT- heat and steam - WTT- district heat & steam distribution - 5% loss - kWh,kWh,kWh
+Fuels,Gaseous fuels,Natural gas,cubic metres,kg CO2e,2.06672,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas,cubic metres,m^3
+Fuels,Gaseous fuels,Natural gas (100% mineral blend),cubic metres,kg CO2e,2.08906,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas (100% mineral blend),cubic metres,m^3
+WTT- fuels,Gaseous fuels,Natural gas,cubic metres,kg CO2e,0.3366,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas,cubic metres,m^3
+WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),cubic metres,kg CO2e,0.3366,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas (100% mineral blend),cubic metres,m^3
+Fuels,Gaseous fuels,Natural gas,cubic metres,kg CO2e,2.06672,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas,cubic metres,m^3
+Fuels,Gaseous fuels,Natural gas (100% mineral blend),cubic metres,kg CO2e,2.08906,Stationary Combustion-NaturalGas,TTW,,Fuels - Gaseous fuels - Natural gas (100% mineral blend),cubic metres,m^3
+WTT- fuels,Gaseous fuels,Natural gas,cubic metres,kg CO2e,0.3366,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas,cubic metres,m^3
+WTT- fuels,Gaseous fuels,Natural gas (100% mineral blend),cubic metres,kg CO2e,0.3366,Stationary Combustion-NaturalGas,WTT,,WTT- fuels - Gaseous fuels - Natural gas (100% mineral blend),cubic metres,m^3

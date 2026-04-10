@@ -1,0 +1,407 @@
+Country_Name,State_Name
+Afghanistan,AFG
+Albania,ALB
+Algeria,DZA
+American Samoa,ASM
+Andorra,AND
+Angola,AGO
+Antigua and Barbuda,ATG
+Argentina,ARG
+Armenia,ARM
+Aruba,ABW
+Australia,ACT
+Australia,NSW
+Australia,NT
+Australia,QLD
+Australia,SA
+Australia,TAS
+Australia,VIC
+Australia,WA(AUS)
+Austria,AUT
+Azerbaijan,AZE
+Bahamas,BHS
+Bahrain,BHR
+Bangladesh,BGD
+Barbados,BRB
+Belarus,BLR
+Belgium,BEL
+Belize,BLZ
+Benin,BEN
+Bermuda,BMU
+Bhutan,BTN
+Bolivia,BOL
+Bonaire,BES
+Bosnia and Herzegovina,BA (Bosnia)
+Botswana,BWA
+Bouvet Island,BVT
+Brazil,AC
+Brazil,AL (Alagoas)
+Brazil,AM
+Brazil,AP
+Brazil,BA
+Brazil,CE
+Brazil,DF
+Brazil,ES
+Brazil,GO
+Brazil,MA (Maranhao)
+Brazil,MG
+Brazil,MS (Mato Grosso do Sul)
+Brazil,MT (Mato Grosso)
+Brazil,PA (Par?)
+Brazil,PB
+Brazil,PE
+Brazil,PI
+Brazil,PR (Paran?)
+Brazil,RJ
+Brazil,RN
+Brazil,RO (Rondonia)
+Brazil,RR
+Brazil,RS
+Brazil,SC (SantaCatarina)
+Brazil,SE
+Brazil,SP
+Brazil,TO
+British Indian Ocean Territory,IOT
+British Virgin Islands,BVI
+Brunei Darussalam,BFA
+Bulgaria,BGR
+Burkina Faso,BFA (Burkina Faso)
+Burundi,BDI
+Cambodia,KHM
+Cameroon,CMR
+Canada,AB
+Canada,BC
+Canada,MB
+Canada,NB
+Canada,NL(CAN)
+Canada,NS
+Canada,NT (CAN)
+Canada,ON
+Canada,PEI
+Canada,QC
+Canada,SK
+Canada,YT
+Cape Verde,Cape Verde
+Cayman Islands,CYM
+Central African Republic,CAF
+Chad,TCD
+Chile,Chile
+China,Anhui
+China,Beijing
+China,CHN
+China,Chongqing
+China,Fujian
+China,Gansu
+China,Guangdong
+China,Guangxi
+China,Guizhou
+China,Hainan
+China,Hebei
+China,Heilongjiang
+China,Henan
+China,HK
+China,Hubei
+China,Hunan
+China,Jiangsu
+China,Jiangxi
+China,Jilin
+China,Liaoning
+China,Macau
+China,MN (Nei Mongol)
+China,Ningxia
+China,Qinghai
+China,Shaanxi
+China,Shandong
+China,Shanghai
+China,Shanxi
+China,Sichuan
+China,Tianjin
+China,Xinjiang
+China,Xizang
+China,Yunnan
+China,Zhejiang
+Colombia,Colombia
+Comoros,COM
+"Congo, the Democratic Republic of the",COD
+Cook Islands,COK
+Costa Rica,CSA
+Cote d'lvoire,CIV
+Croatia,HRV
+Cuba,CUB
+Curacao,CUW
+Cyprus,CYP
+Czech Republic,CZE
+Denmark,DEN
+Djibouti,DJI
+Dominica,DMA
+Dominican Republic,Dominican Republic
+Ecuador,ECU
+Egypt,EGY
+El Salvador,SLV
+Equatorial Guinea,GNQ
+Eritrea,ERI
+Estonia,EST
+Eswatini,SWZ
+Ethiopia,ETH
+Faroe Islands,FRO
+Fiji Islands,FJI
+Finland,FIN
+France,FRA
+French Guiana,GUF
+French Polynesia,PYF
+Gabon,GAB
+Georgia,GEO
+Germany,GER
+Ghana,Ghana
+Greece,GRE
+Grenada,GRD
+Guadeloupe,GLP
+Guam,GU
+Guatemala,GTM
+Guinea,GIN
+Guinea-Bissau,GNB
+Guyana,GUY
+Haiti,HTI
+Honduras,HON
+Hungary,HUN
+Iceland,ISL
+India,IND
+Indonesia,IDN
+Iran,IRN
+Iraq,IRQ
+Ireland,IRL
+Israel,ISR
+Italy,ITA
+Jamaica,Jamaica
+Japan,JPN
+Jordan,JOR
+Kazakhstan,KAZ
+Kenya,KEN
+Kiribati,KIR
+Kosovo,XKX
+Kuwait,KWT
+Kyrgyzstan,KGZ
+Lao,LAO
+Latvia,LAV
+Lebanon,LBN
+Lesotho,LSO
+Liberia,LBR
+Libya,LBY
+Lichtenstein,LIE
+Lithuania,LT
+Luxembourg,LUX
+Madagascar,Madagascar
+Malawi,MWI
+Malaysia,MYS
+Maldives,MDV
+Mali,MLI
+Malta,MLT
+Marshall Islands,MHL
+Martinique,MTQ
+Mauritania,MRT
+Mauritius,MUS
+Mayotte,MYT
+Mexico,AGS
+Mexico,BCA
+Mexico,BCS
+Mexico,CAM
+Mexico,CHH
+Mexico,CHP
+Mexico,CMX
+Mexico,COA
+Mexico,COL
+Mexico,DGO
+Mexico,GRO
+Mexico,GTO
+Mexico,HGO
+Mexico,JAL
+Mexico,MEX
+Mexico,MIC
+Mexico,MOR
+Mexico,NAY
+Mexico,NLE
+Mexico,OAX
+Mexico,PUE
+Mexico,QRO
+Mexico,ROO
+Mexico,SIN
+Mexico,SLP
+Mexico,SON
+Mexico,TAB
+Mexico,TAM
+Mexico,TLA
+Mexico,VER
+Mexico,YUC
+Mexico,ZAC
+Micronesia,FSM
+Moldova,MDA
+Monaco,MCO
+Mongolia,MNG
+Montenegro,MNE
+Morocco,MAR
+Mozambique,MOZ
+Myanmar,MMR
+Namibia,NAM
+Nauru,NRU
+Nepal,NPL
+Netherlands,NED
+Netherlands Antilles,ANT
+New Caledonia,NCL
+New Zealand,NZL
+Nicaragua,NIC
+Niger,NER
+Nigeria,NGA
+Niue,NIU
+North Korea,PKR
+North Macedonia,MKD
+Northern Mariana Islands,MNP
+Norway,NOR
+Oman,OMN
+Pakistan,PAK
+Palau,PLW
+Palestine,PSE
+Panama,PAN
+Papua New Guinea,PNG
+Paraguay,PRY
+Peru,PER
+Philippines,PHI
+Poland,POL
+Portugal,POR
+Puerto Rico,PR
+Qatar,QAT
+Reunion Island,REU
+Romania,RO
+Russia,RUS
+Rwanda,RWA
+Saint Barthelemy,BLM
+Saint Helena,SHN
+Saint Kitts and Nevis,KNA
+Saint Lucia,LCA
+Saint Martin,MAF
+Saint Vincent and the Grenadines,VCT
+Samoa,WSM
+San Marino,SMR
+Sao Tome and Principe,STP
+Saudi Arabia,SAU
+Senegal,SEN
+Serbia,SRB
+Seychelles,SYC
+Sierra Leone,SLE
+Singapore,SGP
+Slovakia,SVK
+Slovenia,SVN
+Solomon Islands,SLB
+Somalia,SOM
+South Africa,ZAF
+South Korea,KOR
+South Sudan,SSD
+Spain,ESP
+Sri Lanka,Sri Lanka
+Sudan,SDN
+Suriname,SUR
+Sweden,SWE
+Switzerland,SUI
+Syria,SYR
+Taiwan (Chinese Taipei),Changhua
+Taiwan (Chinese Taipei),Chiayi
+Taiwan (Chinese Taipei),Chiayi Municipality
+Taiwan (Chinese Taipei),Hsinchu
+Taiwan (Chinese Taipei),Hsinchu Municipality
+Taiwan (Chinese Taipei),Hualien
+Taiwan (Chinese Taipei),Ilan
+Taiwan (Chinese Taipei),Kaohsiung
+Taiwan (Chinese Taipei),Kaohsiung Special Municipality
+Taiwan (Chinese Taipei),Keelung Municipality
+Taiwan (Chinese Taipei),Miaoli
+Taiwan (Chinese Taipei),Nantou
+Taiwan (Chinese Taipei),Penghu
+Taiwan (Chinese Taipei),Pingtung
+Taiwan (Chinese Taipei),Taichung
+Taiwan (Chinese Taipei),Taichung Municipality
+Taiwan (Chinese Taipei),Tainan
+Taiwan (Chinese Taipei),Tainan Municipality
+Taiwan (Chinese Taipei),Taipei
+Taiwan (Chinese Taipei),Taipei Special Municipality
+Taiwan (Chinese Taipei),Taitung
+Taiwan (Chinese Taipei),Taoyuan
+Taiwan (Chinese Taipei),TWN
+Taiwan (Chinese Taipei),Yunlin
+Tajikistan,TJK
+Tanzania,TZA
+Thailand,THA
+The Gambia,GMB
+Timor-Leste,TLS
+Togo,Togo
+Tokelau,TKL
+Tonga,TON
+Trinidad and Tobago,TTO
+Tunisia,TUN
+Turkiye,TUR
+Turkmenistan,TKM
+Tuvalu,TUV
+Uganda,UGA
+Ukraine,UKR
+United Arab Emirates,ARE
+United Kingdom,GBR
+Uruguay,URY
+USA,AK
+USA,AL
+USA,AR
+USA,AZ
+USA,CA
+USA,CO
+USA,CT
+USA,DC
+USA,DE
+USA,FL
+USA,GA
+USA,HI
+USA,IA
+USA,ID
+USA,IL
+USA,IN
+USA,KS
+USA,KY
+USA,LA
+USA,MA
+USA,MD
+USA,ME
+USA,MI
+USA,MN
+USA,MO
+USA,MS
+USA,MT
+USA,NC
+USA,ND
+USA,NE
+USA,NH
+USA,NJ
+USA,NM
+USA,NV
+USA,NY
+USA,OH
+USA,OK
+USA,OR
+USA,PA
+USA,RI
+USA,SC
+USA,SD
+USA,TN
+USA,TX
+USA,UT
+USA,VA
+USA,VT
+USA,WA
+USA,WI
+USA,WV
+USA,WY
+Uzbekistan,UZB
+Vanuatu,VUT
+Vatican City,VAT
+Venezuela,VEN
+Vietnam,VNM
+"Virgin Islands, U.S.",VI
+Western Sahara,ESH
+Yemen,YEM
+Zambia,ZMB
+Zimbabwe,ZWE

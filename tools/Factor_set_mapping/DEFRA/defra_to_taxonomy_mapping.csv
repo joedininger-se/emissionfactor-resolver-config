@@ -1,0 +1,55 @@
+defra_label,defra_level1,defra_level2,defra_level3,taxonomy_level0,taxonomy_level1,taxonomy_level2,taxonomy_level3,match_type,match_confidence,notes
+Butane,Fuels,Gaseous fuels,Butane,Stationary Combustion,Butane,,,exact,HIGH,Direct name match
+CNG,Fuels,Gaseous fuels,CNG,Stationary Combustion,CompressedNaturalGas,,,exact,HIGH,CNG = CompressedNaturalGas
+LNG,Fuels,Gaseous fuels,LNG,Stationary Combustion,LiquefiedNaturalGas,,,exact,HIGH,LNG = LiquefiedNaturalGas
+LPG,Fuels,Gaseous fuels,LPG,Stationary Combustion,LiquefiedPetroleumGas,,,exact,HIGH,LPG = LiquefiedPetroleumGas
+Natural gas,Fuels,Gaseous fuels,Natural gas,Stationary Combustion,NaturalGas,,,exact,HIGH,Direct match
+Natural gas (100% mineral blend),Fuels,Gaseous fuels,Natural gas (100% mineral blend),Stationary Combustion,NaturalGas,,,approximate,MEDIUM,Taxonomy has no mineral/bio blend distinction for natural gas; maps to generic NaturalGas
+Other petroleum gas,Fuels,Gaseous fuels,Other petroleum gas,,,,, no_match,LOW,No equivalent in taxonomy; consider adding as a new Level 1 entry under Stationary Combustion
+Propane,Fuels,Gaseous fuels,Propane,Stationary Combustion,Propane,,,exact,HIGH,Direct name match
+Aviation spirit,Fuels,Liquid fuels,Aviation spirit,Stationary Combustion,AviationGasoline,,,exact,HIGH,Aviation spirit = AviationGasoline (avgas)
+Aviation turbine fuel,Fuels,Liquid fuels,Aviation turbine fuel,Stationary Combustion,Kerosene,,,approximate,MEDIUM,Jet fuel (Avtur/ATF) is a kerosene-class fuel; taxonomy has no dedicated ATF entry
+Burning oil,Fuels,Liquid fuels,Burning oil,Stationary Combustion,HeatingOil,,,approximate,MEDIUM,Burning oil (28-sec oil) is a light heating/kerosene-class oil; closest match is HeatingOil
+Diesel (average biofuel blend),Fuels,Liquid fuels,Diesel (average biofuel blend),Stationary Combustion,Diesel,,,approximate,MEDIUM,Taxonomy has no blend distinction; maps to generic Diesel. Blend split is lost.
+Diesel (100% mineral diesel),Fuels,Liquid fuels,Diesel (100% mineral diesel),Stationary Combustion,Diesel,,,approximate,MEDIUM,Taxonomy has no mineral/bio split for diesel; maps to generic Diesel
+Fuel oil,Fuels,Liquid fuels,Fuel oil,Stationary Combustion,FuelOil,,,exact,HIGH,Direct name match
+Gas oil,Fuels,Liquid fuels,Gas oil,Stationary Combustion,GasOil,,,exact,HIGH,Direct name match
+Lubricants,Fuels,Liquid fuels,Lubricants,Stationary Combustion,LubricantOil,,,exact,HIGH,Lubricants = LubricantOil
+Naphtha,Fuels,Liquid fuels,Naphtha,Stationary Combustion,Naphtha,,,exact,HIGH,Direct name match
+Petrol (average biofuel blend),Fuels,Liquid fuels,Petrol (average biofuel blend),Stationary Combustion,Petrol,,,approximate,MEDIUM,Taxonomy has no blend distinction; maps to generic Petrol. Blend split is lost.
+Petrol (100% mineral petrol),Fuels,Liquid fuels,Petrol (100% mineral petrol),Stationary Combustion,Petrol,,,approximate,MEDIUM,Taxonomy has no mineral/bio split for petrol; maps to generic Petrol
+Processed fuel oils - residual oil,Fuels,Liquid fuels,Processed fuel oils - residual oil,Stationary Combustion,FuelOil,,,approximate,LOW,Residual fuel oil is closest to FuelOil; no processed/residual distinction in taxonomy
+Processed fuel oils - distillate oil,Fuels,Liquid fuels,Processed fuel oils - distillate oil,Stationary Combustion,GasOil,,,approximate,LOW,Distillate fuel oil is closest to GasOil; no processed/distillate distinction in taxonomy
+Refinery miscellaneous,Fuels,Liquid fuels,Refinery miscellaneous,Stationary Combustion,RefineryGas,,,approximate,LOW,DEFRA 'Refinery miscellaneous' covers mixed refinery streams; RefineryGas is closest but not identical
+Waste oils,Fuels,Liquid fuels,Waste oils,Stationary Combustion,UsedOil,,,exact,HIGH,Waste oils = UsedOil
+Marine gas oil,Fuels,Liquid fuels,Marine gas oil,,,,, no_match,MEDIUM,No marine-specific fuel in taxonomy; candidate for new entry. Physically similar to GasOil but marine-rated.
+Marine fuel oil,Fuels,Liquid fuels,Marine fuel oil,,,,, no_match,MEDIUM,No marine-specific fuel in taxonomy; candidate for new entry. Physically similar to FuelOil but marine-rated (HFO/IFO).
+Coal (industrial),Fuels,Solid fuels,Coal (industrial),Stationary Combustion,Coal,Bituminous,,approximate,MEDIUM,DEFRA classifies coal by end-use; taxonomy classifies by grade. Industrial coal is typically bituminous.
+Coal (electricity generation),Fuels,Solid fuels,Coal (electricity generation),Stationary Combustion,Coal,Bituminous,,approximate,MEDIUM,Power station coal is typically bituminous/sub-bituminous; use-case distinction not in taxonomy.
+Coal (domestic),Fuels,Solid fuels,Coal (domestic),Stationary Combustion,Coal,Anthracite,,approximate,MEDIUM,Domestic coal is often anthracite/smokeless; use-case distinction not in taxonomy.
+Coking coal,Fuels,Solid fuels,Coking coal,Stationary Combustion,CokeMixedIndustrial,,,approximate,LOW,Coking coal (metallurgical) is distinct from CokeMixedIndustrial (processed coke); consider adding CoalCoking as new entry.
+Petroleum coke,Fuels,Solid fuels,Petroleum coke,Stationary Combustion,PetCoke,,,exact,HIGH,Petroleum coke = PetCoke
+Coal (electricity generation - home produced coal only),Fuels,Solid fuels,Coal (electricity generation - home produced coal only),Stationary Combustion,Coal,Bituminous,,approximate,LOW,UK-specific sub-category of electricity generation coal; no equivalent in taxonomy. Maps to Bituminous as best guess.
+Bioethanol,Fuels,Bioenergy,Bioethanol,Stationary Combustion,Biogasoline,,,approximate,MEDIUM,Bioethanol is the primary component of biogasoline blends; no dedicated Bioethanol entry in taxonomy.
+Biodiesel ME,Fuels,Bioenergy,Biodiesel ME,Stationary Combustion,Biodiesel,,,exact,HIGH,Biodiesel ME (methyl ester) = Biodiesel
+Biomethane (compressed),Fuels,Bioenergy,Biomethane (compressed),Stationary Combustion,CompressedNaturalGas,,,approximate,MEDIUM,Biomethane compressed is functionally CNG but bio-origin; taxonomy has no bio-CNG entry. Flag as biogenic.
+Biodiesel ME (from used cooking oil),Fuels,Bioenergy,Biodiesel ME (from used cooking oil),Stationary Combustion,Biodiesel,,,approximate,MEDIUM,Taxonomy has no feedstock distinction for biodiesel; maps to generic Biodiesel. UCO feedstock info is lost.
+Biodiesel ME (from tallow),Fuels,Bioenergy,Biodiesel ME (from tallow),Stationary Combustion,Biodiesel,,,approximate,MEDIUM,Taxonomy has no feedstock distinction for biodiesel; maps to generic Biodiesel. Tallow feedstock info is lost.
+Biodiesel HVO,Fuels,Bioenergy,Biodiesel HVO,Stationary Combustion,Biodiesel,,,approximate,LOW,HVO (hydrotreated vegetable oil) has different properties from FAME biodiesel; no HVO entry in taxonomy. Candidate for new entry.
+Biopropane,Fuels,Bioenergy,Biopropane,,,,, no_match,MEDIUM,No bio-variant of propane in taxonomy; candidate for new entry under Stationary Combustion alongside Propane.
+Development diesel,Fuels,Bioenergy,Development diesel,,,,, no_match,LOW,UK-specific RTFO development fuel category; no equivalent in taxonomy. Requires new entry or exclusion.
+Development petrol,Fuels,Bioenergy,Development petrol,,,,, no_match,LOW,UK-specific RTFO development fuel category; no equivalent in taxonomy. Requires new entry or exclusion.
+Off road biodiesel,Fuels,Bioenergy,Off road biodiesel,Stationary Combustion,Biodiesel,,,approximate,LOW,Off-road biodiesel maps to generic Biodiesel; no off-road/on-road distinction in taxonomy.
+Biomethane (liquified),Fuels,Bioenergy,Biomethane (liquified),Stationary Combustion,LiquefiedNaturalGas,,,approximate,MEDIUM,Liquified biomethane is functionally LNG but bio-origin; taxonomy has no bio-LNG entry. Flag as biogenic.
+Methanol (bio),Fuels,Bioenergy,Methanol (bio),,,,, no_match,MEDIUM,No methanol entry of any kind in taxonomy; candidate for new entry under Stationary Combustion.
+Avtur (renewable),Fuels,Bioenergy,Avtur (renewable),,,,, no_match,MEDIUM,Sustainable aviation fuel (SAF); no renewable jet fuel entry in taxonomy. Candidate for new entry alongside Kerosene.
+Wood logs,Fuels,Bioenergy,Wood logs,Stationary Combustion,Biomass,Wood,,exact,HIGH,Wood logs = Biomass > Wood
+Wood chips,Fuels,Bioenergy,Wood chips,Stationary Combustion,Biomass,Wood,,exact,HIGH,Wood chips = Biomass > Wood (sub-type distinction not in taxonomy)
+Wood pellets,Fuels,Bioenergy,Wood pellets,Stationary Combustion,Biomass,Wood,,exact,HIGH,Wood pellets = Biomass > Wood (sub-type distinction not in taxonomy)
+Grass/straw,Fuels,Bioenergy,Grass/straw,Stationary Combustion,Biomass,AgriculturalByproducts,,exact,HIGH,Grass/straw = Biomass > AgriculturalByproducts
+Biogas,Fuels,Bioenergy,Biogas,Stationary Combustion,Biogas,,,exact,HIGH,Direct name match
+Landfill gas,Fuels,Bioenergy,Landfill gas,Stationary Combustion,LandfillGas,,,exact,HIGH,Direct name match
+Electricity: UK,UK electricity,,UK electricity,OffSitePurchasedPower,ElectricPower,,,exact,HIGH,UK grid electricity = OffSitePurchasedPower > ElectricPower
+5% loss,UK electricity,,5% loss,,,,, excluded,N/A,Transmission loss factor (not a fuel/activity type); handled as a multiplier/adjustment at calculation time not as a taxonomy entry
+Onsite heat and steam,Heat and steam,,Onsite,OnSiteEnergyGeneration,,,, approximate,MEDIUM,Onsite generated heat/steam maps to OnSiteEnergyGeneration; no direct heat/steam entry — fuel used for generation should be the taxonomy key
+District heat and steam,Heat and steam,,District,OffSitePurchasedPower,DistrictHeating,,,exact,HIGH,District heat = OffSitePurchasedPower > DistrictHeating; steam = OffSitePurchasedPower > Steam

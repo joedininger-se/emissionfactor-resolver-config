@@ -1,0 +1,28 @@
+﻿RA+ vehicle type,Transportation Type,Vehicle type,,,,,,,,,,,,,,Vehicle type
+Sedan,Car,Mini,,,,,,,,,,,,,,Sedan
+Sedan,Car,Supermini,,,,,,,,,,,,,,Taxi
+Sedan,Car,Lower medium,,,,,,,,,,,,,,Truck
+Sedan,Car,Upper medium,,,,,,,,,,,,,,Minivan
+Sedan,Car,Executive,,,,,,,,,,,,,,Motorcycle
+Sedan,Car,Luxury,,,,,,,,,,,,,,Bicycle
+Sedan,Car,Sports,,,,,,,,,,,,,,Scooter
+Van,Car,Dual purpose 4x4,,,,,,,,,,,,,,Moped
+Minivan,Car,MPV,,,,,,,,,,,,,,Van
+Sedan,Car,Small,,,,,,,,,,,,,,Other
+Sedan,Car,Medium,,,,,,,,,,,,,,
+Truck,Car,Large,,,,,,,,,,,,,,
+Sedan,Car,Average,,,,,,,,,,,,,,
+Truck,HGV,Rigid (>3.5 - 7.5 tonnes),,,,,,,,,,,,,,
+Truck,HGV,Rigid (>7.5 tonnes-17 tonnes),,,,,,,,,,,,,,
+Truck,HGV,Rigid (>17 tonnes),,,,,,,,,,,,,,
+Truck,HGV,All rigids,,,,,,,,,,,,,,
+Truck,HGV,Articulated (>3.5 - 33t),,,,,,,,,,,,,,
+Truck,HGV,Articulated (>33t),,,,,,,,,,,,,,
+Truck,HGV,All artics,,,,,,,,,,,,,,
+Truck,HGV,All HGVs,,,,,,,,,,,,,,
+Moped,Motorcycle,Small,,,,,,,,,,,,,,
+Motorcycle,Motorcycle,Medium,,,,,,,,,,,,,,
+Motorcycle,Motorcycle,Large,,,,,,,,,,,,,,
+Motorcycle,Motorcycle,Average,,,,,,,,,,,,,,
+Taxi,Taxi,,,,,,,,,,,,,,,
+Van,Van / LGV,Average van,,,,,,,,,,,,,,

@@ -1,0 +1,27 @@
+---
+description: Implementation rules for provider mapping Python code
+globs: tools/Factor_set_mapping/**/*.py
+alwaysApply: false
+---
+
+# Provider Mapping Python Rules
+
+Apply these rules when generating final provider outputs from Python.
+
+- Generate final output columns exactly as defined in `TEMPLATE_STANDARDS.md`.
+- Use exact core column names: `Emission Factor Name`, `EST`, `Usage UOM`, `platform_ef_year`.
+- Generate decision point columns with `decision_point_<snake_case_name>`.
+- Generate data asset columns with `data_asset_<snake_case_name>`.
+- Return empty string `""` for missing or not-applicable values. Never emit `N/A`, `None`, or `-`.
+- For `decision_point_fuel_combustion_lifecycle`, emit only `TTW`, `WTT`, or `""`.
+- For `decision_point_lifecycle_coverage_profile`, emit only `Standard`, `WTT`, `TDLoss`, or `""`.
+- For `decision_point_heating_value_type`, emit only `HHV`, `LHV`, or `""`.
+- Normalize `Usage UOM` to `reference_documentation/UOMs 1.csv` column `Uom_Code`.
+- Validate `Emission Factor Name` against `reference_documentation/EmissionFactors.csv` column `Name` when the EF exists in the platform.
+- Build `EST` with underscore-delimited taxonomy levels, platform casing, and no trailing underscores.
+- Populate `data_asset_Business Entity_Location_Country` with the platform `Country_Name` value from `reference_documentation/Country_State.csv`. Never use ISO codes (e.g. `US`, `GB`) in this column.
+- When a source has both `Country_Name` and `State_Name`, use `Country_Name` for country fields and `State_Name` only for state/subnational fields.
+- Do not emit non-schema helper/source columns in final outputs.
+- Condense final rows so the unique key is `Emission Factor Name` + `EST` + `Usage UOM`.
+
+See `TEMPLATE_STANDARDS.md` for the full schema, allowed values, and examples.

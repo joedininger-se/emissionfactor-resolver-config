@@ -1,0 +1,6 @@
+Emission Factor Name,EST,Usage UOM,platform_ef_year,decision_point_refrigerant_type,data_asset_Business Entity_Location_Country
+R134A (HFC-134A),RefrigerantsandFugitiveGases_Hydrofluorocarbons_HFC-134a,kg,2025,HFC-134a,Australia
+R22 (HCFC-22),RefrigerantsandFugitiveGases_Hydrofluorochlorocarbons_HCFC-22,kg,2025,HCFC-22,Australia
+R32 (HFC-32),RefrigerantsandFugitiveGases_Hydrofluorocarbons_HFC-32,kg,2025,HFC-32,Australia
+R404A (HFC blend),RefrigerantsandFugitiveGases_RefrigerantBlends_HP-62_FX-70/R-404A,kg,2025,R-404A,Australia
+R410A (HFC blend),RefrigerantsandFugitiveGases_RefrigerantBlends_MP-39_R-401A,kg,2025,R-401A,Australia

@@ -1,0 +1,26 @@
+---
+description: Schema rules for provider mapping CSV files
+globs: tools/Factor_set_mapping/**/*.csv
+alwaysApply: false
+---
+
+# Provider Mapping CSV Rules
+
+Apply these rules to final provider CSV outputs under `tools/Factor_set_mapping/`.
+
+- Use exact core columns in this order: `Emission Factor Name`, `EST`, `Usage UOM`, `platform_ef_year`.
+- After core columns, place `decision_point_*` columns in the order defined by `TEMPLATE_STANDARDS.md`.
+- After decision points, place `data_asset_*` columns in alphabetical order.
+- Decision point columns must use `decision_point_<snake_case_name>`.
+- Data asset columns must use `data_asset_<snake_case_name>`.
+- `Usage UOM` must match `reference_documentation/UOMs 1.csv` column `Uom_Code`.
+- `Emission Factor Name` must match `reference_documentation/EmissionFactors.csv` column `Name` when the EF exists in the platform.
+- `EST` must use underscore-delimited taxonomy segments with platform casing and no trailing underscores.
+- `data_asset_Business Entity_Location_Country` must use the platform `Country_Name` value from `reference_documentation/Country_State.csv`, not an ISO code.
+- When a source has both `Country_Name` and `State_Name`, map `Country_Name` to country fields and use `State_Name` only for state/subnational fields.
+- Use blank cells for missing values. Never use `N/A`, `null`, or `-`.
+- Omit any optional `decision_point_*` or `data_asset_*` column that is completely blank for the provider file.
+- Do not include helper columns such as `ID`, `Scope`, `Level 1-4`, `Column Text`, `Activity Name`, `da_level_*`, `mapping_confidence`, `mapping_notes`, `platform_ef_source`, or EF value columns.
+- Final rows must be unique by `Emission Factor Name` + `EST` + `Usage UOM`.
+
+See `TEMPLATE_STANDARDS.md` for the full deterministic cleanup procedure and examples.

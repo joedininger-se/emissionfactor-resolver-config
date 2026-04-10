@@ -1,0 +1,82 @@
+Emission Factor Name,EST,Usage UOM,platform_ef_year,decision_point_lifecycle_coverage_profile,decision_point_scope_2_methodology,data_asset_location_country,data_asset_location_state
+Electric Power - AL,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,AL
+Electric Power - AK,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,AK
+Electric Power - AZ,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,AZ
+Electric Power - AR,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,AR
+Electric Power - CA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,CA
+Electric Power - CO,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,CO
+Electric Power - CT,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,CT
+Electric Power - DC,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,DC
+Electric Power - DE,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,DE
+Electric Power - FL,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,FL
+Electric Power - GA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,GA
+Electric Power - HI,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,HI
+Electric Power - ID,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,ID
+Electric Power - IL,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,IL
+Electric Power - IN,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,IN
+Electric Power - IA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,IA
+Electric Power - KS,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,KS
+Electric Power - KY,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,KY
+Electric Power - LA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,LA
+Electric Power - ME,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,ME
+Electric Power - MD,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MD
+Electric Power - MA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MA
+Electric Power - MI,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MI
+Electric Power - MN,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MN
+Electric Power - MS,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MS
+Electric Power - MO,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MO
+Electric Power - MT,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,MT
+Electric Power - NE,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NE
+Electric Power - NV,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NV
+Electric Power - NH,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NH
+Electric Power - NJ,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NJ
+Electric Power - NM,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NM
+Electric Power - NY,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NY
+Electric Power - NC,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,NC
+Electric Power - ND,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,ND
+Electric Power - OH,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,OH
+Electric Power - OK,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,OK
+Electric Power - OR,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,OR
+Electric Power - PA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,PA
+Electric Power - PR,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,PR
+Electric Power - RI,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,RI
+Electric Power - SC,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,SC
+Electric Power - SD,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,SD
+Electric Power - TN,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,TN
+Electric Power - TX,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,TX
+Electric Power - UT,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,UT
+Electric Power - VT,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,VT
+Electric Power - VA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,VA
+Electric Power - WA,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,WA
+Electric Power - WV,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,WV
+Electric Power - WI,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,WI
+Electric Power - WY,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,WY
+Electric Power - ASCC Alaska Grid,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - ASCC Miscellaneous,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - WECC Southwest,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - WECC California,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - ERCOT All,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - FRCC All,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - HICC Miscellaneous,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - HICC Oahu,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - MRO East,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - MRO West,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - NPCC New England,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - WECC Northwest,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - NPCC NYC/Westchester,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - NPCC Long Island,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - NPCC Upstate NY,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - Puerto Rico Miscellaneous,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - RFC East,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - RFC Michigan,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - RFC West,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - WECC Rockies,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SPP North,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SPP South,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SERC Mississippi Valley,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SERC Midwest,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SERC South,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SERC Tennessee Valley,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - SERC Virginia/Carolina,OffSitePurchasedPower_ElectricPower,kWh,2022,Standard,Location,USA,
+Electric Power - USA,OffSitePurchasedPower_ElectricPower,MWh,2022,Standard,Location,USA,
+T&D Loss - USA,OffSitePurchasedPower_ElectricPower,MWh,2022,TDLoss,Location,USA,

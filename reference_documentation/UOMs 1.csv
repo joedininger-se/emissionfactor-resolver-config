@@ -1,0 +1,112 @@
+Group_Name,Uom_Name,Uom_Code
+A Test CP Group 1,A Test CP Unit,A
+Area,1000 Square Feet,msf
+Area,A Test CP,S
+Area,A Test CP 1,A Test CP 22
+Area,A Test CP 2,2223
+Area,SK5,SK5
+Area,Square Foot,FT^2
+Area,Square Meter,m^2
+Area,Test CP 11,asdfs
+Area,TestUOM,TESTUOM
+Area,Thousand Of Circular Mils,kcmil
+AREA1,three,three
+Data Storage,Exabyte,EB
+Data Storage,Gigabyte,GB
+Data Storage,Kilobyte,KB
+Data Storage,Megabyte,MB
+Data Storage,Petabyte,PB
+Data Storage,Terabyte,TB
+Density,Miligram Per Liter,mg/L
+Distance,Kilometer,km
+Distance,Mile,mi
+Emission,Gram CO2 Equivalent,g CO2-e
+Emission,Kilogram CO2 Equivalent,kg CO2-e
+Emission,Metric Ton CO2 Equivalent,t CO2-e
+Emission,Pound CO2 Equivalent,lbs CO2-e
+Energy,British Thermal Unit,Btu
+Energy,Decatherm,Dth
+Energy,Gigacalorie,Gcal
+Energy,Gigajoule,GJ
+Energy,Gigawatt-hour,GWh
+Energy,Kilo British Thermal Unit,kBtu
+Energy,Kilowatt-hour,kWh
+Energy,Megacalorie,Mcal
+Energy,Megajoule,MJ
+Energy,Megawatt-hour,MWh
+Energy,Million British Thermal Units,MMBtu
+Energy,Terajoule,TJ
+Energy,Therm,thm
+Energy Transfer,Ton Hour,ton hour
+Flow Rate,Cubic Meter Per Hour,m^3/h
+Freight,Kilogram Kilometer,kg.km
+Freight,Metric Ton-Kilometer,ton-km
+Freight,Metric Ton-Mile,ton-mi
+Freight,Short Ton-Mile,st-mi
+General,Number,number
+General,Percent,%
+General,Person,Person
+General,Room Night,room_night
+General,Unit,unit
+Intensity,Kilowatt Hour Per Cubic Meter,kWh/m^3
+Intensity,Kilowatt Hour Per Normal Cubic Meter,kWh/Nm^3
+Mass,100 Pounds,100 lb
+Mass,Decatonne,dat
+Mass,Gram,g
+Mass,Kilogram,kg
+Mass,Kilopound,klb
+Mass,Long Ton,LT
+Mass,Metric Ton,t
+Mass,Miligram,mg
+Mass,Milipound,mlb
+Mass,Pound,lb
+Mass,Short Tons,st
+Power,Kilovolt-Amper,kVa
+Power,Kilowatt,kW
+Power,Kilowatt Hour Per Day,kWh/day
+Power,Kilowatt Hour Per Hour,kWh/h
+Power,Megajoule Per Hour,MJ/h
+Power,Megawatt,MW
+QE Testing - Another UoM Group,QE Testing - A Third UoM,QTATU
+QE Testing - Another UoM Group,QE Testing - The Fourth UoM,QTFU
+QE Testing - UoM Group,QE Testing - Another UoM,QTAU
+QE Testing - UoM Group,QE Testing - UoM,QTU
+Test CP Group 2,U1,U1
+Test CP Group 2,U2,ert
+Test CP Group 2,U3,eewr
+Time,Day,days
+Time,Hour,hour
+Voltage,Kilovolt,kV
+Volume,10 Cubic Feet,10 cf
+Volume,10 Cubic Meters,10 m^3
+Volume,10 Gallons,10 gal
+Volume,10 Kilo Gallons,10 kgal
+Volume,1000 Cubic Feet,Mcf
+Volume,1000 Cubic Meters,Mm^3
+Volume,Acre-Foot,acre-foot
+Volume,Barrel,barrel
+Volume,Billion Cubic Feet,Bcf
+Volume,Centum Cubic Feet,ccf
+Volume,Centum Cubic Meter,ccm
+Volume,Centum Gallon,cgal
+Volume,Cubic Decameter,dam^3
+Volume,Cubic Feet,ft^3
+Volume,Cubic Kilometer,km^3
+Volume,Cubic Meter,m^3
+Volume,Cubic Yard,yd^3
+Volume,Deca Imperial Gallon,DIGL
+Volume,Gallon,gal
+Volume,Gross Ton,gross ton
+Volume,Hectocubic Feet,hcf
+Volume,Hectogallon,hgal
+Volume,Hectoliter,hl
+Volume,Imperial Gallon,igl
+Volume,Imperial Kilogallon,ikgal
+Volume,Kilogallon,kgal
+Volume,Kiloliter,kL
+Volume,Liter,L
+Volume,Megaliter,megaliter
+Volume,Miligallon,milligal
+Volume,Mililiter,ml
+Volume,Million Cubic Feet,MMcf
+Volume,Million Gallon,Mgal

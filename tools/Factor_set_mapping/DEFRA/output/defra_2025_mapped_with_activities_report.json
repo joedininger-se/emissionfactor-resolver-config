@@ -1,0 +1,38 @@
+﻿{
+    "unmatched":  {
+                      "level1":  {
+
+                                 },
+                      "waste_material":  {
+                                             "UNMATCHED_MATERIAL_USE:Batteries - NiMh":  4,
+                                             "UNMATCHED_MATERIAL_USE:Batteries - Alkaline":  4,
+                                             "UNMATCHED_MATERIAL_USE:Compost derived from garden waste":  4,
+                                             "UNMATCHED_MATERIAL_USE:Compost derived from food and garden waste":  4,
+                                             "UNMATCHED_MATERIAL_USE:Batteries - Li ion":  4
+                                         },
+                      "countries_unrecognized":  {
+
+                                                 },
+                      "waste_route":  {
+
+                                      },
+                      "stationary_fuel":  {
+
+                                          }
+                  },
+    "row_count":  8760,
+    "counts":  {
+                   "da_level_0":  {
+                                      "Freight and Transportation":  2426,
+                                      "Outside of scopes":  58,
+                                      "OffSitePurchasedPower":  713,
+                                      "Water":  2,
+                                      "Refrigerants and Fugitive Gases":  498,
+                                      "EmployeeCommuting":  3,
+                                      "Stationary Combustion":  712,
+                                      "Waste":  462,
+                                      "Waste_Wastewater":  2,
+                                      "Person Travel":  3884
+                                  }
+               }
+}

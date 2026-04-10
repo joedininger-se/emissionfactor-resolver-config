@@ -1,0 +1,199 @@
+Emission Factor Name,EST,Usage UOM,platform_ef_year,decision_point_fuel_combustion_lifecycle,decision_point_lifecycle_coverage_profile,decision_point_heating_value_type,decision_point_vehicle_sub_type,decision_point_vehicle_type,decision_point_disposal_route,decision_point_scope_2_methodology,data_asset_Business Entity_Location_Country,data_asset_Business Entity_Location_State
+"A biogas that is captured for combustion, other than those mentioned in the items above",StationaryCombustion_Biogas,GJ,2025,TTW,,HHV,,,,,Australia,
+Anthracite,StationaryCombustion_Coal_Anthracite,GJ,2025,TTW,,HHV,,,,,Australia,
+Automotive gasoline/petrol (other than for use as fuel in an aircraft),StationaryCombustion_Petrol,GJ,2025,TTW,,HHV,,,,,Australia,
+Automotive gasoline/petrol (other than for use as fuel in an aircraft),StationaryCombustion_Petrol,GJ,2025,WTT,,HHV,,,,,Australia,
+Aviation - Gasoline for use as fuel in an aircraft,MobileCombustion_AviationGasoline,GJ,2025,TTW,,HHV,,,,,Australia,
+Aviation - Gasoline for use as fuel in an aircraft - WTT,MobileCombustion_AviationGasoline,GJ,2025,WTT,,HHV,,,,,Australia,
+Aviation - Kerosene for use as fuel in an aircraft,MobileCombustion_JetFuelA1,GJ,2025,TTW,,HHV,,,,,Australia,
+Aviation - Kerosene for use as fuel in an aircraft - WTT,MobileCombustion_JetFuelA1,GJ,2025,WTT,,HHV,,,,,Australia,
+Aviation - Renewable aviation kerosene,MobileCombustion_JetFuelA1,GJ,2025,TTW,,HHV,,,,,Australia,
+Aviation gasoline,StationaryCombustion_AviationGasoline,GJ,2025,TTW,,HHV,,,,,Australia,
+Aviation gasoline - WTT,StationaryCombustion_AviationGasoline,GJ,2025,WTT,,HHV,,,,,Australia,
+Aviation turbine fuel/kerosene,StationaryCombustion_Kerosene,GJ,2025,TTW,,HHV,,,,,Australia,
+Aviation turbine fuel/kerosene - WTT,StationaryCombustion_Kerosene,GJ,2025,WTT,,HHV,,,,,Australia,
+Bagasse,StationaryCombustion_Biomass_AgriculturalByproducts,GJ,2025,TTW,,HHV,,,,,Australia,
+Biodiesel,StationaryCombustion_Biodiesel,GJ,2025,TTW,,HHV,,,,,Australia,
+Biofuels other than those mentioned in the items above and below,StationaryCombustion_Biomass_AgriculturalByproducts,GJ,2025,TTW,,HHV,,,,,Australia,
+"Biomass, municipal and industrial materials, if combusted to produce heat or electricity",StationaryCombustion_Biomass_AgriculturalByproducts,GJ,2025,TTW,,HHV,,,,,Australia,
+Biomethane,StationaryCombustion_Biogas,GJ,2025,TTW,,HHV,,,,,Australia,
+Bituminous coal,StationaryCombustion_Coal_Bituminous,GJ,2025,TTW,,HHV,,,,,Australia,
+Bituminous coal - WTT,StationaryCombustion_Coal_Bituminous,GJ,2025,WTT,,HHV,,,,,Australia,
+Blast furnace gas,StationaryCombustion_RefineryGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Brown coal (lignite),StationaryCombustion_Coal_Lignite,GJ,2025,TTW,,HHV,,,,,Australia,
+Brown coal (lignite) - WTT,StationaryCombustion_Coal_Lignite,GJ,2025,WTT,,HHV,,,,,Australia,
+Cars and light commercial vehicles - Biodiesel,MobileCombustion_Biodiesel,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Diesel oil,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Diesel oil - WTT,MobileCombustion_Diesel,GJ,2025,WTT,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Ethanol,MobileCombustion_Biogasoline,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Fuel oil,MobileCombustion_GasOil,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Fuel oil - WTT,MobileCombustion_GasOil,GJ,2025,WTT,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Gasoline,MobileCombustion_Petrol,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Gasoline - WTT,MobileCombustion_Petrol,GJ,2025,WTT,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Liquefied petroleum gas,MobileCombustion_LiquidPetroleumGas,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Liquefied petroleum gas (LPG) - WTT,MobileCombustion_LiquidPetroleumGas,GJ,2025,WTT,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Other biofuels,MobileCombustion_Biogasoline,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Cars and light commercial vehicles - Renewable diesel,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Sedan,PassengerCar,,,Australia,
+Charcoal,StationaryCombustion_Biomass_Wood,GJ,2025,TTW,,HHV,,,,,Australia,
+Clay Materials - Australian Capital Territory,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,ACT
+Clay Materials - New South Wales,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,NSW
+Clay Materials - Northern Territory,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,NT
+Clay Materials - Queensland,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,QLD
+Clay Materials - South Australia,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,SA
+Clay Materials - Tasmania,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,TAS
+Clay Materials - Victoria,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,VIC
+Clay Materials - Western Australia,IndustrialProcessEmissions_ClayMaterials_Carbonates,t,2025,TTW,,,,,,,Australia,WA(AUS)
+Coal briquettes,StationaryCombustion_Biomass_Wood,GJ,2025,TTW,,HHV,,,,,Australia,
+Coal coke,StationaryCombustion_CokeMixedIndustrial,GJ,2025,TTW,,HHV,,,,,Australia,
+Coal mine waste gas that is captured for combustion,StationaryCombustion_NaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Coal seam methane that is captured for combustion,StationaryCombustion_NaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Coal tar,StationaryCombustion_CokeMixedIndustrial,GJ,2025,TTW,,HHV,,,,,Australia,
+Coke oven gas,StationaryCombustion_RefineryGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Coking coal,StationaryCombustion_CokeMixedIndustrial,GJ,2025,TTW,,HHV,,,,,Australia,
+Coking coal - WTT,StationaryCombustion_CokeMixedIndustrial,GJ,2025,WTT,,HHV,,,,,Australia,
+Compressed natural gas (reverting to standard conditions),StationaryCombustion_CompressedNaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Crude oil including crude oil condensates,StationaryCombustion_CrudeOil,GJ,2025,TTW,,HHV,,,,,Australia,
+Diesel oil,StationaryCombustion_Diesel,GJ,2025,TTW,,HHV,,,,,Australia,
+Diesel oil - WTT,StationaryCombustion_Diesel,GJ,2025,WTT,,HHV,,,,,Australia,
+Dolomite,IndustrialProcessEmissions_Calcination_Dolomite,t,2025,TTW,,,,,,,Australia,
+Dry wood,StationaryCombustion_Biomass_Wood,GJ,2025,TTW,,HHV,,,,,Australia,
+Electric Power - Australian Capital Territory,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,ACT
+Electric Power - Darwin Katherine Interconnected System (DKIS),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,NT
+Electric Power - National,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,
+Electric Power - National,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,Market,Australia,
+Electric Power - New South Wales,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,NSW
+Electric Power - Queensland,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,QLD
+Electric Power - South Australia,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,SA
+Electric Power - South West Interconnected System (SWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,WA(AUS)
+Electric Power - T&D Loss - Australian Capital Territory,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,ACT
+Electric Power - T&D Loss - Darwin Katherine Interconnected System (DKIS),OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,NT
+Electric Power - T&D Loss - National,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,
+Electric Power - T&D Loss - National,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,Market,Australia,
+Electric Power - T&D Loss - New South Wales,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,NSW
+Electric Power - T&D Loss - Queensland,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,QLD
+Electric Power - T&D Loss - South Australia,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,SA
+Electric Power - T&D Loss - South West Interconnected System (SWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,WA(AUS)
+Electric Power - T&D Loss - Tasmania,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,TAS
+Electric Power - T&D Loss - Victoria,OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,VIC
+Electric Power - T&D Loss - Western Australia - North Western Interconnected System (NWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,,TDLoss,,,,,,Australia,WA(AUS)
+Electric Power - Tasmania,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,TAS
+Electric Power - Victoria,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,VIC
+Electric Power - WTT - Australian Capital Territory,OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,ACT
+Electric Power - WTT - Darwin Katherine Interconnected System (DKIS),OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,NT
+Electric Power - WTT - New South Wales,OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,NSW
+Electric Power - WTT - Queensland,OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,QLD
+Electric Power - WTT - South Australia,OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,SA
+Electric Power - WTT - South-West Interconnected System (SWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,WA(AUS)
+Electric Power - WTT - Tasmania,OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,TAS
+Electric Power - WTT - Victoria,OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,VIC
+Electric Power - WTT - Western Australia - North-Western Interconnected System (NWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,WTT,WTT,,,,,,Australia,WA(AUS)
+Electric Power - Western Australia - North Western Interconnected System (NWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,WA(AUS)
+Electric Power Carbon Credit - National Electricity Market (NEM),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,
+Electric Power Carbon Credit - Northern territory - Darwin Katherine Interconnected System (DKIS),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,NT
+Electric Power Carbon Credit - Off-grid,OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,
+Electric Power Carbon Credit - Western Australia - North Western Interconnected System (NWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,WA(AUS)
+Electric Power Carbon Credit - Western Australia - South West Interconnected System (SWIS),OffSitePurchasedPower_ElectricPower,kWh,2025,TTW,Standard,,,,,,Australia,WA(AUS)
+Ethane,StationaryCombustion_Ethane,GJ,2025,TTW,,HHV,,,,,Australia,
+Ethane - WTT - New South Wales,StationaryCombustion_Ethane,GJ,2025,WTT,,,,,,,Australia,NSW
+Ethane - WTT - Victoria,StationaryCombustion_Ethane,GJ,2025,WTT,,,,,,,Australia,VIC
+Ethanol for use as a fuel in an internal combustion engine,StationaryCombustion_Biogasoline,GJ,2025,TTW,,HHV,,,,,Australia,
+Fuel oil,StationaryCombustion_FuelOil,GJ,2025,TTW,,HHV,,,,,Australia,
+Fuel oil - WTT,StationaryCombustion_FuelOil,GJ,2025,WTT,,HHV,,,,,Australia,
+Gaseous fossil fuels other than those mentioned in the items above,StationaryCombustion_RefineryGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Green and air dried wood,StationaryCombustion_Biomass_Wood,GJ,2025,TTW,,HHV,,,,,Australia,
+Heating oil,StationaryCombustion_HeatingOil,GJ,2025,TTW,,HHV,,,,,Australia,
+Heating oil - WTT,StationaryCombustion_HeatingOil,GJ,2025,WTT,,HHV,,,,,Australia,
+Heavy duty vehicles - Compressed natural gas,MobileCombustion_CompressedNaturalGas,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Compressed natural gas - WTT,MobileCombustion_CompressedNaturalGas,GJ,2025,WTT,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Diesel oil - Euro i,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Diesel oil - Euro i - WTT,MobileCombustion_Diesel,GJ,2025,WTT,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Diesel oil - Euro iii,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Diesel oil - Euro iii - WTT,MobileCombustion_Diesel,GJ,2025,WTT,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Diesel oil - Euro iv or higher,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Diesel oil - Euro iv or higher - WTT,MobileCombustion_Diesel,GJ,2025,WTT,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Liquefied natural gas,MobileCombustion_NaturalGas,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Liquefied natural gas - WTT,MobileCombustion_NaturalGas,GJ,2025,WTT,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Renewable diesel - Euro i,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Renewable diesel - Euro iii,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Heavy duty vehicles - Renewable diesel - Euro iv or higher,MobileCombustion_Diesel,GJ,2025,TTW,,HHV,Truck,HeavyDutyTruck,,,Australia,
+Hydrogen,StationaryCombustion_Hydrogen,GJ,2025,TTW,,HHV,,,,,Australia,
+"Industrial materials that are derived from fossil fuels, if recycled and combusted to produce heat or electricity",Waste_IndustrialHazardousWaste,GJ,2025,TTW,,HHV,,,,,Australia,
+Kerosene (other than for use as fuel in an aircraft),StationaryCombustion_Kerosene,GJ,2025,TTW,,HHV,,,,,Australia,
+Kerosene (other than for use as fuel in an aircraft) - WTT,StationaryCombustion_Kerosene,GJ,2025,WTT,,HHV,,,,,Australia,
+Landfill biogas that is captured for combustion (methane only),StationaryCombustion_Biogas,GJ,2025,TTW,,HHV,,,,,Australia,
+Light duty vehicles - Compressed natural gas,MobileCombustion_CompressedNaturalGas,GJ,2025,TTW,,HHV,Sedan,LightDutyTruck,,,Australia,
+Light duty vehicles - Compressed natural gas - WTT,MobileCombustion_CompressedNaturalGas,GJ,2025,WTT,,HHV,Sedan,LightDutyTruck,,,Australia,
+Light duty vehicles - Liquefied natural gas,MobileCombustion_NaturalGas,GJ,2025,TTW,,HHV,Sedan,LightDutyTruck,,,Australia,
+Light duty vehicles - Liquefied natural gas - WTT,MobileCombustion_NaturalGas,GJ,2025,WTT,,HHV,Sedan,LightDutyTruck,,,Australia,
+Limestone (calcium carbonate),IndustrialProcessEmissions_Calcination_Limestone,t,2025,TTW,,,,,,,Australia,
+Liquefied aromatic hydrocarbons,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Liquefied aromatic hydrocarbons - WTT,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,WTT,,HHV,,,,,Australia,
+Liquefied natural gas,StationaryCombustion_LiquefiedNaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Liquefied petroleum gas (LPG),StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Liquefied petroleum gas (LPG) - WTT,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,WTT,,HHV,,,,,Australia,
+Magnesium carbonate,IndustrialProcessEmissions_Calcination_MagnesiumCarbonate,t,2025,TTW,,,,,,,Australia,
+Naphtha,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Naphtha - WTT,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,WTT,,HHV,,,,,Australia,
+Natural Gas - WTT -Metro - ACT,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,ACT
+Natural Gas - WTT -Metro - New South Wales,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,NSW
+Natural Gas - WTT -Metro - Queensland,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,QLD
+Natural Gas - WTT -Metro - South Australia,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,SA
+Natural Gas - WTT -Metro - Victoria,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,VIC
+Natural Gas - WTT -Metro - Western Australia,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,WA(AUS)
+Natural Gas - WTT -Non-Metro - ACT,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,ACT
+Natural Gas - WTT -Non-Metro - New South Wales,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,NSW
+Natural Gas - WTT -Non-Metro - Queensland,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,QLD
+Natural Gas - WTT -Non-Metro - South Australia,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,SA
+Natural Gas - WTT -Non-Metro - Victoria,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,VIC
+Natural Gas - WTT -Non-Metro - Western Australia,StationaryCombustion_NaturalGas,GJ,2025,WTT,,,,,,,Australia,WA(AUS)
+Natural gas distributed in a pipeline,StationaryCombustion_NaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+"Non-biomass municipal materials, if combusted to produce heat or electricity",Waste_MixedMunicipalSolidWaste,GJ,2025,TTW,,HHV,,,,,Australia,
+Other natural gas liquids,StationaryCombustion_LiquefiedNaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+"Passenger car tyres, if recycled and combusted to produce heat or electricity",StationaryCombustion_Tire_DerivedFuel,GJ,2025,TTW,,HHV,,,,,Australia,
+Petroleum based greases,StationaryCombustion_LubricantOil,GJ,2025,TTW,,HHV,,,,,Australia,
+Petroleum based greases - WTT,StationaryCombustion_LubricantOil,GJ,2025,WTT,,HHV,,,,,Australia,
+"Petroleum based oils (other than petroleum based oil used as fuel), e.g. lubricants",StationaryCombustion_LubricantOil,GJ,2025,TTW,,HHV,,,,,Australia,
+"Petroleum based oils (other than petroleum based oil used as fuel), e.g. lubricants",StationaryCombustion_LubricantOil,GJ,2025,WTT,,HHV,,,,,Australia,
+Petroleum based products other than mentioned in the items above,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Petroleum based products other than mentioned in the items above - WTT,StationaryCombustion_LiquefiedPetroleumGas,GJ,2025,WTT,,HHV,,,,,Australia,
+Petroleum coke,StationaryCombustion_PetCoke,GJ,2025,TTW,,HHV,,,,,Australia,
+Petroleum coke - WTT,StationaryCombustion_PetCoke,GJ,2025,WTT,,HHV,,,,,Australia,
+Primary solid biomass fuels other than those mentioned in the items above,StationaryCombustion_Biomass_AgriculturalByproducts,GJ,2025,TTW,,HHV,,,,,Australia,
+Refinery coke,StationaryCombustion_PetCoke,GJ,2025,TTW,,HHV,,,,,Australia,
+Refinery coke - WTT,StationaryCombustion_PetCoke,GJ,2025,WTT,,HHV,,,,,Australia,
+Refinery gas and liquids,StationaryCombustion_RefineryGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Refinery gas and liquids - WTT,StationaryCombustion_RefineryGas,GJ,2025,WTT,,HHV,,,,,Australia,
+Renewable aviation kerosene,StationaryCombustion_Kerosene,GJ,2025,TTW,,HHV,,,,,Australia,
+Renewable diesel,StationaryCombustion_Diesel,GJ,2025,TTW,,HHV,,,,,Australia,
+Sludge biogas that is captured for combustion (methane only),StationaryCombustion_Biogas,GJ,2025,TTW,,HHV,,,,,Australia,
+Soda Ash Use,IndustrialProcessEmissions_SodaAsh_Use,t,2025,TTW,,,,,,,Australia,
+Solid fossil fuels other than those mentioned in the items above,StationaryCombustion_Coal_Lignite,GJ,2025,TTW,,HHV,,,,,Australia,
+Solvents: mineral turpentine or white spirits,StationaryCombustion_SpecialNaphtha,GJ,2025,TTW,,HHV,,,,,Australia,
+Solvents: mineral turpentine or white spirits - WTT,StationaryCombustion_SpecialNaphtha,GJ,2025,WTT,,HHV,,,,,Australia,
+Sub-bituminous coal,StationaryCombustion_Coal_SubBituminous,GJ,2025,TTW,,HHV,,,,,Australia,
+Sub-bituminous coal - WTT,StationaryCombustion_Coal_SubBituminous,GJ,2025,WTT,,HHV,,,,,Australia,
+Sulphite lyes,StationaryCombustion_BlackLiquor,GJ,2025,TTW,,HHV,,,,,Australia,
+Town gas,StationaryCombustion_Towngas,GJ,2025,TTW,,HHV,,,,,Australia,
+"Truck and off-road tyres, if recycled and combusted to produce heat or electricity",StationaryCombustion_Tire_DerivedFuel,GJ,2025,TTW,,HHV,,,,,Australia,
+Unprocessed natural gas,StationaryCombustion_NaturalGas,GJ,2025,TTW,,HHV,,,,,Australia,
+Waste - Food,Waste_Organics,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Garden and green,Waste_Organics,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Landfill - Commercial and industrial waste,Waste_IndustrialHazardousWaste,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Landfill - Construction and demolition waste,Waste_ConstructionMaterialInert,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Landfill - Municipal solid waste,Waste_MixedMunicipalSolidWaste,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Nappies,Waste_MixedMunicipalSolidWaste,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Paper and cardboard,Waste_Paper,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Rubber and leather,Waste_MixedMunicipalSolidWaste,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Sludge,Waste_Wastewater_Untreated,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Textiles,Waste_MixedMunicipalSolidWaste,t,2025,TTW,,,,,Landfill,,Australia,
+Waste - Wood,Waste_Wood,t,2025,TTW,,,,,Landfill,,Australia,
+Waste Biological Treatment - Anaerobic digestion,Waste_Organics,t,2025,TTW,,,,,AnaerobicDigestion,,Australia,
+Waste Biological Treatment - Composting,Waste_Organics,t,2025,TTW,,,,,Composting,,Australia,
+Waste Incineration - Clinical Waste,Waste_IndustrialHazardousWaste,t,2025,TTW,,,,,Incineration,,Australia,
+Waste Incineration - Fossil Liquid,Waste_MixedMunicipalSolidWaste,t,2025,TTW,,,,,Incineration,,Australia,
+Waste Incineration - Industrial Waste,Waste_IndustrialHazardousWaste,t,2025,TTW,,,,,Incineration,,Australia,
+Waste Incineration - Municipal Solid Waste,Waste_MixedMunicipalSolidWaste,t,2025,TTW,,,,,Incineration,,Australia,
+Waste Water - Anaerobic digester/reactor,Waste_Wastewater_Municipal,Person,2025,TTW,,,,,,,Australia,
+Waste Water - Anaerobic lagoon deep (>2 metres),Waste_Wastewater_Municipal,Person,2025,TTW,,,,,,,Australia,
+Waste Water - Anaerobic lagoon shallow (<2 metres),Waste_Wastewater_Municipal,Person,2025,TTW,,,,,,,Australia,
+Waste Water - Unmanaged aerobic treatment,Waste_Wastewater_Municipal,Person,2025,TTW,,,,,,,Australia,

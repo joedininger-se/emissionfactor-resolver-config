@@ -1,0 +1,23 @@
+﻿RA+ vehicle type,Vehicle Type,,,,,,,,,,,,,,,Vehicle type
+Sedan,Gasoline Passenger Cars,,,,,,,,,,,,,,,Sedan
+Truck,"Gasoline Light-Duty Trucks (Vans, Pickup Trucks, SUVs)",,,,,,,,,,,,,,,Taxi
+Truck,Gasoline Heavy-Duty Vehicles,,,,,,,,,,,,,,,Truck
+Motorcycle,Gasoline Motorcycles,,,,,,,,,,,,,,,Minivan
+Sedan,Passenger Cars,,,,,,,,,,,,,,,Motorcycle
+Truck,Light-Duty Trucks,,,,,,,,,,,,,,,Bicycle
+Truck,Medium- and Heavy-Duty Vehicles,,,,,,,,,,,,,,,Scooter
+Sedan,Light-Duty Cars,,,,,,,,,,,,,,,Moped
+Truck,Medium-Duty Trucks,,,,,,,,,,,,,,,Van
+Truck,Heavy-Duty Trucks,,,,,,,,,,,,,,,Other
+,Buses,,,,,,,,,,,,,,,
+,Ships and Boats,,,,,,,,,,,,,,,
+,Locomotives,,,,,,,,,,,,,,,
+,Aircraft,,,,,,,,,,,,,,,
+Other,Agricultural EquipmentA,,,,,,,,,,,,,,,
+Other,Construction/Mining EquipmentB,,,,,,,,,,,,,,,
+Other,Lawn and Garden Equipment,,,,,,,,,,,,,,,
+Other,Airport Equipment,,,,,,,,,,,,,,,
+Other,Industrial/Commercial Equipment,,,,,,,,,,,,,,,
+Other,Logging Equipment,,,,,,,,,,,,,,,
+,Railroad Equipment,,,,,,,,,,,,,,,
+Other,Recreational Equipment,,,,,,,,,,,,,,,
