@@ -1,0 +1,173 @@
+# Platform Name Gap Report
+
+## Summary
+
+- Electric rows processed: 4424
+- Electric rows renamed: 4309
+- Electric rows already matching platform name: 0
+- Electric rows dropped (unresolved): 115
+- Combustion rows processed: 13971
+- Combustion rows renamed: 13875
+- Combustion rows already matching platform name: 0
+- Combustion rows dropped (unresolved): 96
+
+## Duplicate Cache Keys
+
+- `combustion ('anthracite', '2018', 'hongkong') -> ['Direct combustion - Anthracite - Hong Kong (China) - 2018', "Direct combustion - Anthracite - People's Republic of China - 2018"]`
+- `combustion ('anthracite', '2019', 'hongkong') -> ['Direct combustion - Anthracite - Hong Kong (China) - 2019', "Direct combustion - Anthracite - People's Republic of China - 2019"]`
+- `combustion ('gasdieseloilexclbio', '2015', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2015', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2015"]`
+- `combustion ('gasdieseloilexclbio', '2016', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2016', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2016"]`
+- `combustion ('gasdieseloilexclbio', '2017', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2017', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2017"]`
+- `combustion ('gasdieseloilexclbio', '2018', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2018', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2018"]`
+- `combustion ('gasdieseloilexclbio', '2019', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2019', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2019"]`
+- `combustion ('gasdieseloilexclbio', '2020', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2020', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2020"]`
+- `combustion ('gasdieseloilexclbio', '2021', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2021', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2021"]`
+- `combustion ('gasdieseloilexclbio', '2022', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2022', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2022"]`
+- `combustion ('gasdieseloilexclbio', '2023', 'hongkong') -> ['Direct combustion - Gas/diesel oil excl bio - Hong Kong (China) - 2023', "Direct combustion - Gas/diesel oil excl bio - People's Republic of China - 2023"]`
+- `combustion ('kerosene', '2015', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2015', "Direct combustion - Kerosene - People's Republic of China - 2015"]`
+- `combustion ('kerosene', '2016', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2016', "Direct combustion - Kerosene - People's Republic of China - 2016"]`
+- `combustion ('kerosene', '2017', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2017', "Direct combustion - Kerosene - People's Republic of China - 2017"]`
+- `combustion ('kerosene', '2018', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2018', "Direct combustion - Kerosene - People's Republic of China - 2018"]`
+- `combustion ('kerosene', '2019', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2019', "Direct combustion - Kerosene - People's Republic of China - 2019"]`
+- `combustion ('kerosene', '2020', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2020', "Direct combustion - Kerosene - People's Republic of China - 2020"]`
+- `combustion ('kerosene', '2021', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2021', "Direct combustion - Kerosene - People's Republic of China - 2021"]`
+- `combustion ('kerosene', '2022', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2022', "Direct combustion - Kerosene - People's Republic of China - 2022"]`
+- `combustion ('kerosene', '2023', 'hongkong') -> ['Direct combustion - Kerosene - Hong Kong (China) - 2023', "Direct combustion - Kerosene - People's Republic of China - 2023"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2015', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2015', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2015"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2016', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2016', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2016"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2017', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2017', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2017"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2018', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2018', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2018"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2019', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2019', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2019"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2020', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2020', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2020"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2021', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2021', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2021"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2022', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2022', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2022"]`
+- `combustion ('kerosenetypejetfuelexclbio', '2023', 'hongkong') -> ['Direct combustion - Kerosene type jet fuel excl bio - Hong Kong (China) - 2023', "Direct combustion - Kerosene type jet fuel excl bio - People's Republic of China - 2023"]`
+- `combustion ('liquefiedpetroleumgases', '2015', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2015', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2015"]`
+- `combustion ('liquefiedpetroleumgases', '2016', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2016', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2016"]`
+- `combustion ('liquefiedpetroleumgases', '2017', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2017', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2017"]`
+- `combustion ('liquefiedpetroleumgases', '2018', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2018', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2018"]`
+- `combustion ('liquefiedpetroleumgases', '2019', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2019', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2019"]`
+- `combustion ('liquefiedpetroleumgases', '2020', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2020', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2020"]`
+- `combustion ('liquefiedpetroleumgases', '2021', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2021', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2021"]`
+- `combustion ('liquefiedpetroleumgases', '2022', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2022', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2022"]`
+- `combustion ('liquefiedpetroleumgases', '2023', 'hongkong') -> ['Direct combustion - Liquefied petroleum gases - Hong Kong (China) - 2023', "Direct combustion - Liquefied petroleum gases - People's Republic of China - 2023"]`
+- `combustion ('motorgasolineexclbio', '2015', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2015', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2015"]`
+- `combustion ('motorgasolineexclbio', '2016', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2016', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2016"]`
+- `combustion ('motorgasolineexclbio', '2017', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2017', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2017"]`
+- `combustion ('motorgasolineexclbio', '2018', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2018', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2018"]`
+- `combustion ('motorgasolineexclbio', '2019', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2019', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2019"]`
+- `combustion ('motorgasolineexclbio', '2020', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2020', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2020"]`
+- `combustion ('motorgasolineexclbio', '2021', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2021', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2021"]`
+- `combustion ('motorgasolineexclbio', '2022', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2022', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2022"]`
+- `combustion ('motorgasolineexclbio', '2023', 'hongkong') -> ['Direct combustion - Motor gasoline excl bio - Hong Kong (China) - 2023', "Direct combustion - Motor gasoline excl bio - People's Republic of China - 2023"]`
+- `combustion ('naturalgas', '2015', 'hongkong') -> ['Direct combustion - Natural gas - Hong Kong (China) - 2015', "Direct combustion - Natural gas - People's Republic of China - 2015"]`
+- `combustion ('naturalgas', '2016', 'hongkong') -> ['Direct combustion - Natural gas - Hong Kong (China) - 2016', "Direct combustion - Natural gas - People's Republic of China - 2016"]`
+- `combustion ('naturalgas', '2017', 'hongkong') -> ['Direct combustion - Natural gas - Hong Kong (China) - 2017', "Direct combustion - Natural gas - People's Republic of China - 2017"]`
+
+## Electric Dropped (unresolved)
+
+- `Electric Power - Ethiopia - 2020` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2020` | country=`Ethiopia` | best_guess=`none` | rows=2
+- `Electric Power - Ethiopia - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Ethiopia` | best_guess=`none` | rows=2
+- `Electric Power - Nepal - 2021` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2021` | country=`Nepal` | best_guess=`none` | rows=2
+- `Electric Power - Nepal - 2022` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2022` | country=`Nepal` | best_guess=`none` | rows=2
+- `Electric Power - Nepal - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Nepal` | best_guess=`none` | rows=2
+- `Electric Power - Paraguay - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Paraguay` | best_guess=`none` | rows=2
+- `Electric Power - Albania - 2015` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2015` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2016` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2016` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2017` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2017` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2018` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2018` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2019` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2019` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2020` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2020` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2021` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2021` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2022` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2022` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Albania - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Albania` | best_guess=`none` | rows=1
+- `Electric Power - Algeria - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Algeria` | best_guess=`none` | rows=1
+- `Electric Power - Angola - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Angola` | best_guess=`none` | rows=1
+- `Electric Power - Argentina - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Argentina` | best_guess=`none` | rows=1
+- `Electric Power - Bahrain - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Bahrain` | best_guess=`none` | rows=1
+- `Electric Power - Belarus - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Belarus` | best_guess=`none` | rows=1
+- `Electric Power - Benin - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Benin` | best_guess=`none` | rows=1
+- `Electric Power - Bolivarian Republic of Venezuela - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Venezuela` | best_guess=`none` | rows=1
+- `Electric Power - Bosnia and Herzegovina - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Bosnia and Herzegovina` | best_guess=`none` | rows=1
+- `Electric Power - Botswana - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Botswana` | best_guess=`none` | rows=1
+- `Electric Power - Brunei Darussalam - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Brunei Darussalam` | best_guess=`none` | rows=1
+- `Electric Power - Cameroon - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Cameroon` | best_guess=`none` | rows=1
+- `Electric Power - Chinese Taipei - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Taiwan (Chinese Taipei)` | best_guess=`none` | rows=1
+- `Electric Power - Cote d'Ivoire - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Cote d'lvoire` | best_guess=`none` | rows=1
+- `Electric Power - Cuba - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Cuba` | best_guess=`none` | rows=1
+- `Electric Power - Curacao/Netherlands Antilles - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Netherlands Antilles` | best_guess=`none` | rows=1
+- `Electric Power - Democratic People's Republic of Korea - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`North Korea` | best_guess=`none` | rows=1
+- `Electric Power - Democratic Republic of the Congo - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Congo, the Democratic Republic of the` | best_guess=`none` | rows=1
+- `Electric Power - Dominican Republic - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Dominican Republic` | best_guess=`none` | rows=1
+- `Electric Power - Ecuador - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Ecuador` | best_guess=`none` | rows=1
+- `Electric Power - El Salvador - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`El Salvador` | best_guess=`none` | rows=1
+- `Electric Power - Equatorial Guinea - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Equatorial Guinea` | best_guess=`none` | rows=1
+- `Electric Power - Eritrea - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Eritrea` | best_guess=`none` | rows=1
+- `Electric Power - Gabon - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Gabon` | best_guess=`none` | rows=1
+- `Electric Power - Gibraltar - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Gibraltar` | best_guess=`none` | rows=1
+- `Electric Power - Guyana - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Guyana` | best_guess=`none` | rows=1
+- `Electric Power - Haiti - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Haiti` | best_guess=`none` | rows=1
+- `Electric Power - Honduras - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Honduras` | best_guess=`none` | rows=1
+- `Electric Power - Iceland - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Iceland` | best_guess=`none` | rows=1
+- `Electric Power - Iraq - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Iraq` | best_guess=`none` | rows=1
+- `Electric Power - Islamic Republic of Iran - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Iran` | best_guess=`none` | rows=1
+- `Electric Power - Jamaica - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Jamaica` | best_guess=`none` | rows=1
+- `Electric Power - Jordan - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Jordan` | best_guess=`none` | rows=1
+- `Electric Power - Kingdom of Eswatini - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Eswatini` | best_guess=`none` | rows=1
+- `Electric Power - Kuwait - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Kuwait` | best_guess=`none` | rows=1
+- `Electric Power - Kyrgyzstan - 2023` | EST=`OffSitePurchasedPower_ElectricPower` | year=`2023` | country=`Kyrgyzstan` | best_guess=`none` | rows=1
+- ... and 59 more
+
+## Combustion Dropped (unresolved)
+
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2015` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2016` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2017` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2018` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2019` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2020` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2021` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2022` | country=`` | best_guess=`none` | rows=1
+- `Fuel oil` | EST=`StationaryCombustion_FuelOil` | year=`2023` | country=`` | best_guess=`none` | rows=1
+- `Gas coke` | EST=`StationaryCombustion_CokeMixedIndustrial` | year=`2015` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas coke` | EST=`StationaryCombustion_CokeMixedIndustrial` | year=`2016` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas coke` | EST=`StationaryCombustion_CokeMixedIndustrial` | year=`2017` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas coke` | EST=`StationaryCombustion_CokeMixedIndustrial` | year=`2018` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas coke` | EST=`StationaryCombustion_CokeMixedIndustrial` | year=`2019` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas coke` | EST=`StationaryCombustion_CokeMixedIndustrial` | year=`2020` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2015` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2015` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2016` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2016` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2017` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2017` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2018` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2018` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2019` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2019` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2020` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2020` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2021` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2022` | country=`` | best_guess=`none` | rows=1
+- `Gas/diesel oil excl bio` | EST=`StationaryCombustion_Diesel` | year=`2023` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2015` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2015` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2016` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2016` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2017` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2017` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2018` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2018` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2019` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2019` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2020` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2020` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2021` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2022` | country=`` | best_guess=`none` | rows=1
+- `Kerosene` | EST=`StationaryCombustion_Kerosene` | year=`2023` | country=`` | best_guess=`none` | rows=1
+- `Kerosene type jet fuel excl bio` | EST=`StationaryCombustion_Kerosene` | year=`2015` | country=`` | best_guess=`none` | rows=1
+- `Kerosene type jet fuel excl bio` | EST=`StationaryCombustion_Kerosene` | year=`2015` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene type jet fuel excl bio` | EST=`StationaryCombustion_Kerosene` | year=`2016` | country=`` | best_guess=`none` | rows=1
+- `Kerosene type jet fuel excl bio` | EST=`StationaryCombustion_Kerosene` | year=`2016` | country=`Afghanistan` | best_guess=`none` | rows=1
+- `Kerosene type jet fuel excl bio` | EST=`StationaryCombustion_Kerosene` | year=`2017` | country=`` | best_guess=`none` | rows=1
+- ... and 46 more

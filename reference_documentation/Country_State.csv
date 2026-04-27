@@ -130,7 +130,7 @@ Croatia,HRV
 Cuba,CUB
 Curacao,CUW
 Cyprus,CYP
-Czech Republic,CZE
+Czechia,CZE
 Denmark,DEN
 Djibouti,DJI
 Dominica,DMA
@@ -153,7 +153,9 @@ Gabon,GAB
 Georgia,GEO
 Germany,GER
 Ghana,Ghana
+Gibraltar,GIB
 Greece,GRE
+Greenland,GRL
 Grenada,GRD
 Guadeloupe,GLP
 Guam,GU
@@ -163,6 +165,7 @@ Guinea-Bissau,GNB
 Guyana,GUY
 Haiti,HTI
 Honduras,HON
+Hong Kong,HKG
 Hungary,HUN
 Iceland,ISL
 India,IND
@@ -244,7 +247,7 @@ Myanmar,MMR
 Namibia,NAM
 Nauru,NRU
 Nepal,NPL
-Netherlands,NED
+"Netherlands, Kingdom of the",NED
 Netherlands Antilles,ANT
 New Caledonia,NCL
 New Zealand,NZL
@@ -342,59 +345,59 @@ Tuvalu,TUV
 Uganda,UGA
 Ukraine,UKR
 United Arab Emirates,ARE
-United Kingdom,GBR
+United Kingdom of Great Britain and Northern Ireland,GBR
 Uruguay,URY
-USA,AK
-USA,AL
-USA,AR
-USA,AZ
-USA,CA
-USA,CO
-USA,CT
-USA,DC
-USA,DE
-USA,FL
-USA,GA
-USA,HI
-USA,IA
-USA,ID
-USA,IL
-USA,IN
-USA,KS
-USA,KY
-USA,LA
-USA,MA
-USA,MD
-USA,ME
-USA,MI
-USA,MN
-USA,MO
-USA,MS
-USA,MT
-USA,NC
-USA,ND
-USA,NE
-USA,NH
-USA,NJ
-USA,NM
-USA,NV
-USA,NY
-USA,OH
-USA,OK
-USA,OR
-USA,PA
-USA,RI
-USA,SC
-USA,SD
-USA,TN
-USA,TX
-USA,UT
-USA,VA
-USA,VT
-USA,WA
-USA,WI
-USA,WV
-USA,WY
+United States of America,AK
+United States of America,AL
+United States of America,AR
+United States of America,AZ
+United States of America,CA
+United States of America,CO
+United States of America,CT
+United States of America,DC
+United States of America,DE
+United States of America,FL
+United States of America,GA
+United States of America,HI
+United States of America,IA
+United States of America,ID
+United States of America,IL
+United States of America,IN
+United States of America,KS
+United States of America,KY
+United States of America,LA
+United States of America,MA
+United States of America,MD
+United States of America,ME
+United States of America,MI
+United States of America,MN
+United States of America,MO
+United States of America,MS
+United States of America,MT
+United States of America,NC
+United States of America,ND
+United States of America,NE
+United States of America,NH
+United States of America,NJ
+United States of America,NM
+United States of America,NV
+United States of America,NY
+United States of America,OH
+United States of America,OK
+United States of America,OR
+United States of America,PA
+United States of America,RI
+United States of America,SC
+United States of America,SD
+United States of America,TN
+United States of America,TX
+United States of America,UT
+United States of America,VA
+United States of America,VT
+United States of America,WA
+United States of America,WI
+United States of America,WV
+United States of America,WY
 Uzbekistan,UZB
 Vanuatu,VUT
 Vatican City,VAT

@@ -32,9 +32,12 @@ import pandas as pd
 SCRIPT_DIR = Path(__file__).parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
+if str(SCRIPT_DIR.parent) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR.parent))
 
 from rules.ef_name_normalization import normalize_emission_factor_name
 from rules.uom_conversion import normalize_usage_uom_and_factor
+from cleanup_csv_to_template import pass_person_travel
 
 OUTPUT_DIR_DEFAULT = SCRIPT_DIR / "output"
 
@@ -760,6 +763,7 @@ def main() -> None:
 
     out_csv = output_dir / "defra_2025_mapped_with_activities.csv"
     enriched.to_csv(out_csv, index=False, encoding="utf-8-sig")
+    pass_person_travel(out_csv, dry_run=False, no_backup=True)
     print(f"Written: {out_csv} ({len(enriched):,} rows)")
 
     report_path = output_dir / "defra_2025_mapped_with_activities_report.json"

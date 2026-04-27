@@ -3,13 +3,13 @@
 ## Output Summary
 
 - Electric Power rows written: 4424
-- Stationary Combustion rows written: 13645
+- Stationary Combustion rows written: 13971
 
 ## Electric Power
 
 - Source rows read: 6673
 - Rows skipped because factor value was blank: 2222
-- Rows with blank `data_asset_location_country`: 459
+- Rows with blank `data_asset_Business Entity_Location_Country`: 351
 - Missing platform EF names: 102 unique names
 
 Missing platform EF names:
@@ -68,9 +68,6 @@ Missing platform EF names:
 Blank country-name geographies:
 - `World`: 27
 - `Republic of the Congo`: 27
-- `Curacao/Netherlands Antilles`: 27
-- `Gibraltar`: 27
-- `Hong Kong (China)`: 27
 - `OECD Total`: 9
 - `OECD Americas`: 9
 - `OECD Asia Oceania`: 9
@@ -80,8 +77,6 @@ Blank country-name geographies:
 - `Middle East`: 9
 - `Non-OECD Europe and Eurasia`: 9
 - `Non-OECD Asia (excluding China)`: 9
-- `Other Africa`: 9
-- `Other non-OECD Americas`: 9
 - `Other non-OECD Asia`: 9
 - `Americas (UN)`: 9
 - `Asia (UN)`: 9
@@ -106,7 +101,6 @@ Blank country-name geographies:
 - `G7`: 9
 - `G8`: 9
 - `G20`: 9
-- `Greenland*`: 9
 
 ## Stationary Combustion
 
@@ -115,7 +109,7 @@ Blank country-name geographies:
 - Filtered duplicate source-unit rows (`gCO2 per kg fuel` / `gCO2eq/m3`): 108072
 - Rows skipped because all factor values were blank: 39367
 - Rows skipped because EST mapping was blank: 698
-- Rows with blank `data_asset_location_country`: 451
+- Rows with blank `data_asset_Business Entity_Location_Country`: 54
 - Missing platform EF names: 0 unique names
 
 Missing platform EF names:
@@ -132,10 +126,4 @@ Invalid EST values not found in taxonomy reference:
 - none
 
 Blank country-name geographies:
-- `Other non-OECD Americas`: 110
-- `Other Africa`: 90
-- `Greenland`: 59
-- `Hong Kong (China)`: 56
 - `Republic of the Congo`: 54
-- `Curacao/Netherlands Antilles`: 48
-- `Gibraltar`: 34

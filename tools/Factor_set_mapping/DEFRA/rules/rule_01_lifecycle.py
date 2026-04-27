@@ -10,7 +10,16 @@ We also retain a generic TTW/WTT detector for downstream logic such as
 radiative forcing, which still needs to know whether a DEFRA row is WTT.
 """
 
+from pathlib import Path
+import sys
+
 import pandas as pd
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR.parent.parent) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR.parent.parent))
+
+from cleanup_csv_to_template import apply_lifecycle_mutex
 
 
 GHG_UNITS = {
@@ -130,3 +139,22 @@ def apply_lifecycle_coverage_profile(row: pd.Series) -> str:
         return "Standard"
 
     return ""
+
+
+def apply_platform_lifecycle_columns(row: pd.Series) -> tuple[str, str]:
+    """Return the final lifecycle column pair after applying the shared mutex rule."""
+    lifecycle_row = {
+        "EST": str(row.get("EST", "") or "").strip(),
+        "decision_point_fuel_combustion_lifecycle": apply_fuel_combustion_lifecycle(row),
+        "decision_point_lifecycle_coverage_profile": apply_lifecycle_coverage_profile(row),
+    }
+    finalized, _ = apply_lifecycle_mutex(lifecycle_row)
+    return (
+        finalized["decision_point_fuel_combustion_lifecycle"],
+        finalized["decision_point_lifecycle_coverage_profile"],
+    )
+
+
+def apply_lifecycle(row: pd.Series) -> str:
+    """Backward-compatible wrapper for tests and rules that still expect the legacy lifecycle signal."""
+    return detect_defra_lifecycle_signal(row)

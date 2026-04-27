@@ -23,12 +23,26 @@ PLATFORM_EF_PATH = WORKSPACE_ROOT / "reference_documentation" / "EmissionFactors
 
 PLATFORM_SET_NAME = "UK DESZN (ex-DEFRA)"
 PLATFORM_VERSION_NAME = "2025"
+WTT_PASS_VEH_NAME_PREFIX = "WTT- pass vehs & travel- land -"
+BUSINESS_TRAVEL_EST = "BusinessTravel_Automobile"
+EMPLOYEE_COMMUTING_EST = "EmployeeCommuting_Automobile"
+
+import sys
+
+sys.path.insert(0, str(SCRIPT_DIR.parent))
+from cleanup_csv_to_template import (
+    apply_lifecycle_mutex,
+    canonical_est_root,
+    derive_scope_with_lifecycle,
+)
 
 FULL_OUTPUT_COLUMNS = [
     "Emission Factor Name",
     "EST",
     "Usage UOM",
     "platform_ef_year",
+    "scope",
+    "scope_3_category",
     "decision_point_fuel_combustion_lifecycle",
     "decision_point_lifecycle_coverage_profile",
     "decision_point_fuel_type",
@@ -113,7 +127,7 @@ def map_gap_row_to_output(row: dict[str, str]) -> dict[str, str]:
     mapped = {column: "" for column in FULL_OUTPUT_COLUMNS}
     for output_column, gaps_column in GAPS_TO_OUTPUT_MAPPING.items():
         mapped[output_column] = _clean(row.get(gaps_column))
-    return mapped
+    return finalize_output_row(mapped)
 
 
 def dedupe_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
@@ -132,6 +146,39 @@ def dedupe_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
         deduped.append(row)
 
     return deduped
+
+
+def finalize_output_row(row: dict[str, str]) -> dict[str, str]:
+    finalized = {column: _clean(row.get(column)) for column in FULL_OUTPUT_COLUMNS}
+    finalized["scope"], finalized["scope_3_category"] = derive_scope_with_lifecycle(
+        canonical_est_root(finalized.get("EST", "")),
+        finalized.get("decision_point_fuel_combustion_lifecycle", ""),
+        finalized.get("decision_point_lifecycle_coverage_profile", ""),
+    )
+    finalized, _ = apply_lifecycle_mutex(finalized)
+    return finalized
+
+
+def duplicate_wtt_pass_veh_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Add BusinessTravel and EmployeeCommuting twins for WTT pass-veh land rows."""
+    expanded: list[dict[str, str]] = []
+
+    for row in rows:
+        expanded.append(row)
+
+        emission_factor_name = _clean(row.get("Emission Factor Name"))
+        est = _clean(row.get("EST"))
+        if not emission_factor_name.startswith(WTT_PASS_VEH_NAME_PREFIX):
+            continue
+        if not est.startswith("MobileCombustion_"):
+            continue
+
+        for target_est in (BUSINESS_TRAVEL_EST, EMPLOYEE_COMMUTING_EST):
+            twin = dict(row)
+            twin["EST"] = target_est
+            expanded.append(finalize_output_row(twin))
+
+    return expanded
 
 
 def write_full_rows(path: Path, rows: list[dict[str, str]]) -> None:
@@ -197,7 +244,7 @@ def main() -> None:
         if updated_name != updated_row["Emission Factor Name"]:
             updated_name_count += 1
             updated_row["Emission Factor Name"] = updated_name
-        updated_full_rows.append(updated_row)
+        updated_full_rows.append(finalize_output_row(updated_row))
 
     _, gap_rows = load_csv_rows(GAPS_PATH)
     eligible_gap_rows: list[dict[str, str]] = []
@@ -206,7 +253,9 @@ def main() -> None:
             continue
         eligible_gap_rows.append(map_gap_row_to_output(gap_row))
 
-    merged_rows = dedupe_rows(updated_full_rows + eligible_gap_rows)
+    expanded_rows = duplicate_wtt_pass_veh_rows(updated_full_rows + eligible_gap_rows)
+    twin_count = len(expanded_rows) - len(updated_full_rows) - len(eligible_gap_rows)
+    merged_rows = dedupe_rows(expanded_rows)
     write_full_rows(FULL_PATH, merged_rows)
 
     warnings = validate_output_rows(merged_rows, platform_names)
@@ -214,6 +263,7 @@ def main() -> None:
     print(f"Loaded {len(platform_names):,} platform EF names for {PLATFORM_SET_NAME} {PLATFORM_VERSION_NAME}.")
     print(f"Updated {updated_name_count:,} Full.csv rows with HHV/LHV EF suffixes.")
     print(f"Found {len(eligible_gap_rows):,} directly mergeable rows in removed_platform_gaps.csv.")
+    print(f"Duplicated WTT pass-veh rows: {twin_count:,} BusinessTravel/EmployeeCommuting twins added.")
     print(f"Wrote {len(merged_rows):,} rows to {FULL_PATH}.")
     if warnings:
         print("Warnings:")

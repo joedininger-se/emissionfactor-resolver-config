@@ -30,18 +30,21 @@ PLATFORM_VERSION = "2023"
 
 sys.path.insert(0, str(SCRIPT_DIR.parent))
 from shared.uom_lookup import get_uom_code  # noqa: E402
+from cleanup_csv_to_template import apply_lifecycle_mutex, canonical_est_root, derive_scope  # noqa: E402
 
 MAIN_COLUMNS = [
     "Emission Factor Name",
     "EST",
     "Usage UOM",
     "platform_ef_year",
+    "scope",
+    "scope_3_category",
     "decision_point_heating_value_type",
     "decision_point_biogenic_treatment",
     "decision_point_disposal_route",
     "decision_point_waste_impact_type",
     "decision_point_electricity_accounting_method",
-    "data_asset_location_country",
+    "data_asset_Business Entity_Location_Country",
 ]
 
 # Exact English base name -> EST for Fuels (Level_1_EN == Fuels)
@@ -465,7 +468,7 @@ def transform_row(
     waste_dp = ("", "")
     if (row.get("Level_1_EN") or "").strip() == "Waste treatment":
         waste_dp = derive_waste_decision_points(row)
-    return {
+    output = {
         "Emission Factor Name": build_ef_name(row),
         "EST": resolve_est(row, est_mapping, ref_rows),
         "Usage UOM": resolve_uom(english_unit, uom_mapping),
@@ -479,8 +482,13 @@ def transform_row(
             if (row.get("Level_1_EN") or "").strip() == "Electricity"
             else ""
         ),
-        "data_asset_location_country": resolve_country(row, country_names),
+        "data_asset_Business Entity_Location_Country": resolve_country(row, country_names),
     }
+    output["scope"], output["scope_3_category"] = derive_scope(
+        canonical_est_root(output.get("EST", ""))
+    )
+    output, _ = apply_lifecycle_mutex(output)
+    return output
 
 
 def main() -> None:

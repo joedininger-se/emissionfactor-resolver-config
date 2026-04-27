@@ -67,16 +67,6 @@ EST_MAP = {
     "Waste-Plastics-WasteToEnergy":                    "Waste_Plastics",
     "Waste-Wood-Landfill":                             "Waste_Wood",
     "Waste-Wood-WasteToEnergy":                        "Waste_Wood",
-    # Person Travel
-    "Person Travel-Air-LongHaul-AveragePassenger":     "PersonTravel_Air_LongHaul_AveragePassenger",
-    "Person Travel-Air-MediumHaul-AveragePassenger":   "PersonTravel_Air_MediumHaul_AveragePassenger",
-    "Person Travel-Air-ShortHaul-AveragePassenger":    "PersonTravel_Air_ShortHaul_AveragePassenger",
-    "Person Travel-Automobile-Motorcycle":             "PersonTravel_Automobile_Motorcycle",
-    "Person Travel-Automobile-Sedan":                  "PersonTravel_Automobile_Sedan",
-    "Person Travel-Automobile-Truck":                  "PersonTravel_Automobile_Truck",
-    "Person Travel-Bus-LocalBus":                      "PersonTravel_Bus_LocalBus",
-    "Person Travel-Rail-LightRailAndTram":             "PersonTravel_Rail_LightRailAndTram",
-    "Person Travel-Rail-NationalRail":                 "PersonTravel_Rail_NationalRail",
     # Refrigerants and Fugitive Gases
     "Refrigerants and Fugitive Gases-Refrigerant Blends-AC9100_R-410B":                    "RefrigerantsAndFugitiveGases_RefrigerantBlends_AC9100_R-410B",
     "Refrigerants and Fugitive Gases-Refrigerant Blends-AZ-20, Puron, Suva 9100_R-410A":  "RefrigerantsAndFugitiveGases_RefrigerantBlends_AZ-20_Puron_Suva9100_R-410A",
@@ -214,7 +204,7 @@ def main():
     vt_fixed = sum(1 for r in fixed_rows if r.get("decision_point_vehicle_type") in ("MarineVessel", "PassengerCar", "LightDutyTruck"))
     dr_fixed = sum(1 for r in fixed_rows if r.get("decision_point_disposal_route") in ("Incineration", "Composting", "Anaerobic Digestion"))
     recycling_set = sum(1 for r in fixed_rows if r.get("decision_point_recycling_type"))
-    est_fixed = sum(1 for r in fixed_rows if r.get("EST", "").startswith(("MobileCombustion", "OffSitePurchasedPower_", "FreightAndTransportation", "Waste_", "PersonTravel", "RefrigerantsAndFugitiveGases")))
+    est_fixed = sum(1 for r in fixed_rows if r.get("EST", "").startswith(("MobileCombustion", "OffSitePurchasedPower_", "FreightAndTransportation", "Waste_", "BusinessTravel", "EmployeeCommuting", "RefrigerantsAndFugitiveGases")))
 
     print(f"  Mobile combustion UOM fixed (gal->g): {uom_gal_fixed}")
     print(f"  vehicle_type values updated: {vt_fixed}")

@@ -988,6 +988,13 @@ $export = $out | Select-Object `
 
 $export | Export-Csv -Path $outCsv -NoTypeInformation -Encoding UTF8
 
+$cleanupScript = Join-Path $PSScriptRoot "..\cleanup_csv_to_template.py"
+python $cleanupScript --person-travel --file $outCsv
+if ($LASTEXITCODE -ne 0) {
+  Write-Error "PersonTravel cleanup failed for $outCsv"
+  exit $LASTEXITCODE
+}
+
 $reportPath = Join-Path $OutputDir "defra_2025_mapped_with_activities_report.json"
 $report | ConvertTo-Json -Depth 12 | Out-File -FilePath $reportPath -Encoding UTF8
 

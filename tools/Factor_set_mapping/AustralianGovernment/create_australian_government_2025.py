@@ -33,12 +33,15 @@ PLATFORM_VERSION = "2025"
 
 sys.path.insert(0, str(SCRIPT_DIR.parent))
 from shared.uom_lookup import get_uom_code
+from cleanup_csv_to_template import apply_lifecycle_mutex, canonical_est_root, derive_scope
 
 MAIN_COLUMNS = [
     "Emission Factor Name",
     "EST",
     "Usage UOM",
     "platform_ef_year",
+    "scope",
+    "scope_3_category",
     "decision_point_fuel_combustion_lifecycle",
     "decision_point_lifecycle_coverage_profile",
     "decision_point_heating_value_type",
@@ -55,6 +58,8 @@ REFRIGERANT_COLUMNS = [
     "EST",
     "Usage UOM",
     "platform_ef_year",
+    "scope",
+    "scope_3_category",
     "decision_point_fuel_combustion_lifecycle",
     "decision_point_refrigerant_type",
     "data_asset_Business Entity_Location_Country",
@@ -477,7 +482,7 @@ def build_main_row(
 ) -> dict[str, str]:
     est = resolve_est(row, est_mapping)
     is_power = est.startswith("OffSitePurchasedPower")
-    return {
+    output = {
         "Emission Factor Name": build_main_name(row, variant, platform_names),
         "EST": est,
         "Usage UOM": extract_usage_uom(row),
@@ -492,6 +497,11 @@ def build_main_row(
         "data_asset_Business Entity_Location_Country": "Australia",
         "data_asset_Business Entity_Location_State": clean(variant.get("state")),
     }
+    output["scope"], output["scope_3_category"] = derive_scope(
+        canonical_est_root(output.get("EST", ""))
+    )
+    output, _ = apply_lifecycle_mutex(output)
+    return output
 
 
 def build_refrigerant_type(row: dict[str, str]) -> str:
@@ -507,7 +517,7 @@ def build_refrigerant_type(row: dict[str, str]) -> str:
 
 
 def build_refrigerant_row(row: dict[str, str], est_mapping: dict[str, str]) -> dict[str, str]:
-    return {
+    output = {
         "Emission Factor Name": clean_commodity(row.get("Commodity Name")),
         "EST": resolve_est(row, est_mapping),
         "Usage UOM": "kg",
@@ -516,6 +526,11 @@ def build_refrigerant_row(row: dict[str, str], est_mapping: dict[str, str]) -> d
         "decision_point_refrigerant_type": build_refrigerant_type(row),
         "data_asset_Business Entity_Location_Country": "Australia",
     }
+    output["scope"], output["scope_3_category"] = derive_scope(
+        canonical_est_root(output.get("EST", ""))
+    )
+    output, _ = apply_lifecycle_mutex(output)
+    return output
 
 
 def dedupe_rows(columns: list[str], rows: list[dict[str, str]]) -> list[dict[str, str]]:

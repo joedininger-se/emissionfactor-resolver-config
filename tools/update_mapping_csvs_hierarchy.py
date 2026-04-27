@@ -42,10 +42,38 @@ IEA_ELECTRIC_PATH = (
     / "Factor_set_mapping"
     / "IEA"
     / "output"
-    / "IEA_2024_ElectricPower.csv"
+    / "IEA - Emission Factors_2024_ElectricPower.csv"
 )
 
 SHARED_BT_EC_MODES = frozenset({"Air", "Automobile", "Bus", "Ferry", "Rail"})
+
+DEFRA_IDX = {
+    "ef_name": 0,
+    "est": 1,
+    "usage_uom": 2,
+    "fuel_combustion_lifecycle": 6,
+    "fuel_type": 8,
+    "vehicle_sub_type": 10,
+    "vehicle_type": 11,
+    "cabin_class": 12,
+    "haul_length": 13,
+    "homeworking": 17,
+}
+
+EPA_IDX = {
+    "ef_name": 0,
+    "est": 1,
+    "usage_uom": 2,
+    "vehicle_sub_type": 9,
+    "vehicle_type": 10,
+    "cabin_class": 11,
+    "haul_length": 12,
+}
+
+IEA_IDX = {
+    "fuel_combustion_lifecycle": 6,
+    "lifecycle_coverage_profile": 7,
+}
 
 FUEL_TO_MC_EST = {
     "Diesel": "MobileCombustion_Diesel",
@@ -113,21 +141,21 @@ def defra_classify(ef_name: str) -> tuple[str, str] | None:
 
 
 def defra_mobile_combustion_est(row: list[str], review: list[str]) -> str:
-    fuel = (row[6] or "").strip()
-    vtype = (row[9] or "").strip()
+    fuel = (row[DEFRA_IDX["fuel_type"]] or "").strip()
+    vtype = (row[DEFRA_IDX["vehicle_type"]] or "").strip()
     if fuel in FUEL_TO_MC_EST:
         if fuel == "Unknown":
-            review.append(row[0][:80])
+            review.append(row[DEFRA_IDX["ef_name"]][:80])
         return FUEL_TO_MC_EST[fuel]
     if fuel == "" and vtype == "HeavyDutyTruck":
         return "MobileCombustion_Diesel"
     if fuel == "" and vtype == "Motorcycle":
-        review.append(row[0][:80])
+        review.append(row[DEFRA_IDX["ef_name"]][:80])
         return "MobileCombustion_Petrol"
     if fuel == "":
-        review.append(row[0][:80])
+        review.append(row[DEFRA_IDX["ef_name"]][:80])
         return "MobileCombustion_Petrol"
-    review.append(f"UNMAPPED fuel={fuel!r} EF={row[0][:60]}")
+    review.append(f"UNMAPPED fuel={fuel!r} EF={row[DEFRA_IDX['ef_name']][:60]}")
     return "MobileCombustion_Petrol"
 
 
@@ -144,19 +172,19 @@ def defra_transform_row(
 ) -> tuple[list[str] | None, dict[str, int]]:
     """Transform a single row if it is PersonTravel or homeworking. Returns (new_row_or_none, counters)."""
     counters: dict[str, int] = Counter()
-    est = row[1]
-    ef = row[0]
+    est = row[DEFRA_IDX["est"]]
+    ef = row[DEFRA_IDX["ef_name"]]
 
     if est.startswith("EmployeeCommuting_Homeworking_"):
         suffix = est.removeprefix("EmployeeCommuting_Homeworking_")
         row = list(row)
-        row[1] = "EmployeeCommuting_Homeworking"
+        row[DEFRA_IDX["est"]] = "EmployeeCommuting_Homeworking"
         if suffix == "OfficeEquipment":
-            row[15] = "OfficeEquipment"
+            row[DEFRA_IDX["homeworking"]] = "OfficeEquipment"
         elif suffix == "Heating":
-            row[15] = "Heating"
+            row[DEFRA_IDX["homeworking"]] = "Heating"
         elif suffix == "Combined":
-            row[15] = "Combined"
+            row[DEFRA_IDX["homeworking"]] = "Combined"
         else:
             review.append(f"Unexpected homeworking suffix: {suffix} {ef[:60]}")
         counters["homeworking_fixed"] = 1
@@ -173,20 +201,20 @@ def defra_transform_row(
     row = list(row)
 
     if cat == "business_travel":
-        row[1] = defra_person_travel_to_bt_est(est)
+        row[DEFRA_IDX["est"]] = defra_person_travel_to_bt_est(est)
         if life_hint == "TTW":
-            row[4] = "TTW"
+            row[DEFRA_IDX["fuel_combustion_lifecycle"]] = "TTW"
         elif life_hint == "WTT":
-            row[4] = "WTT"
+            row[DEFRA_IDX["fuel_combustion_lifecycle"]] = "WTT"
         else:
-            row[4] = ""
+            row[DEFRA_IDX["fuel_combustion_lifecycle"]] = ""
         counters["person_travel_to_bt"] = 1
     else:
-        row[1] = defra_mobile_combustion_est(row, review)
+        row[DEFRA_IDX["est"]] = defra_mobile_combustion_est(row, review)
         if life_hint == "TTW":
-            row[4] = "TTW"
+            row[DEFRA_IDX["fuel_combustion_lifecycle"]] = "TTW"
         else:
-            row[4] = "WTT"
+            row[DEFRA_IDX["fuel_combustion_lifecycle"]] = "WTT"
         counters["person_travel_to_mc"] = 1
 
     return row, counters
@@ -259,21 +287,21 @@ def defra_process() -> None:
 
     # Normalize all rows
     for row in new_rows:
-        est = row[1]
-        if row[10]:
-            row[10] = defra_normalize_cabin_class(row[10].strip())
-        if row[11]:
-            row[11] = defra_normalize_haul_length(row[11].strip())
-        if row[8]:
-            row[8] = defra_normalize_vehicle_sub_type(est, row[8].strip())
-        if est.startswith("BusinessTravel_Air") and (row[9] or "").strip() == "Aircraft":
-            row[9] = ""
+        est = row[DEFRA_IDX["est"]]
+        if row[DEFRA_IDX["cabin_class"]]:
+            row[DEFRA_IDX["cabin_class"]] = defra_normalize_cabin_class(row[DEFRA_IDX["cabin_class"]].strip())
+        if row[DEFRA_IDX["haul_length"]]:
+            row[DEFRA_IDX["haul_length"]] = defra_normalize_haul_length(row[DEFRA_IDX["haul_length"]].strip())
+        if row[DEFRA_IDX["vehicle_sub_type"]]:
+            row[DEFRA_IDX["vehicle_sub_type"]] = defra_normalize_vehicle_sub_type(est, row[DEFRA_IDX["vehicle_sub_type"]].strip())
+        if est.startswith("BusinessTravel_Air") and (row[DEFRA_IDX["vehicle_type"]] or "").strip() == "Aircraft":
+            row[DEFRA_IDX["vehicle_type"]] = ""
 
     # Duplicate BT -> EC (after all transforms)
     dup_count = 0
     to_append: list[list[str]] = []
     for row in new_rows:
-        est = row[1]
+        est = row[DEFRA_IDX["est"]]
         if not est.startswith("BusinessTravel_"):
             continue
         mode = est.removeprefix("BusinessTravel_")
@@ -365,7 +393,7 @@ def epa_process() -> None:
     new_rows: list[list[str]] = []
 
     for row in rows:
-        est = row[1]
+        est = row[EPA_IDX["est"]]
         if "PersonTravel" not in est:
             new_rows.append(row)
             continue
@@ -377,19 +405,19 @@ def epa_process() -> None:
 
         mode = parts[1]
         row = list(row)
-        row[1] = f"BusinessTravel_{mode}"
+        row[EPA_IDX["est"]] = f"BusinessTravel_{mode}"
 
-        if row[7]:
-            row[7] = epa_normalize_vst(row[7].strip())
-        if row[9]:
-            row[9] = epa_normalize_cabin(row[9].strip())
-        if row[10]:
-            row[10] = epa_normalize_haul(row[10].strip())
-        if mode == "Air" and (row[8] or "").strip() == "Aircraft":
-            row[8] = ""
+        if row[EPA_IDX["vehicle_sub_type"]]:
+            row[EPA_IDX["vehicle_sub_type"]] = epa_normalize_vst(row[EPA_IDX["vehicle_sub_type"]].strip())
+        if row[EPA_IDX["cabin_class"]]:
+            row[EPA_IDX["cabin_class"]] = epa_normalize_cabin(row[EPA_IDX["cabin_class"]].strip())
+        if row[EPA_IDX["haul_length"]]:
+            row[EPA_IDX["haul_length"]] = epa_normalize_haul(row[EPA_IDX["haul_length"]].strip())
+        if mode == "Air" and (row[EPA_IDX["vehicle_type"]] or "").strip() == "Aircraft":
+            row[EPA_IDX["vehicle_type"]] = ""
 
         dup = list(row)
-        dup[1] = f"EmployeeCommuting_{mode}"
+        dup[EPA_IDX["est"]] = f"EmployeeCommuting_{mode}"
         new_rows.append(row)
         new_rows.append(dup)
 
@@ -433,21 +461,21 @@ def iea_electric_process() -> None:
 
     patterns = Counter()
     for row in rows:
-        fcl = (row[4] or "").strip()
-        lcp = (row[5] or "").strip()
+        fcl = (row[IEA_IDX["fuel_combustion_lifecycle"]] or "").strip()
+        lcp = (row[IEA_IDX["lifecycle_coverage_profile"]] or "").strip()
         patterns[(fcl, lcp)] += 1
     print(f"  Before patterns: {dict(patterns)}")
 
     for row in rows:
-        fcl = (row[4] or "").strip()
-        lcp = (row[5] or "").strip()
-        row[4] = ""
+        fcl = (row[IEA_IDX["fuel_combustion_lifecycle"]] or "").strip()
+        lcp = (row[IEA_IDX["lifecycle_coverage_profile"]] or "").strip()
+        row[IEA_IDX["fuel_combustion_lifecycle"]] = ""
         if fcl == "TTW" and lcp == "TDLoss":
-            row[5] = "Standard"
+            row[IEA_IDX["lifecycle_coverage_profile"]] = "Standard"
         elif fcl == "WTT" and lcp == "":
-            row[5] = "WTT"
+            row[IEA_IDX["lifecycle_coverage_profile"]] = "WTT"
         elif fcl == "" and lcp == "TDLoss":
-            row[5] = "TDLoss"
+            row[IEA_IDX["lifecycle_coverage_profile"]] = "TDLoss"
         else:
             print(f"  ERROR unexpected pattern: fcl={fcl!r} lcp={lcp!r}")
             sys.exit(1)

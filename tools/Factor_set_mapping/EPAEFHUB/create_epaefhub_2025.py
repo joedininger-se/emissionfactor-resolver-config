@@ -16,6 +16,12 @@ DATA_ASSET_CSV = REPO_ROOT / "reference_documentation" / "Copy of Data Asset lis
 
 sys.path.insert(0, str(SCRIPT_DIR.parent))
 from shared.uom_lookup import get_uom_code
+from cleanup_csv_to_template import (
+    apply_lifecycle_mutex,
+    canonical_est_root,
+    derive_scope,
+    route_person_travel_row,
+)
 
 
 OUTPUT_COLUMNS = [
@@ -45,6 +51,8 @@ OUTPUT_COLUMNS = [
     "decision_point_vehicle_sub_type",
     "platform_ef_source",
     "platform_ef_year",
+    "scope",
+    "scope_3_category",
     "EST",
     "da_level_0",
     "da_level_1",
@@ -652,7 +660,7 @@ def make_row(
     lifecycle_coverage_profile: str = "",
 ) -> dict[str, str]:
     ef_name = build_emission_factor_name(level1, level2, level3, level4)
-    return {
+    row = {
         "ID": row_id,
         "Scope": scope,
         "Level 1": level1,
@@ -679,6 +687,8 @@ def make_row(
         "decision_point_vehicle_sub_type": vehicle_sub_type,
         "platform_ef_source": PLATFORM_SOURCE,
         "platform_ef_year": PLATFORM_YEAR,
+        "scope": "",
+        "scope_3_category": "",
         "EST": est,
         "da_level_0": da_levels[0],
         "da_level_1": da_levels[1],
@@ -688,6 +698,28 @@ def make_row(
         "business_entity_location_country": COUNTRY,
         "lifecycle_coverage_profile": lifecycle_coverage_profile,
     }
+    return finalize_generated_row(row)
+
+
+def finalize_generated_row(row: dict[str, str]) -> dict[str, str]:
+    row["scope"], row["scope_3_category"] = derive_scope(canonical_est_root(row.get("EST", "")))
+    finalized, _ = apply_lifecycle_mutex(row)
+    return finalized
+
+
+def expand_person_travel_row(base_row: dict[str, str]) -> list[dict[str, str]]:
+    routed_rows, trace = route_person_travel_row(
+        base_row.get("EST", ""),
+        base_row.get("Emission Factor Name", ""),
+        base_row,
+        list(base_row.keys()),
+    )
+    if not routed_rows:
+        raise ValueError(
+            f"Failed to route EPAEFHUB person-travel row: {base_row.get('Emission Factor Name', '')} "
+            f"({trace.get('reason', 'unmatched')})"
+        )
+    return [finalize_generated_row(row) for row in routed_rows]
 
 
 def parse_stationary_rows(
@@ -1130,27 +1162,26 @@ def parse_table10_rows(table_rows: list[list[str]]) -> list[dict[str, str]]:
         if not unit or (co2 is None and ch4 is None and n2o is None):
             continue
         meta = TABLE10_MODE_MAP[vehicle.lower()]
-        rows_out.append(
-            make_row(
-                row_id=build_id(3, 10, vehicle, unit),
-                scope="Scope 3",
-                level1="Person Travel",
-                level2=meta["level2"],
-                level3=meta["level3"],
-                level4=meta["level4"],
-                column_text="",
-                uom_simple=unit,
-                factor=co2e_from_kg_g(co2, ch4, n2o),
-                activity_name=meta["activity_name"],
-                est=meta["est"],
-                da_levels=meta["da"],
-                fuel_combustion_lifecycle="TTW",
-                vehicle_type=meta["vehicle_type"],
-                haul_length=meta["haul_length"],
-                cabin_class=meta["cabin_class"],
-                vehicle_sub_type=meta["vehicle_sub_type"],
-            )
+        base_row = make_row(
+            row_id=build_id(3, 10, vehicle, unit),
+            scope="Scope 3",
+            level1="Person Travel",
+            level2=meta["level2"],
+            level3=meta["level3"],
+            level4=meta["level4"],
+            column_text="",
+            uom_simple=unit,
+            factor=co2e_from_kg_g(co2, ch4, n2o),
+            activity_name=meta["activity_name"],
+            est=meta["est"],
+            da_levels=meta["da"],
+            fuel_combustion_lifecycle="TTW",
+            vehicle_type=meta["vehicle_type"],
+            haul_length=meta["haul_length"],
+            cabin_class=meta["cabin_class"],
+            vehicle_sub_type=meta["vehicle_sub_type"],
         )
+        rows_out.extend(expand_person_travel_row(base_row))
     return rows_out
 
 

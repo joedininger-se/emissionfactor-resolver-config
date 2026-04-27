@@ -1,0 +1,8 @@
+Emission Factor Name,EST,Usage UOM,platform_ef_year,Scope,decision_point_fuel_combustion_lifecycle,decision_point_lifecycle_coverage_profile,decision_point_vehicle_sub_type,decision_point_vehicle_type,decision_point_cabin_class,decision_point_haul_length,decision_point_fuel_type,Country,platform_ef_source
+Passenger vehicles - Cars (by market segment) - Mini - Diesel,PersonTravel_Automobile_Sedan,km,2025,legacy,,WTT,,PassengerCar,,,Diesel,United Kingdom,helper
+Hotel stay - Hotel stay - UK,PersonTravel_Hotel,night,2025,legacy,,,,,,,,United Kingdom,helper
+Business travel- air - Flights - Long-haul, to/from UK - Business class - With RF,PersonTravel_Air_LongHaul_Business,km,2025,legacy,TTW,,,,,,United Kingdom,helper
+Managed assets- vehicles - Managed HGV (all diesel) - Rigid (>3.5 - 7.5 tonnes) - 100% Laden,PersonTravel_Automobile_Truck,km,2025,legacy,,,,,,,United Kingdom,helper
+Purchased electricity - Country factor,OffSitePurchasedPower_Grid,Wh,2025,legacy,TTW,Standard,,,,,,United Kingdom,helper
+Municipal waste disposal,Waste_MixedMunicipalSolidWaste,kg,2025,legacy,TTW,Standard,,,,,,United Kingdom,helper
+Fuels - Gaseous fuels - Butane,StationaryCombustion_Butane,t,2025,legacy,TTW,N/A,,,,,,United Kingdom,helper

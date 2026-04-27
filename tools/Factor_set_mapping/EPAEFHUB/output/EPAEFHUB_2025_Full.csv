@@ -1,349 +1,349 @@
-Emission Factor Name,EST,Usage UOM,platform_ef_year,decision_point_fuel_combustion_lifecycle,decision_point_lifecycle_coverage_profile,decision_point_heating_value_type,decision_point_vehicle_sub_type,decision_point_vehicle_type,decision_point_cabin_class,decision_point_haul_length,decision_point_disposal_route,decision_point_material,data_asset_Business Entity_Location_Country
-EPAEFHub - 2025 - Coal and Coke - Anthracite,StationaryCombustion_Coal_Anthracite,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Bituminous,StationaryCombustion_Coal_Bituminous,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Sub-bituminous,StationaryCombustion_Coal_SubBituminous,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Lignite,StationaryCombustion_Coal_Lignite,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Mixed (Commercial Sector),StationaryCombustion_Coal_Bituminous,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Mixed (Electric Power Sector),StationaryCombustion_Coal_Bituminous,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Mixed (Industrial Coking),StationaryCombustion_CokeMixedIndustrial,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Mixed (Industrial Sector),StationaryCombustion_Coal_Bituminous,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Coal and Coke - Coal Coke,StationaryCombustion_CokeMixedIndustrial,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Solid - Municipal Solid Waste,StationaryCombustion_MunicipalSolidWaste,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Solid - Petroleum Coke (Solid),StationaryCombustion_PetCoke,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Solid - Plastics,StationaryCombustion_Plastics,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Solid - Tires,StationaryCombustion_Tire_DerivedFuel,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Solid - Agricultural Byproducts,StationaryCombustion_Biomass_AgriculturalByproducts,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Solid - Peat,StationaryCombustion_Biomass_Peat,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Solid - Solid Byproducts,StationaryCombustion_Biomass_Wood,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Solid - Wood and Wood Residuals,StationaryCombustion_Biomass_Wood,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Natural Gas - Natural Gas,StationaryCombustion_NaturalGas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Gaseous - Blast Furnace Gas,StationaryCombustion_BlastFurnaceGas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Gaseous - Coke Oven Gas,StationaryCombustion_CokeOvenGas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Gaseous - Fuel Gas,StationaryCombustion_RefineryGas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Other Fuels - Gaseous - Propane Gas,StationaryCombustion_Propane,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Gaseous - Landfill Gas,StationaryCombustion_LandfillGas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Gaseous - Other Biomass Gases,StationaryCombustion_Biogas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Asphalt and Road Oil,StationaryCombustion_AsphaltOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Aviation Gasoline,StationaryCombustion_AviationGasoline,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Butane,StationaryCombustion_Butane,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Butylene,StationaryCombustion_Butylene,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Crude Oil,StationaryCombustion_CrudeOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Distillate Fuel Oil No. 1,StationaryCombustion_FuelOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Distillate Fuel Oil No. 2,StationaryCombustion_FuelOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Distillate Fuel Oil No. 4,StationaryCombustion_FuelOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Ethane,StationaryCombustion_Ethane,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Ethylene,StationaryCombustion_Ethylene,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Heavy Gas Oils,StationaryCombustion_GasOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Isobutane,StationaryCombustion_Butane,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Isobutylene,StationaryCombustion_Isobutylene,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Kerosene,StationaryCombustion_Kerosene,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Kerosene-Type Jet Fuel,StationaryCombustion_Kerosene,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Liquefied Petroleum Gases (LPG),StationaryCombustion_LiquefiedPetroleumGas,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Lubricants,StationaryCombustion_LubricantOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Motor Gasoline,StationaryCombustion_Petrol,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Naphtha (<401 deg F),StationaryCombustion_Naphtha,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Natural Gasoline,StationaryCombustion_Petrol,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Other Oil (>401 deg F),StationaryCombustion_FuelOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Pentanes Plus,StationaryCombustion_PentanesPlus,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Petrochemical Feedstocks,StationaryCombustion_PetrochemicalFeedstocks,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Propane,StationaryCombustion_Propane,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Propylene,StationaryCombustion_Propylene,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Residual Fuel Oil No. 5,StationaryCombustion_FuelOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Residual Fuel Oil No. 6,StationaryCombustion_FuelOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Special Naphtha,StationaryCombustion_SpecialNaphtha,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Unfinished Oils,StationaryCombustion_UnfinishedOils,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Petroleum Products - Used Oil,StationaryCombustion_UsedOil,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Liquid - Biodiesel (100%),StationaryCombustion_Biodiesel,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Liquid - Ethanol (100%),StationaryCombustion_Biogasoline,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Liquid - Rendered Animal Fat,StationaryCombustion_Biodiesel,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Biomass Fuels - Liquid - Vegetable Oil,StationaryCombustion_Biodiesel,MMBtu,2025,TTW,,HHV,,,,,,,USA
-"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - North American Softwood",StationaryCombustion_BlackLiquor,MMBtu,2025,TTW,,HHV,,,,,,,USA
-"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - North American Hardwood",StationaryCombustion_BlackLiquor,MMBtu,2025,TTW,,HHV,,,,,,,USA
-"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - Bagasse",StationaryCombustion_BlackLiquor,MMBtu,2025,TTW,,HHV,,,,,,,USA
-"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - Bamboo",StationaryCombustion_BlackLiquor,MMBtu,2025,TTW,,HHV,,,,,,,USA
-"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - Straw",StationaryCombustion_BlackLiquor,MMBtu,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Residual Fuel Oil,MobileCombustion_GasOil,g,2025,TTW,,HHV,,MarineVessel,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,MarineVessel,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,MarineVessel,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,MarineVessel,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Locomotives - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,Rail,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Aircraft - Jet Fuel,MobileCombustion_JetFuelA1,g,2025,TTW,,HHV,,Aircraft,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Aircraft - Aviation Gasoline,MobileCombustion_AviationGasoline,g,2025,TTW,,HHV,,Aircraft,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Gasoline Off-Road Trucks,MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Diesel Equipment,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Diesel Off-Road Trucks,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Gasoline Off-Road Trucks,MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Diesel Equipment,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Diesel Off-Road Trucks,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Airport Equipment - Gasoline,MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Airport Equipment - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Airport Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Logging Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Logging Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Logging Equipment - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Railroad Equipment - Gasoline,MobileCombustion_Petrol,g,2025,TTW,,HHV,,Rail,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Railroad Equipment - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,Rail,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Railroad Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,Rail,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - Diesel,MobileCombustion_Diesel,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,TTW,,HHV,,,,,,,USA
-EPAEFHub - 2025 - Steam & Heat - Steam,OffSitePurchasedPower_Steam,MMBtu,2025,,Standard,,,,,,,,USA
-EPAEFHub - 2025 - Steam & Heat - District heating,OffSitePurchasedPower_DistrictHeating,MMBtu,2025,,Standard,,,,,,,,USA
-EPAEFHub - 2025 - Freight Transport - Passenger Car,FreightAndTransportation_RoadTransport,mi,2025,TTW,,,,PassengerCar,,,,,USA
-EPAEFHub - 2025 - Freight Transport - Light-Duty Truck,FreightAndTransportation_RoadTransport,mi,2025,TTW,,,,LightDutyTruck,,,,,USA
-EPAEFHub - 2025 - Freight Transport - Medium- and Heavy-Duty Truck,FreightAndTransportation_RoadTransport,mi,2025,TTW,,,,HeavyDutyTruck,,,,,USA
-EPAEFHub - 2025 - Freight Transport - Rail,FreightAndTransportation_RailTransport,st-mi,2025,TTW,,,,Rail,,,,,USA
-EPAEFHub - 2025 - Freight Transport - Waterborne Craft,FreightAndTransportation_MarineTransport,st-mi,2025,TTW,,,,MarineVessel,,,,,USA
-EPAEFHub - 2025 - Freight Transport - Aircraft,FreightAndTransportation_AirTransport,st-mi,2025,TTW,,,,Aircraft,,,,,USA
-EPAEFHub - 2025 - Waste Disposal - Aluminum Cans - Recycled,Waste_Metals,st,2025,,,,,,,,Closed-loop recycling,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Aluminum Cans - Landfilled,Waste_Metals,st,2025,,,,,,,,Landfill,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Aluminum Cans - Combusted,Waste_Metals,st,2025,,,,,,,,Incineration,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Aluminum Ingot - Recycled,Waste_Metals,st,2025,,,,,,,,Closed-loop recycling,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Aluminum Ingot - Landfilled,Waste_Metals,st,2025,,,,,,,,Landfill,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Aluminum Ingot - Combusted,Waste_Metals,st,2025,,,,,,,,Incineration,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Steel Cans - Recycled,Waste_Metals,st,2025,,,,,,,,Closed-loop recycling,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Steel Cans - Landfilled,Waste_Metals,st,2025,,,,,,,,Landfill,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Steel Cans - Combusted,Waste_Metals,st,2025,,,,,,,,Incineration,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Copper Wire - Recycled,Waste_Metals,st,2025,,,,,,,,Closed-loop recycling,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Copper Wire - Landfilled,Waste_Metals,st,2025,,,,,,,,Landfill,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Copper Wire - Combusted,Waste_Metals,st,2025,,,,,,,,Incineration,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Glass - Recycled,Waste_Glass,st,2025,,,,,,,,Closed-loop recycling,Glass,USA
-EPAEFHub - 2025 - Waste Disposal - Glass - Landfilled,Waste_Glass,st,2025,,,,,,,,Landfill,Glass,USA
-EPAEFHub - 2025 - Waste Disposal - Glass - Combusted,Waste_Glass,st,2025,,,,,,,,Incineration,Glass,USA
-EPAEFHub - 2025 - Waste Disposal - HDPE - Recycled,Waste_Plastics,st,2025,,,,,,,,Open-loop recycling,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - HDPE - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - HDPE - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - LDPE - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - LDPE - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PET - Recycled,Waste_Plastics,st,2025,,,,,,,,Open-loop recycling,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PET - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PET - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - LLDPE - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - LLDPE - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PP - Recycled,Waste_Plastics,st,2025,,,,,,,,Open-loop recycling,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PP - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PP - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PS - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PS - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PVC - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PVC - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - PLA - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,PLA,USA
-EPAEFHub - 2025 - Waste Disposal - PLA - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,PLA,USA
-EPAEFHub - 2025 - Waste Disposal - PLA - Composted,Waste_Plastics,st,2025,,,,,,,,Composting,PLA,USA
-EPAEFHub - 2025 - Waste Disposal - Corrugated Containers - Recycled,Waste_Cardboard,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Corrugated Containers - Landfilled,Waste_Cardboard,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Corrugated Containers - Combusted,Waste_Cardboard,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Magazines/Third-class mail - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Magazines/Third-class mail - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Magazines/Third-class mail - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Newspaper - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Newspaper - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Newspaper - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Office Paper - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Office Paper - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Office Paper - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Phonebooks - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Phonebooks - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Phonebooks - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Textbooks - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Books,USA
-EPAEFHub - 2025 - Waste Disposal - Textbooks - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Books,USA
-EPAEFHub - 2025 - Waste Disposal - Textbooks - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Books,USA
-EPAEFHub - 2025 - Waste Disposal - Dimensional Lumber - Landfilled,Waste_Wood,st,2025,,,,,,,,Landfill,Wood,USA
-EPAEFHub - 2025 - Waste Disposal - Dimensional Lumber - Combusted,Waste_Wood,st,2025,,,,,,,,Incineration,Wood,USA
-EPAEFHub - 2025 - Waste Disposal - Medium-density Fiberboard - Landfilled,Waste_Wood,st,2025,,,,,,,,Landfill,Wood,USA
-EPAEFHub - 2025 - Waste Disposal - Medium-density Fiberboard - Combusted,Waste_Wood,st,2025,,,,,,,,Incineration,Wood,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Beef - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Beef - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Beef - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Beef - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Beef - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Poultry - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Poultry - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Poultry - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Poultry - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Poultry - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Grains - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Grains - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Grains - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Grains - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Grains - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Bread - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Bread - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Bread - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Bread - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Bread - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Dairy Products - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Dairy Products - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Dairy Products - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Dairy Products - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Dairy Products - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Grass - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Grass - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Grass - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Grass - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Leaves - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Leaves - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Leaves - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Leaves - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Branches - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Branches - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Branches - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Branches - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,,,,,,,,Anaerobic Digestion,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (general) - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (general) - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (general) - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily residential) - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily residential) - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily residential) - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily from offices) - Recycled,Waste_Paper,st,2025,,,,,,,,Open-loop recycling,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily from offices) - Landfilled,Waste_Paper,st,2025,,,,,,,,Landfill,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily from offices) - Combusted,Waste_Paper,st,2025,,,,,,,,Incineration,Paper,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Metals - Recycled,Waste_Metals,st,2025,,,,,,,,Closed-loop recycling,Metals,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Metals - Landfilled,Waste_Metals,st,2025,,,,,,,,Landfill,Metals,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Metals - Combusted,Waste_Metals,st,2025,,,,,,,,Incineration,Metals,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Plastics - Recycled,Waste_Plastics,st,2025,,,,,,,,Open-loop recycling,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Plastics - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Plastics - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Recyclables - Recycled,Waste_MixedRecyclables,st,2025,,,,,,,,Open-loop recycling,Mixed Recyclables,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Recyclables - Landfilled,Waste_MixedRecyclables,st,2025,,,,,,,,Landfill,Mixed Recyclables,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Recyclables - Combusted,Waste_MixedRecyclables,st,2025,,,,,,,,Incineration,Mixed Recyclables,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Food Waste - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Food and drink,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Organics - Landfilled,Waste_Organics,st,2025,,,,,,,,Landfill,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Organics - Combusted,Waste_Organics,st,2025,,,,,,,,Incineration,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Organics - Composted,Waste_Organics,st,2025,,,,,,,,Composting,Organic,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed MSW - Landfilled,Waste_MixedMunicipalSolidWaste,st,2025,,,,,,,,Landfill,Mixed MSW,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed MSW - Combusted,Waste_MixedMunicipalSolidWaste,st,2025,,,,,,,,Incineration,Mixed MSW,USA
-EPAEFHub - 2025 - Waste Disposal - Carpet - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Carpet,USA
-EPAEFHub - 2025 - Waste Disposal - Carpet - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Carpet,USA
-EPAEFHub - 2025 - Waste Disposal - Desktop CPUs - Recycled,Waste_ElectricalItems,st,2025,,,,,,,,Open-loop recycling,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Desktop CPUs - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Desktop CPUs - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Portable Electronic Devices - Recycled,Waste_ElectricalItems,st,2025,,,,,,,,Open-loop recycling,Electrical items - small,USA
-EPAEFHub - 2025 - Waste Disposal - Portable Electronic Devices - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - small,USA
-EPAEFHub - 2025 - Waste Disposal - Portable Electronic Devices - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - small,USA
-EPAEFHub - 2025 - Waste Disposal - Flat-panel Displays - Recycled,Waste_ElectricalItems,st,2025,,,,,,,,Open-loop recycling,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Flat-panel Displays - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Flat-panel Displays - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - CRT Displays - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - CRT Displays - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Electronic Peripherals - Recycled,Waste_ElectricalItems,st,2025,,,,,,,,Open-loop recycling,Electrical items - small,USA
-EPAEFHub - 2025 - Waste Disposal - Electronic Peripherals - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - small,USA
-EPAEFHub - 2025 - Waste Disposal - Electronic Peripherals - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - small,USA
-EPAEFHub - 2025 - Waste Disposal - Hard-copy Devices - Recycled,Waste_ElectricalItems,st,2025,,,,,,,,Open-loop recycling,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Hard-copy Devices - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Hard-copy Devices - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Electronics - Recycled,Waste_ElectricalItems,st,2025,,,,,,,,Open-loop recycling,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Electronics - Landfilled,Waste_ElectricalItems,st,2025,,,,,,,,Landfill,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Mixed Electronics - Combusted,Waste_ElectricalItems,st,2025,,,,,,,,Incineration,Electrical items - IT,USA
-EPAEFHub - 2025 - Waste Disposal - Clay Bricks - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Bricks,USA
-EPAEFHub - 2025 - Waste Disposal - Concrete - Recycled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Open-loop recycling,Concrete,USA
-EPAEFHub - 2025 - Waste Disposal - Concrete - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Concrete,USA
-EPAEFHub - 2025 - Waste Disposal - Fly Ash - Recycled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Open-loop recycling,Fly Ash,USA
-EPAEFHub - 2025 - Waste Disposal - Fly Ash - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Fly Ash,USA
-EPAEFHub - 2025 - Waste Disposal - Tires - Recycled,Waste_Plastics,st,2025,,,,,,,,Open-loop recycling,Tyres,USA
-EPAEFHub - 2025 - Waste Disposal - Tires - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Tyres,USA
-EPAEFHub - 2025 - Waste Disposal - Tires - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Tyres,USA
-EPAEFHub - 2025 - Waste Disposal - Asphalt Concrete - Recycled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Open-loop recycling,Asphalt,USA
-EPAEFHub - 2025 - Waste Disposal - Asphalt Concrete - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Asphalt,USA
-EPAEFHub - 2025 - Waste Disposal - Asphalt Shingles - Recycled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Open-loop recycling,Asphalt,USA
-EPAEFHub - 2025 - Waste Disposal - Asphalt Shingles - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Asphalt,USA
-EPAEFHub - 2025 - Waste Disposal - Asphalt Shingles - Combusted,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Incineration,Asphalt,USA
-EPAEFHub - 2025 - Waste Disposal - Drywall - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Plasterboard,USA
-EPAEFHub - 2025 - Waste Disposal - Fiberglass Insulation - Recycled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Open-loop recycling,Insulation,USA
-EPAEFHub - 2025 - Waste Disposal - Fiberglass Insulation - Landfilled,Waste_ConstructionMaterialInert,st,2025,,,,,,,,Landfill,Insulation,USA
-EPAEFHub - 2025 - Waste Disposal - Structural Steel - Recycled,Waste_Metals,st,2025,,,,,,,,Closed-loop recycling,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Structural Steel - Landfilled,Waste_Metals,st,2025,,,,,,,,Landfill,Metal,USA
-EPAEFHub - 2025 - Waste Disposal - Vinyl Flooring - Landfilled,Waste_Plastics,st,2025,,,,,,,,Landfill,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - Vinyl Flooring - Combusted,Waste_Plastics,st,2025,,,,,,,,Incineration,Plastic,USA
-EPAEFHub - 2025 - Waste Disposal - Wood Flooring - Landfilled,Waste_Wood,st,2025,,,,,,,,Landfill,Wood,USA
-EPAEFHub - 2025 - Waste Disposal - Wood Flooring - Combusted,Waste_Wood,st,2025,,,,,,,,Incineration,Wood,USA
-EPAEFHub - 2025 - Personal Transport - Passenger Car,BusinessTravel_Automobile,mi,2025,TTW,,,,PassengerCar,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Passenger Car,EmployeeCommuting_Automobile,mi,2025,TTW,,,,PassengerCar,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Light-Duty Truck,BusinessTravel_Automobile,mi,2025,TTW,,,,LightDutyTruck,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Light-Duty Truck,EmployeeCommuting_Automobile,mi,2025,TTW,,,,LightDutyTruck,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Motorcycle,BusinessTravel_Automobile,mi,2025,TTW,,,,Motorcycle,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Motorcycle,EmployeeCommuting_Automobile,mi,2025,TTW,,,,Motorcycle,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Intercity Rail - Northeast Corridor,BusinessTravel_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Intercity Rail - Northeast Corridor,EmployeeCommuting_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Intercity Rail - Other Routes,BusinessTravel_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Intercity Rail - Other Routes,EmployeeCommuting_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Intercity Rail - National Average,BusinessTravel_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Intercity Rail - National Average,EmployeeCommuting_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Commuter Rail,BusinessTravel_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Commuter Rail,EmployeeCommuting_Rail,mi,2025,TTW,,,NationalRail,Rail,,,,,USA
-"EPAEFHub - 2025 - Personal Transport - Transit Rail (i.e. Subway, Tram)",BusinessTravel_Rail,mi,2025,TTW,,,LightRailAndTram,Rail,,,,,USA
-"EPAEFHub - 2025 - Personal Transport - Transit Rail (i.e. Subway, Tram)",EmployeeCommuting_Rail,mi,2025,TTW,,,LightRailAndTram,Rail,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Bus,BusinessTravel_Bus,mi,2025,TTW,,,LocalBus,Bus,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Bus,EmployeeCommuting_Bus,mi,2025,TTW,,,LocalBus,Bus,,,,,USA
-EPAEFHub - 2025 - Personal Transport - Air Travel - Short Haul (< 300 miles),BusinessTravel_Air,mi,2025,TTW,,,,,AveragePassenger,ShortHaul,,,USA
-EPAEFHub - 2025 - Personal Transport - Air Travel - Short Haul (< 300 miles),EmployeeCommuting_Air,mi,2025,TTW,,,,,AveragePassenger,ShortHaul,,,USA
-"EPAEFHub - 2025 - Personal Transport - Air Travel - Medium Haul (>= 300 miles, < 2300 miles)",BusinessTravel_Air,mi,2025,TTW,,,,,AveragePassenger,MediumHaul,,,USA
-"EPAEFHub - 2025 - Personal Transport - Air Travel - Medium Haul (>= 300 miles, < 2300 miles)",EmployeeCommuting_Air,mi,2025,TTW,,,,,AveragePassenger,MediumHaul,,,USA
-EPAEFHub - 2025 - Personal Transport - Air Travel - Long Haul (>= 2300 miles),BusinessTravel_Air,mi,2025,TTW,,,,,AveragePassenger,LongHaul,,,USA
-EPAEFHub - 2025 - Personal Transport - Air Travel - Long Haul (>= 2300 miles),EmployeeCommuting_Air,mi,2025,TTW,,,,,AveragePassenger,LongHaul,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-401A,RefrigerantsAndFugitiveGases_RefrigerantBlends_MP-39_R-401A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-401B,RefrigerantsAndFugitiveGases_RefrigerantBlends_MP-66_R-401B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-401C,RefrigerantsAndFugitiveGases_RefrigerantBlends_MP-52_R-401C,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-402A,RefrigerantsAndFugitiveGases_RefrigerantBlends_HP-80_R-402A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-402B,RefrigerantsAndFugitiveGases_RefrigerantBlends_HP-81_R-402B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-403B,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-403B_R-403B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-404A,RefrigerantsAndFugitiveGases_RefrigerantBlends_HP-62_FX-70_R-404A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-406A,RefrigerantsAndFugitiveGases_RefrigerantBlends_GHG_R-406A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-407A,RefrigerantsAndFugitiveGases_RefrigerantBlends_KLEA60_KLEA407A_R-407A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-407B,RefrigerantsAndFugitiveGases_RefrigerantBlends_KLEA407B_R-407B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-407C,RefrigerantsAndFugitiveGases_RefrigerantBlends_KLEA407C_AC9000_R-407C,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-407D,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-407D,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-408A,RefrigerantsAndFugitiveGases_RefrigerantBlends_FX-10_R-408A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-409A,RefrigerantsAndFugitiveGases_RefrigerantBlends_FX-56_R-409A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-410A,RefrigerantsAndFugitiveGases_RefrigerantBlends_AZ-20_Puron_Suva9100_R-410A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-410B,RefrigerantsAndFugitiveGases_RefrigerantBlends_AC9100_R-410B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-411A,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-411A_R-411A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-411B,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-411B_R-411B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-414A,RefrigerantsAndFugitiveGases_RefrigerantBlends_GHG-X4_R-414A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-414B,RefrigerantsAndFugitiveGases_RefrigerantBlends_HotShot_R-414B,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-417A,RefrigerantsAndFugitiveGases_RefrigerantBlends_NU-22_ISCEON59_R-417A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-422A,RefrigerantsAndFugitiveGases_RefrigerantBlends_ISCEON79_R-422A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-422D,RefrigerantsAndFugitiveGases_RefrigerantBlends_ISCEONMO29_R-422D,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-424A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-44_R-424A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-426A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-24_R-426A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-428A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-52_R-428A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-434A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-45_R-434A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-507A,RefrigerantsAndFugitiveGases_RefrigerantBlends_AZ-50_R-507A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-508A,RefrigerantsAndFugitiveGases_RefrigerantBlends_Klea5R3_R-508A,kg,2025,,,,,,,,,,USA
-EPAEFHub - 2025 - Blended Refrigerants - R-508B,RefrigerantsAndFugitiveGases_RefrigerantBlends_Suva95_R-508B,kg,2025,,,,,,,,,,USA
+Emission Factor Name,EST,Usage UOM,platform_ef_year,scope,scope_3_category,decision_point_fuel_combustion_lifecycle,decision_point_lifecycle_coverage_profile,decision_point_heating_value_type,decision_point_vehicle_sub_type,decision_point_vehicle_type,decision_point_cabin_class,decision_point_haul_length,decision_point_disposal_route,decision_point_material,data_asset_Business Entity_Location_Country
+EPAEFHub - 2025 - Coal and Coke - Anthracite,StationaryCombustion_Coal_Anthracite,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Bituminous,StationaryCombustion_Coal_Bituminous,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Sub-bituminous,StationaryCombustion_Coal_SubBituminous,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Lignite,StationaryCombustion_Coal_Lignite,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Mixed (Commercial Sector),StationaryCombustion_Coal_Bituminous,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Mixed (Electric Power Sector),StationaryCombustion_Coal_Bituminous,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Mixed (Industrial Coking),StationaryCombustion_CokeMixedIndustrial,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Mixed (Industrial Sector),StationaryCombustion_Coal_Bituminous,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Coal and Coke - Coal Coke,StationaryCombustion_CokeMixedIndustrial,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Solid - Municipal Solid Waste,StationaryCombustion_MunicipalSolidWaste,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Solid - Petroleum Coke (Solid),StationaryCombustion_PetCoke,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Solid - Plastics,StationaryCombustion_Plastics,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Solid - Tires,StationaryCombustion_Tire_DerivedFuel,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Solid - Agricultural Byproducts,StationaryCombustion_Biomass_AgriculturalByproducts,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Solid - Peat,StationaryCombustion_Biomass_Peat,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Solid - Solid Byproducts,StationaryCombustion_Biomass_Wood,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Solid - Wood and Wood Residuals,StationaryCombustion_Biomass_Wood,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Natural Gas - Natural Gas,StationaryCombustion_NaturalGas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Gaseous - Blast Furnace Gas,StationaryCombustion_BlastFurnaceGas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Gaseous - Coke Oven Gas,StationaryCombustion_CokeOvenGas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Gaseous - Fuel Gas,StationaryCombustion_RefineryGas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Other Fuels - Gaseous - Propane Gas,StationaryCombustion_Propane,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Gaseous - Landfill Gas,StationaryCombustion_LandfillGas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Gaseous - Other Biomass Gases,StationaryCombustion_Biogas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Asphalt and Road Oil,StationaryCombustion_AsphaltOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Aviation Gasoline,StationaryCombustion_AviationGasoline,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Butane,StationaryCombustion_Butane,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Butylene,StationaryCombustion_Butylene,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Crude Oil,StationaryCombustion_CrudeOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Distillate Fuel Oil No. 1,StationaryCombustion_FuelOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Distillate Fuel Oil No. 2,StationaryCombustion_FuelOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Distillate Fuel Oil No. 4,StationaryCombustion_FuelOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Ethane,StationaryCombustion_Ethane,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Ethylene,StationaryCombustion_Ethylene,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Heavy Gas Oils,StationaryCombustion_GasOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Isobutane,StationaryCombustion_Butane,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Isobutylene,StationaryCombustion_Isobutylene,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Kerosene,StationaryCombustion_Kerosene,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Kerosene-Type Jet Fuel,StationaryCombustion_Kerosene,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Liquefied Petroleum Gases (LPG),StationaryCombustion_LiquefiedPetroleumGas,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Lubricants,StationaryCombustion_LubricantOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Motor Gasoline,StationaryCombustion_Petrol,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Naphtha (<401 deg F),StationaryCombustion_Naphtha,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Natural Gasoline,StationaryCombustion_Petrol,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Other Oil (>401 deg F),StationaryCombustion_FuelOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Pentanes Plus,StationaryCombustion_PentanesPlus,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Petrochemical Feedstocks,StationaryCombustion_PetrochemicalFeedstocks,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Propane,StationaryCombustion_Propane,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Propylene,StationaryCombustion_Propylene,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Residual Fuel Oil No. 5,StationaryCombustion_FuelOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Residual Fuel Oil No. 6,StationaryCombustion_FuelOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Special Naphtha,StationaryCombustion_SpecialNaphtha,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Unfinished Oils,StationaryCombustion_UnfinishedOils,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Petroleum Products - Used Oil,StationaryCombustion_UsedOil,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Liquid - Biodiesel (100%),StationaryCombustion_Biodiesel,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Liquid - Ethanol (100%),StationaryCombustion_Biogasoline,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Liquid - Rendered Animal Fat,StationaryCombustion_Biodiesel,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Biomass Fuels - Liquid - Vegetable Oil,StationaryCombustion_Biodiesel,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - North American Softwood",StationaryCombustion_BlackLiquor,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - North American Hardwood",StationaryCombustion_BlackLiquor,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - Bagasse",StationaryCombustion_BlackLiquor,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - Bamboo",StationaryCombustion_BlackLiquor,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+"EPAEFHub - 2025 - Biomass Fuels -   Kraft Pulping Liquor, by Wood Furnish - Straw",StationaryCombustion_BlackLiquor,MMBtu,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Residual Fuel Oil,MobileCombustion_GasOil,g,2025,1,,TTW,,HHV,,MarineVessel,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,MarineVessel,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,MarineVessel,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Ships and Boats - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,MarineVessel,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Locomotives - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,Rail,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Aircraft - Jet Fuel,MobileCombustion_JetFuelA1,g,2025,1,,TTW,,HHV,,Aircraft,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Aircraft - Aviation Gasoline,MobileCombustion_AviationGasoline,g,2025,1,,TTW,,HHV,,Aircraft,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Gasoline Off-Road Trucks,MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Diesel Equipment,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - Diesel Off-Road Trucks,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Agricultural Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Gasoline Off-Road Trucks,MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Diesel Equipment,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - Diesel Off-Road Trucks,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Construction/Mining Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Lawn and Garden Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Airport Equipment - Gasoline,MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Airport Equipment - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Airport Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Industrial/Commercial Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Logging Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Logging Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Logging Equipment - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Railroad Equipment - Gasoline,MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,Rail,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Railroad Equipment - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,Rail,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Railroad Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,Rail,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - Gasoline (2 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - Gasoline (4 stroke),MobileCombustion_Petrol,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - Diesel,MobileCombustion_Diesel,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Mobile Combustion - Recreational Equipment - LPG,MobileCombustion_LiquidPetroleumGas,g,2025,1,,TTW,,HHV,,,,,,,USA
+EPAEFHub - 2025 - Steam & Heat - Steam,OffSitePurchasedPower_Steam,MMBtu,2025,2,,,Standard,,,,,,,,USA
+EPAEFHub - 2025 - Steam & Heat - District heating,OffSitePurchasedPower_DistrictHeating,MMBtu,2025,2,,,Standard,,,,,,,,USA
+EPAEFHub - 2025 - Freight Transport - Passenger Car,FreightAndTransportation_RoadTransport,mi,2025,3,4,TTW,,,,PassengerCar,,,,,USA
+EPAEFHub - 2025 - Freight Transport - Light-Duty Truck,FreightAndTransportation_RoadTransport,mi,2025,3,4,TTW,,,,LightDutyTruck,,,,,USA
+EPAEFHub - 2025 - Freight Transport - Medium- and Heavy-Duty Truck,FreightAndTransportation_RoadTransport,mi,2025,3,4,TTW,,,,HeavyDutyTruck,,,,,USA
+EPAEFHub - 2025 - Freight Transport - Rail,FreightAndTransportation_RailTransport,st-mi,2025,3,4,TTW,,,,Rail,,,,,USA
+EPAEFHub - 2025 - Freight Transport - Waterborne Craft,FreightAndTransportation_MarineTransport,st-mi,2025,3,4,TTW,,,,MarineVessel,,,,,USA
+EPAEFHub - 2025 - Freight Transport - Aircraft,FreightAndTransportation_AirTransport,st-mi,2025,3,4,TTW,,,,Aircraft,,,,,USA
+EPAEFHub - 2025 - Waste Disposal - Aluminum Cans - Recycled,Waste_Metals,st,2025,3,5,,,,,,,,Closed-loop recycling,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Aluminum Cans - Landfilled,Waste_Metals,st,2025,3,5,,,,,,,,Landfill,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Aluminum Cans - Combusted,Waste_Metals,st,2025,3,5,,,,,,,,Incineration,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Aluminum Ingot - Recycled,Waste_Metals,st,2025,3,5,,,,,,,,Closed-loop recycling,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Aluminum Ingot - Landfilled,Waste_Metals,st,2025,3,5,,,,,,,,Landfill,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Aluminum Ingot - Combusted,Waste_Metals,st,2025,3,5,,,,,,,,Incineration,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Steel Cans - Recycled,Waste_Metals,st,2025,3,5,,,,,,,,Closed-loop recycling,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Steel Cans - Landfilled,Waste_Metals,st,2025,3,5,,,,,,,,Landfill,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Steel Cans - Combusted,Waste_Metals,st,2025,3,5,,,,,,,,Incineration,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Copper Wire - Recycled,Waste_Metals,st,2025,3,5,,,,,,,,Closed-loop recycling,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Copper Wire - Landfilled,Waste_Metals,st,2025,3,5,,,,,,,,Landfill,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Copper Wire - Combusted,Waste_Metals,st,2025,3,5,,,,,,,,Incineration,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Glass - Recycled,Waste_Glass,st,2025,3,5,,,,,,,,Closed-loop recycling,Glass,USA
+EPAEFHub - 2025 - Waste Disposal - Glass - Landfilled,Waste_Glass,st,2025,3,5,,,,,,,,Landfill,Glass,USA
+EPAEFHub - 2025 - Waste Disposal - Glass - Combusted,Waste_Glass,st,2025,3,5,,,,,,,,Incineration,Glass,USA
+EPAEFHub - 2025 - Waste Disposal - HDPE - Recycled,Waste_Plastics,st,2025,3,5,,,,,,,,Open-loop recycling,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - HDPE - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - HDPE - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - LDPE - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - LDPE - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PET - Recycled,Waste_Plastics,st,2025,3,5,,,,,,,,Open-loop recycling,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PET - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PET - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - LLDPE - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - LLDPE - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PP - Recycled,Waste_Plastics,st,2025,3,5,,,,,,,,Open-loop recycling,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PP - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PP - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PS - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PS - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PVC - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PVC - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - PLA - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,PLA,USA
+EPAEFHub - 2025 - Waste Disposal - PLA - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,PLA,USA
+EPAEFHub - 2025 - Waste Disposal - PLA - Composted,Waste_Plastics,st,2025,3,5,,,,,,,,Composting,PLA,USA
+EPAEFHub - 2025 - Waste Disposal - Corrugated Containers - Recycled,Waste_Cardboard,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Corrugated Containers - Landfilled,Waste_Cardboard,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Corrugated Containers - Combusted,Waste_Cardboard,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Magazines/Third-class mail - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Magazines/Third-class mail - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Magazines/Third-class mail - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Newspaper - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Newspaper - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Newspaper - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Office Paper - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Office Paper - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Office Paper - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Phonebooks - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Phonebooks - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Phonebooks - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Textbooks - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Books,USA
+EPAEFHub - 2025 - Waste Disposal - Textbooks - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Books,USA
+EPAEFHub - 2025 - Waste Disposal - Textbooks - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Books,USA
+EPAEFHub - 2025 - Waste Disposal - Dimensional Lumber - Landfilled,Waste_Wood,st,2025,3,5,,,,,,,,Landfill,Wood,USA
+EPAEFHub - 2025 - Waste Disposal - Dimensional Lumber - Combusted,Waste_Wood,st,2025,3,5,,,,,,,,Incineration,Wood,USA
+EPAEFHub - 2025 - Waste Disposal - Medium-density Fiberboard - Landfilled,Waste_Wood,st,2025,3,5,,,,,,,,Landfill,Wood,USA
+EPAEFHub - 2025 - Waste Disposal - Medium-density Fiberboard - Combusted,Waste_Wood,st,2025,3,5,,,,,,,,Incineration,Wood,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (non-meat) - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste (meat only) - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Beef - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Beef - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Beef - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Beef - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Beef - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Poultry - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Poultry - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Poultry - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Poultry - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Poultry - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Grains - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Grains - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Grains - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Grains - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Grains - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Bread - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Bread - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Bread - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Bread - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Bread - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Fruits and Vegetables - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Dairy Products - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Dairy Products - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Dairy Products - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Dairy Products - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Dairy Products - Anaerobically Digested (Wet  Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Yard Trimmings - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Grass - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Grass - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Grass - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Grass - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Leaves - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Leaves - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Leaves - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Leaves - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Branches - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Branches - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Branches - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Branches - Anaerobically Digested (Dry Digestate with Curing),Waste_Organics,st,2025,3,5,,,,,,,,Anaerobic Digestion,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (general) - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (general) - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (general) - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily residential) - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily residential) - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily residential) - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily from offices) - Recycled,Waste_Paper,st,2025,3,5,,,,,,,,Open-loop recycling,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily from offices) - Landfilled,Waste_Paper,st,2025,3,5,,,,,,,,Landfill,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Paper (primarily from offices) - Combusted,Waste_Paper,st,2025,3,5,,,,,,,,Incineration,Paper,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Metals - Recycled,Waste_Metals,st,2025,3,5,,,,,,,,Closed-loop recycling,Metals,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Metals - Landfilled,Waste_Metals,st,2025,3,5,,,,,,,,Landfill,Metals,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Metals - Combusted,Waste_Metals,st,2025,3,5,,,,,,,,Incineration,Metals,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Plastics - Recycled,Waste_Plastics,st,2025,3,5,,,,,,,,Open-loop recycling,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Plastics - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Plastics - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Recyclables - Recycled,Waste_MixedRecyclables,st,2025,3,5,,,,,,,,Open-loop recycling,Mixed Recyclables,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Recyclables - Landfilled,Waste_MixedRecyclables,st,2025,3,5,,,,,,,,Landfill,Mixed Recyclables,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Recyclables - Combusted,Waste_MixedRecyclables,st,2025,3,5,,,,,,,,Incineration,Mixed Recyclables,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Food Waste - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Food and drink,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Organics - Landfilled,Waste_Organics,st,2025,3,5,,,,,,,,Landfill,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Organics - Combusted,Waste_Organics,st,2025,3,5,,,,,,,,Incineration,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Organics - Composted,Waste_Organics,st,2025,3,5,,,,,,,,Composting,Organic,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed MSW - Landfilled,Waste_MixedMunicipalSolidWaste,st,2025,3,5,,,,,,,,Landfill,Mixed MSW,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed MSW - Combusted,Waste_MixedMunicipalSolidWaste,st,2025,3,5,,,,,,,,Incineration,Mixed MSW,USA
+EPAEFHub - 2025 - Waste Disposal - Carpet - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Carpet,USA
+EPAEFHub - 2025 - Waste Disposal - Carpet - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Carpet,USA
+EPAEFHub - 2025 - Waste Disposal - Desktop CPUs - Recycled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Open-loop recycling,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Desktop CPUs - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Desktop CPUs - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Portable Electronic Devices - Recycled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Open-loop recycling,Electrical items - small,USA
+EPAEFHub - 2025 - Waste Disposal - Portable Electronic Devices - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - small,USA
+EPAEFHub - 2025 - Waste Disposal - Portable Electronic Devices - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - small,USA
+EPAEFHub - 2025 - Waste Disposal - Flat-panel Displays - Recycled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Open-loop recycling,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Flat-panel Displays - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Flat-panel Displays - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - CRT Displays - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - CRT Displays - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Electronic Peripherals - Recycled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Open-loop recycling,Electrical items - small,USA
+EPAEFHub - 2025 - Waste Disposal - Electronic Peripherals - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - small,USA
+EPAEFHub - 2025 - Waste Disposal - Electronic Peripherals - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - small,USA
+EPAEFHub - 2025 - Waste Disposal - Hard-copy Devices - Recycled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Open-loop recycling,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Hard-copy Devices - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Hard-copy Devices - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Electronics - Recycled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Open-loop recycling,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Electronics - Landfilled,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Landfill,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Mixed Electronics - Combusted,Waste_ElectricalItems,st,2025,3,5,,,,,,,,Incineration,Electrical items - IT,USA
+EPAEFHub - 2025 - Waste Disposal - Clay Bricks - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Bricks,USA
+EPAEFHub - 2025 - Waste Disposal - Concrete - Recycled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Open-loop recycling,Concrete,USA
+EPAEFHub - 2025 - Waste Disposal - Concrete - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Concrete,USA
+EPAEFHub - 2025 - Waste Disposal - Fly Ash - Recycled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Open-loop recycling,Fly Ash,USA
+EPAEFHub - 2025 - Waste Disposal - Fly Ash - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Fly Ash,USA
+EPAEFHub - 2025 - Waste Disposal - Tires - Recycled,Waste_Plastics,st,2025,3,5,,,,,,,,Open-loop recycling,Tyres,USA
+EPAEFHub - 2025 - Waste Disposal - Tires - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Tyres,USA
+EPAEFHub - 2025 - Waste Disposal - Tires - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Tyres,USA
+EPAEFHub - 2025 - Waste Disposal - Asphalt Concrete - Recycled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Open-loop recycling,Asphalt,USA
+EPAEFHub - 2025 - Waste Disposal - Asphalt Concrete - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Asphalt,USA
+EPAEFHub - 2025 - Waste Disposal - Asphalt Shingles - Recycled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Open-loop recycling,Asphalt,USA
+EPAEFHub - 2025 - Waste Disposal - Asphalt Shingles - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Asphalt,USA
+EPAEFHub - 2025 - Waste Disposal - Asphalt Shingles - Combusted,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Incineration,Asphalt,USA
+EPAEFHub - 2025 - Waste Disposal - Drywall - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Plasterboard,USA
+EPAEFHub - 2025 - Waste Disposal - Fiberglass Insulation - Recycled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Open-loop recycling,Insulation,USA
+EPAEFHub - 2025 - Waste Disposal - Fiberglass Insulation - Landfilled,Waste_ConstructionMaterialInert,st,2025,3,5,,,,,,,,Landfill,Insulation,USA
+EPAEFHub - 2025 - Waste Disposal - Structural Steel - Recycled,Waste_Metals,st,2025,3,5,,,,,,,,Closed-loop recycling,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Structural Steel - Landfilled,Waste_Metals,st,2025,3,5,,,,,,,,Landfill,Metal,USA
+EPAEFHub - 2025 - Waste Disposal - Vinyl Flooring - Landfilled,Waste_Plastics,st,2025,3,5,,,,,,,,Landfill,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - Vinyl Flooring - Combusted,Waste_Plastics,st,2025,3,5,,,,,,,,Incineration,Plastic,USA
+EPAEFHub - 2025 - Waste Disposal - Wood Flooring - Landfilled,Waste_Wood,st,2025,3,5,,,,,,,,Landfill,Wood,USA
+EPAEFHub - 2025 - Waste Disposal - Wood Flooring - Combusted,Waste_Wood,st,2025,3,5,,,,,,,,Incineration,Wood,USA
+EPAEFHub - 2025 - Personal Transport - Passenger Car,BusinessTravel_Automobile,mi,2025,3,6,TTW,,,,PassengerCar,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Passenger Car,EmployeeCommuting_Automobile,mi,2025,3,7,TTW,,,,PassengerCar,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Light-Duty Truck,BusinessTravel_Automobile,mi,2025,3,6,TTW,,,,LightDutyTruck,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Light-Duty Truck,EmployeeCommuting_Automobile,mi,2025,3,7,TTW,,,,LightDutyTruck,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Motorcycle,BusinessTravel_Automobile,mi,2025,3,6,TTW,,,,Motorcycle,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Motorcycle,EmployeeCommuting_Automobile,mi,2025,3,7,TTW,,,,Motorcycle,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Intercity Rail - Northeast Corridor,BusinessTravel_Rail,mi,2025,3,6,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Intercity Rail - Northeast Corridor,EmployeeCommuting_Rail,mi,2025,3,7,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Intercity Rail - Other Routes,BusinessTravel_Rail,mi,2025,3,6,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Intercity Rail - Other Routes,EmployeeCommuting_Rail,mi,2025,3,7,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Intercity Rail - National Average,BusinessTravel_Rail,mi,2025,3,6,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Intercity Rail - National Average,EmployeeCommuting_Rail,mi,2025,3,7,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Commuter Rail,BusinessTravel_Rail,mi,2025,3,6,TTW,,,NationalRail,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Commuter Rail,EmployeeCommuting_Rail,mi,2025,3,7,TTW,,,NationalRail,Rail,,,,,USA
+"EPAEFHub - 2025 - Personal Transport - Transit Rail (i.e. Subway, Tram)",BusinessTravel_Rail,mi,2025,3,6,TTW,,,LightRailAndTram,Rail,,,,,USA
+"EPAEFHub - 2025 - Personal Transport - Transit Rail (i.e. Subway, Tram)",EmployeeCommuting_Rail,mi,2025,3,7,TTW,,,LightRailAndTram,Rail,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Bus,BusinessTravel_Bus,mi,2025,3,6,TTW,,,LocalBus,Bus,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Bus,EmployeeCommuting_Bus,mi,2025,3,7,TTW,,,LocalBus,Bus,,,,,USA
+EPAEFHub - 2025 - Personal Transport - Air Travel - Short Haul (< 300 miles),BusinessTravel_Air,mi,2025,3,6,TTW,,,,,AveragePassenger,ShortHaul,,,USA
+EPAEFHub - 2025 - Personal Transport - Air Travel - Short Haul (< 300 miles),EmployeeCommuting_Air,mi,2025,3,7,TTW,,,,,AveragePassenger,ShortHaul,,,USA
+"EPAEFHub - 2025 - Personal Transport - Air Travel - Medium Haul (>= 300 miles, < 2300 miles)",BusinessTravel_Air,mi,2025,3,6,TTW,,,,,AveragePassenger,MediumHaul,,,USA
+"EPAEFHub - 2025 - Personal Transport - Air Travel - Medium Haul (>= 300 miles, < 2300 miles)",EmployeeCommuting_Air,mi,2025,3,7,TTW,,,,,AveragePassenger,MediumHaul,,,USA
+EPAEFHub - 2025 - Personal Transport - Air Travel - Long Haul (>= 2300 miles),BusinessTravel_Air,mi,2025,3,6,TTW,,,,,AveragePassenger,LongHaul,,,USA
+EPAEFHub - 2025 - Personal Transport - Air Travel - Long Haul (>= 2300 miles),EmployeeCommuting_Air,mi,2025,3,7,TTW,,,,,AveragePassenger,LongHaul,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-401A,RefrigerantsAndFugitiveGases_RefrigerantBlends_MP-39_R-401A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-401B,RefrigerantsAndFugitiveGases_RefrigerantBlends_MP-66_R-401B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-401C,RefrigerantsAndFugitiveGases_RefrigerantBlends_MP-52_R-401C,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-402A,RefrigerantsAndFugitiveGases_RefrigerantBlends_HP-80_R-402A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-402B,RefrigerantsAndFugitiveGases_RefrigerantBlends_HP-81_R-402B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-403B,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-403B_R-403B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-404A,RefrigerantsAndFugitiveGases_RefrigerantBlends_HP-62_FX-70_R-404A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-406A,RefrigerantsAndFugitiveGases_RefrigerantBlends_GHG_R-406A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-407A,RefrigerantsAndFugitiveGases_RefrigerantBlends_KLEA60_KLEA407A_R-407A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-407B,RefrigerantsAndFugitiveGases_RefrigerantBlends_KLEA407B_R-407B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-407C,RefrigerantsAndFugitiveGases_RefrigerantBlends_KLEA407C_AC9000_R-407C,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-407D,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-407D,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-408A,RefrigerantsAndFugitiveGases_RefrigerantBlends_FX-10_R-408A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-409A,RefrigerantsAndFugitiveGases_RefrigerantBlends_FX-56_R-409A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-410A,RefrigerantsAndFugitiveGases_RefrigerantBlends_AZ-20_Puron_Suva9100_R-410A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-410B,RefrigerantsAndFugitiveGases_RefrigerantBlends_AC9100_R-410B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-411A,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-411A_R-411A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-411B,RefrigerantsAndFugitiveGases_RefrigerantBlends_R-411B_R-411B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-414A,RefrigerantsAndFugitiveGases_RefrigerantBlends_GHG-X4_R-414A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-414B,RefrigerantsAndFugitiveGases_RefrigerantBlends_HotShot_R-414B,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-417A,RefrigerantsAndFugitiveGases_RefrigerantBlends_NU-22_ISCEON59_R-417A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-422A,RefrigerantsAndFugitiveGases_RefrigerantBlends_ISCEON79_R-422A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-422D,RefrigerantsAndFugitiveGases_RefrigerantBlends_ISCEONMO29_R-422D,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-424A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-44_R-424A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-426A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-24_R-426A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-428A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-52_R-428A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-434A,RefrigerantsAndFugitiveGases_RefrigerantBlends_RS-45_R-434A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-507A,RefrigerantsAndFugitiveGases_RefrigerantBlends_AZ-50_R-507A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-508A,RefrigerantsAndFugitiveGases_RefrigerantBlends_Klea5R3_R-508A,kg,2025,1,,,,,,,,,,,USA
+EPAEFHub - 2025 - Blended Refrigerants - R-508B,RefrigerantsAndFugitiveGases_RefrigerantBlends_Suva95_R-508B,kg,2025,1,,,,,,,,,,,USA

@@ -16,7 +16,7 @@ VALIDATION_DIR = OUTPUT_DIR / "Validation"
 
 EMISSION_FACTORS_CSV = REFERENCE_DIR / "EmissionFactors.csv"
 COUNTRY_STATE_CSV = REFERENCE_DIR / "Country_State.csv"
-TAXONOMY_CSV = REFERENCE_DIR / "Copy of Data Asset list with levels.csv"
+TAXONOMY_CSV = REFERENCE_DIR / "Data_Asset_list_with_levels.csv"
 EST_MAPPING_CSV = RULES_DIR / "iea_est_mapping.csv"
 
 ELECTRIC_SOURCES = [
@@ -42,21 +42,24 @@ ELECTRIC_SOURCES = [
 
 DIRECT_COMBUSTION_SOURCE = SOURCE_DIR / "IEA Direct Combustion.csv"
 
-ELECTRIC_OUTPUT = OUTPUT_DIR / "IEA_2024_ElectricPower.csv"
-COMBUSTION_OUTPUT = OUTPUT_DIR / "IEA_2023_StationaryCombustion.csv"
+ELECTRIC_OUTPUT = OUTPUT_DIR / "IEA - Emission Factors_2025_ElectricPower.csv"
+COMBUSTION_OUTPUT = OUTPUT_DIR / "IEA - Emission Factors_2025_StationaryCombustion.csv"
 GAP_REPORT = VALIDATION_DIR / "IEA_gap_report.md"
 
 sys.path.insert(0, str(SCRIPT_DIR.parent))
 from shared.uom_lookup import get_uom_code
+from cleanup_csv_to_template import apply_lifecycle_mutex, canonical_est_root, derive_scope
 
 ELECTRIC_COLUMNS = [
     "Emission Factor Name",
     "EST",
     "Usage UOM",
     "platform_ef_year",
-    "decision_point_fuel_combustion_lifecycle",
-    "decision_point_lifecycle_coverage_profile",
-    "data_asset_location_country",
+    "scope",
+    "scope_3_category",
+    "decision_point_Fuel Combustion Lifecycle",
+    "decision_point_Lifecycle Coverage Profile",
+    "data_asset_Business Entity_Location_Country",
 ]
 
 COMBUSTION_COLUMNS = [
@@ -64,8 +67,10 @@ COMBUSTION_COLUMNS = [
     "EST",
     "Usage UOM",
     "platform_ef_year",
-    "decision_point_fuel_combustion_lifecycle",
-    "data_asset_location_country",
+    "scope",
+    "scope_3_category",
+    "decision_point_Fuel Combustion Lifecycle",
+    "data_asset_Business Entity_Location_Country",
 ]
 
 PLATFORM_GEO_OVERRIDES = {
@@ -106,13 +111,21 @@ IEA_GEO_TO_PLATFORM_COUNTRY: dict[str, str] = {
     "Russian Federation": "Russia",
     "Slovak Republic": "Slovakia",
     "Syrian Arab Republic": "Syria",
-    "United Kingdom": "United Kingdom",
+    "United Kingdom": "United Kingdom of Great Britain and Northern Ireland",
     "United Republic of Tanzania": "Tanzania",
-    "United States": "USA",
+    "United States": "United States of America",
     "Viet Nam": "Vietnam",
-    # No standalone platform entry
-    "Gibraltar": "",
-    "Hong Kong (China)": "",
+    # Non-aggregate geos where the platform publishes combustion data under
+    # these exact labels; mirror them so downstream joins can use country.
+    "Gibraltar": "Gibraltar",
+    "Greenland": "Greenland",
+    "Hong Kong (China)": "Hong Kong",
+    "Curacao/Netherlands Antilles": "Netherlands Antilles",
+    "Czech Republic": "Czechia",
+    "Netherlands": "Netherlands, Kingdom of the",
+    "Other Africa": "Other Africa",
+    "Other non-OECD Americas": "Other non-OECD Americas",
+    # Platform has no standalone entry for these
     "Republic of the Congo": "",
     # Regional aggregates -> blank
     "ASEAN": "",
@@ -127,7 +140,6 @@ IEA_GEO_TO_PLATFORM_COUNTRY: dict[str, str] = {
     "Annex II North America (UNFCCC)": "",
     "Asia (UN)": "",
     "China (PR of China and Hong Kong China)": "",
-    "Curacao/Netherlands Antilles": "",
     "Europe (UN)": "",
     "European Union": "",
     "European Union (with UK)": "",
@@ -136,7 +148,6 @@ IEA_GEO_TO_PLATFORM_COUNTRY: dict[str, str] = {
     "G7": "",
     "G8": "",
     "Global": "",
-    "Greenland": "",
     "IEA Total": "",
     "IEA and Accession/Association countries": "",
     "Memo: Former Soviet Union": "",
@@ -152,8 +163,6 @@ IEA_GEO_TO_PLATFORM_COUNTRY: dict[str, str] = {
     "OECD Total": "",
     "OPEC": "",
     "Oceania (UN)": "",
-    "Other Africa": "",
-    "Other non-OECD Americas": "",
     "Other non-OECD Asia": "",
     "World": "",
 }
@@ -262,6 +271,22 @@ def write_csv(path: Path, columns: list[str], rows: list[dict[str, str]]) -> Non
         writer.writerows(rows)
 
 
+def finalize_row(row: dict[str, str]) -> dict[str, str]:
+    scope, scope_3_category = derive_scope(canonical_est_root(row.get("EST", "")))
+    row["scope"] = scope
+    row["scope_3_category"] = scope_3_category
+    finalized, _ = apply_lifecycle_mutex(row)
+    if "decision_point_fuel_combustion_lifecycle" in finalized:
+        finalized["decision_point_Fuel Combustion Lifecycle"] = finalized.pop(
+            "decision_point_fuel_combustion_lifecycle"
+        )
+    if "decision_point_lifecycle_coverage_profile" in finalized:
+        finalized["decision_point_Lifecycle Coverage Profile"] = finalized.pop(
+            "decision_point_lifecycle_coverage_profile"
+        )
+    return finalized
+
+
 def dedupe_rows(columns: list[str], rows: list[dict[str, str]]) -> list[dict[str, str]]:
     seen: set[tuple[str, ...]] = set()
     deduped: list[dict[str, str]] = []
@@ -315,15 +340,17 @@ def process_electric_rows(
                     missing_counter[ef_name] += 1
 
                 rows.append(
-                    {
-                        "Emission Factor Name": ef_name,
-                        "EST": "OffSitePurchasedPower_ElectricPower",
-                        "Usage UOM": usage_uom,
-                        "platform_ef_year": (row.get("Year") or "").strip(),
-                        "decision_point_fuel_combustion_lifecycle": spec["fuel_combustion_lifecycle"],
-                        "decision_point_lifecycle_coverage_profile": spec["lifecycle_coverage_profile"],
-                        "data_asset_location_country": country_name,
-                    }
+                    finalize_row(
+                        {
+                            "Emission Factor Name": ef_name,
+                            "EST": "OffSitePurchasedPower_ElectricPower",
+                            "Usage UOM": usage_uom,
+                            "platform_ef_year": (row.get("Year") or "").strip(),
+                            "decision_point_fuel_combustion_lifecycle": spec["fuel_combustion_lifecycle"],
+                            "decision_point_lifecycle_coverage_profile": spec["lifecycle_coverage_profile"],
+                            "data_asset_Business Entity_Location_Country": country_name,
+                        }
+                    )
                 )
 
     rows = dedupe_rows(ELECTRIC_COLUMNS, rows)
@@ -331,9 +358,9 @@ def process_electric_rows(
         key=lambda row: (
             row["Emission Factor Name"],
             row["platform_ef_year"],
-            row["decision_point_fuel_combustion_lifecycle"],
-            row["decision_point_lifecycle_coverage_profile"],
-            row["data_asset_location_country"],
+            row["decision_point_Fuel Combustion Lifecycle"],
+            row["decision_point_Lifecycle Coverage Profile"],
+            row["data_asset_Business Entity_Location_Country"],
         )
     )
     return rows, stats
@@ -407,14 +434,16 @@ def process_combustion_rows(
                 missing_counter[ef_name] += 1
 
             rows.append(
-                {
-                    "Emission Factor Name": ef_name,
-                    "EST": est,
-                    "Usage UOM": usage_uom,
-                    "platform_ef_year": (row.get("Year") or "").strip(),
-                    "decision_point_fuel_combustion_lifecycle": "TTW",
-                    "data_asset_location_country": country_name,
-                }
+                finalize_row(
+                    {
+                        "Emission Factor Name": ef_name,
+                        "EST": est,
+                        "Usage UOM": usage_uom,
+                        "platform_ef_year": (row.get("Year") or "").strip(),
+                        "decision_point_fuel_combustion_lifecycle": "TTW",
+                        "data_asset_Business Entity_Location_Country": country_name,
+                    }
+                )
             )
 
     rows = dedupe_rows(COMBUSTION_COLUMNS, rows)
@@ -423,7 +452,7 @@ def process_combustion_rows(
             row["Emission Factor Name"],
             row["platform_ef_year"],
             row["Usage UOM"],
-            row["data_asset_location_country"],
+            row["data_asset_Business Entity_Location_Country"],
         )
     )
     return rows, stats
@@ -467,7 +496,7 @@ def write_gap_report(
         "",
         f"- Source rows read: {electric_stats['source_rows']}",
         f"- Rows skipped because factor value was blank: {electric_stats['blank_value_rows']}",
-        f"- Rows with blank `data_asset_location_country`: {sum(electric_blank_country.values())}",
+        f"- Rows with blank `data_asset_Business Entity_Location_Country`: {sum(electric_blank_country.values())}",
         f"- Missing platform EF names: {len(electric_missing)} unique names",
         "",
         "Missing platform EF names:",
@@ -483,7 +512,7 @@ def write_gap_report(
         f"- Filtered duplicate source-unit rows (`gCO2 per kg fuel` / `gCO2eq/m3`): {combustion_stats['filtered_duplicate_unit_rows']}",
         f"- Rows skipped because all factor values were blank: {combustion_stats['blank_factor_rows']}",
         f"- Rows skipped because EST mapping was blank: {combustion_stats['unmapped_est_rows']}",
-        f"- Rows with blank `data_asset_location_country`: {sum(combustion_blank_country.values())}",
+        f"- Rows with blank `data_asset_Business Entity_Location_Country`: {sum(combustion_blank_country.values())}",
         f"- Missing platform EF names: {len(combustion_missing)} unique names",
         "",
         "Missing platform EF names:",
