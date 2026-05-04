@@ -2,5 +2,3 @@
 **/.pytest_cache/
 __pycache__/
 .playwright-mcp/
-tools/Factor_set_mapping/IEA/.pw_profile/
-iea_emissionfactors_requests.txt

@@ -162,10 +162,7 @@ PROVIDER_FILES = {
 }
 
 PERSON_TRAVEL_ONLY_FILES = (
-    "tools/Factor_set_mapping/DEFRA/output/defra_2025_mapped.csv",
-    "tools/Factor_set_mapping/DEFRA/output/defra_2025_mapped_with_activities.csv",
     "tools/Factor_set_mapping/DEFRA/output/UK DESZN (ex-DEFRA)_2025_Full_removed_platform_gaps.csv",
-    "tools/Factor_set_mapping/DEFRA/output/validation_run/defra_2025_mapped_with_activities.csv",
 )
 
 EST_ROOT_TO_SCOPE: dict[str, tuple[str, str]] = {
